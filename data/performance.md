@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-11-30 15:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-11-30 16:01 UTC._
 
 ## Total
 
@@ -30,7 +30,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Susan M Collins | 218.7% | 188 |
 | Michael Waltz | 210.8% | 2 |
 | Richard L. Hanna | 199.3% | 91 |
-| Ron L Wyden | 194.4% | 196 |
+| Ron L Wyden | 194.3% | 196 |
 | Roger W. Marshall | 184.5% | 51 |
 | Seth Moulton | 182.8% | 1 |
 | Raul Ruiz | 179.5% | 1 |
@@ -206,7 +206,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Roger Williams | 9.5% | 12 |
 | Laurel Lee | 9.2% | 9 |
 | Kurt Schrader | 8.9% | 150 |
-| Byron Donalds | 8.8% | 47 |
+| Byron Donalds | 8.7% | 47 |
 | John Boozman | 8.7% | 251 |
 | David Trone | 8.7% | 14 |
 | Ed Whitfield | 8.5% | 56 |
