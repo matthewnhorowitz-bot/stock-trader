@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-11-30 08:45 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-11-30 08:58 UTC._
 
 ## Total
 
@@ -130,7 +130,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Gilbert Cisneros | 36.1% | 1626 |
 | Daniel Crenshaw | 36.0% | 17 |
 | Sara Jacobs | 35.4% | 10 |
-| Donald Sternoff Beyer | 34.6% | 371 |
+| Donald Sternoff Beyer | 34.7% | 371 |
 | Marjorie Taylor Greene | 34.0% | 484 |
 | Elizabeth Fletcher | 32.9% | 23 |
 | Tim Moore | 32.4% | 159 |
