@@ -1,6 +1,6 @@
 # Congressional Divergence Score (Hypocrisy Score)
 
-_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-11-30 10:07 UTC._
+_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-11-30 11:01 UTC._
 
 | Member | Divergence | Votes match disclosures | Sectors |
 | --- | ---: | ---: | ---: |
@@ -28,23 +28,23 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | James A. Himes | 98 | 0% | 4 |
 | Ladda Tammy Duckworth | 98 | 0% | 3 |
 | William F Hagerty, IV | 98 | 25% | 8 |
+| Emily Randall | 97 | 0% | 6 |
 | Frank Pallone | 96 | 0% | 6 |
-| Emily Randall | 96 | 0% | 6 |
+| Sharice Davids | 96 | 0% | 4 |
 | Michael R. Turner | 95 | 0% | 1 |
 | Doris O. Matsui | 95 | 0% | 2 |
 | George Whitesides | 95 | 0% | 7 |
 | Bernie Moreno | 95 | 0% | 2 |
 | Richard Blumenthal | 95 | 0% | 1 |
 | Thomas R Tillis | 94 | 0% | 9 |
-| Sharice Davids | 94 | 0% | 4 |
 | Adam Smith | 94 | 0% | 7 |
 | Robert C. "Bobby" Scott | 93 | 0% | 8 |
 | Chris Van Hollen | 93 | 0% | 5 |
 | John B. Larson | 93 | 0% | 8 |
 | John Garamendi | 93 | 0% | 4 |
+| Gus M. Bilirakis | 92 | 0% | 4 |
 | Lori Trahan | 92 | 0% | 1 |
-| Gus M. Bilirakis | 91 | 0% | 4 |
-| Victoria Spartz | 91 | 0% | 1 |
+| Victoria Spartz | 90 | 0% | 1 |
 | Jake Auchincloss | 90 | 0% | 1 |
 | Joseph D. Morelle | 88 | 0% | 8 |
 | Stephanie Bice | 88 | 0% | 1 |
@@ -56,16 +56,16 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Cory A Booker | 84 | 0% | 6 |
 | Marcy Kaptur | 84 | 0% | 1 |
 | Thomas Kean | 83 | 20% | 5 |
+| Marc A. Veasey | 82 | 0% | 1 |
+| Lloyd K. Smucker | 81 | 0% | 6 |
 | Scott DesJarlais | 81 | 0% | 2 |
-| Marc A. Veasey | 80 | 0% | 1 |
-| Lloyd K. Smucker | 80 | 0% | 6 |
 | Tina Smith | 79 | 0% | 5 |
+| Dave Min | 77 | 0% | 1 |
 | Shelley Moore Capito | 77 | 25% | 4 |
 | Teresa Leger Fernandez | 75 | 0% | 1 |
 | Shri Thanedar | 75 | 0% | 6 |
 | Tom Cole | 74 | 50% | 2 |
 | Tommy Tuberville | 74 | 0% | 6 |
-| Dave Min | 73 | 0% | 1 |
 | Sara Jacobs | 72 | 0% | 9 |
 | Kim Schrier | 71 | 0% | 7 |
 | David Rouzer | 71 | 0% | 1 |
@@ -76,10 +76,10 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | James P. McGovern | 61 | 0% | 1 |
 | April McClain Delaney | 56 | 0% | 7 |
 | David Taylor | 54 | 38% | 8 |
-| Morgan McGarvey | 52 | 0% | 5 |
+| Morgan McGarvey | 53 | 0% | 5 |
 | Peter Welch | 51 | 11% | 9 |
 | Mike Kelly | 51 | 38% | 8 |
-| Julie Johnson | 50 | 22% | 9 |
+| Julie Johnson | 50 | 11% | 9 |
 | Seth Moulton | 49 | 0% | 3 |
 | Warren Davidson | 48 | 25% | 4 |
 | Pete Sessions | 44 | 0% | 10 |
@@ -88,10 +88,10 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Sheldon Whitehouse | 41 | 10% | 10 |
 | John W. Rose | 35 | 0% | 3 |
 | Jefferson Shreve | 34 | 0% | 8 |
+| Debbie Wasserman Schultz | 33 | 43% | 7 |
 | Christopher A Coons | 33 | 0% | 1 |
 | Thomas R. Suozzi | 33 | 0% | 3 |
 | Cliff Bentz | 33 | 67% | 3 |
-| Debbie Wasserman Schultz | 32 | 43% | 7 |
 | Susie Lee | 32 | 33% | 9 |
 | Diana Harshbarger | 31 | 29% | 7 |
 | Laurel Lee | 30 | 33% | 6 |
@@ -103,9 +103,9 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Michael Rulli | 22 | 17% | 6 |
 | Debbie Dingell | 21 | 33% | 9 |
 | Dwight Evans | 21 | 38% | 8 |
+| Jared Moskowitz | 21 | 44% | 9 |
 | Kathy Castor | 20 | 25% | 4 |
 | Roger F Wicker | 20 | 0% | 1 |
-| Jared Moskowitz | 20 | 44% | 9 |
 | Jerry Moran, | 19 | 29% | 7 |
 | Valerie Hoyle | 19 | 22% | 9 |
 | Lois Frankel | 18 | 11% | 9 |
