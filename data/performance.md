@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-11-30 17:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-11-30 18:00 UTC._
 
 ## Total
 
@@ -70,7 +70,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Hakeem S. Jeffries | 83.1% | 7 |
 | Shelley M Capito | 81.4% | 345 |
 | John F Reed | 81.0% | 55 |
-| Lloyd Doggett | 80.6% | 215 |
+| Lloyd Doggett | 80.5% | 215 |
 | Deborah K. Ross | 80.3% | 21 |
 | Dean Phillips | 78.4% | 347 |
 | Joseph Manchin, III | 78.2% | 1 |
