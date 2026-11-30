@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-11-30 14:01 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-11-30 15:00 UTC._
 
 ## Total
 
@@ -137,7 +137,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Harold Dallas Rogers | 31.7% | 8 |
 | Susan A. Davis | 31.1% | 32 |
 | Joe Courtney | 30.9% | 72 |
-| Rohit Khanna | 30.0% | 139 |
+| Rohit Khanna | 29.9% | 139 |
 | Linda T. Sanchez | 29.9% | 3 |
 | Austin Scott | 29.9% | 42 |
 | Richard Dean McCormick | 29.3% | 72 |
@@ -243,8 +243,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Abigail Spanberger | 1.0% | 2 |
 | Rand Paul | 0.8% | 3 |
 | George Miller | 0.8% | 1 |
-| Alan Armstrong | 0.7% | 322 |
 | Greg Stanton | 0.7% | 94 |
+| Alan Armstrong | 0.7% | 322 |
 | Valerie Hoyle | 0.4% | 193 |
 | Kenneth R. Buck | 0.2% | 28 |
 | Thomas R. Suozzi | 0.0% | 1 |
