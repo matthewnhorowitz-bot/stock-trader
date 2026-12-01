@@ -1,12 +1,12 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-01 12:01 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-01 13:00 UTC._
 
 ## Total
 
 - **Index (all tracked buys): 68.7%**
-- S&P 500 (SPY) over the same windows: 93.7%
-- Priced positions: 26758  ·  still open: 10568  ·  awaiting price data: 568
+- S&P 500 (SPY) over the same windows: 93.8%
+- Priced positions: 26759  ·  still open: 10569  ·  awaiting price data: 568
 - Price coverage: 97.9% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
 
 ## By member (average return, # positions)
@@ -16,7 +16,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Pete Sessions | 2684.8% | 176 |
 | Brian Babin | 691.4% | 6 |
 | Barbara J. Comstock | 662.2% | 2 |
-| Sheldon Whitehouse | 516.9% | 445 |
+| Sheldon Whitehouse | 516.5% | 445 |
 | Luis V. Gutierrez | 513.6% | 6 |
 | Charlie Joseph Crist | 486.0% | 1 |
 | Barbara J Comstock | 400.5% | 29 |
@@ -68,8 +68,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Dwight Evans | 88.9% | 70 |
 | Judy Chu | 84.6% | 5 |
 | Hakeem S. Jeffries | 83.7% | 7 |
-| Deborah K. Ross | 82.3% | 21 |
 | John F Reed | 82.1% | 55 |
+| Deborah K. Ross | 82.0% | 21 |
 | Shelley M Capito | 80.7% | 345 |
 | Lloyd Doggett | 79.3% | 215 |
 | Dean Phillips | 78.4% | 347 |
@@ -115,7 +115,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | John A. Yarmuth | 42.5% | 139 |
 | Harley E. Rouda | 41.6% | 3 |
 | Rafael E Cruz | 41.5% | 3 |
-| William R. Keating | 40.6% | 89 |
+| William R. Keating | 40.5% | 89 |
 | Bradley S. Schneider | 40.2% | 40 |
 | David B. McKinley | 39.5% | 195 |
 | Robert E. Latta | 39.2% | 26 |
@@ -202,9 +202,9 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Roger Williams | 11.3% | 12 |
 | Scott Scott Franklin | 10.5% | 50 |
 | Katie Britt | 10.0% | 16 |
-| David J. Taylor | 9.8% | 128 |
+| David J. Taylor | 9.7% | 128 |
 | Mick Mulvaney | 9.7% | 4 |
-| Byron Donalds | 9.6% | 47 |
+| Byron Donalds | 9.5% | 47 |
 | John Boozman | 9.1% | 251 |
 | Laurel Lee | 9.0% | 9 |
 | Kurt Schrader | 8.9% | 150 |
@@ -251,7 +251,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | John Garamendi | 0.0% | 1 |
 | Kenny Marchant | -0.6% | 40 |
 | Michael C. Burgess | -0.9% | 42 |
-| David Taylor | -1.4% | 16 |
+| David Taylor | -1.5% | 17 |
 | Fred Upton | -1.7% | 7 |
 | Ed Perlmutter | -1.8% | 35 |
 | Greg Landsman | -1.9% | 55 |
