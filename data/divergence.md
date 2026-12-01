@@ -1,6 +1,6 @@
 # Congressional Divergence Score (Hypocrisy Score)
 
-_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-01 14:07 UTC._
+_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-01 15:01 UTC._
 
 | Member | Divergence | Votes match disclosures | Sectors |
 | --- | ---: | ---: | ---: |
@@ -64,9 +64,9 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Teresa Leger Fernandez | 75 | 0% | 1 |
 | Shri Thanedar | 75 | 0% | 6 |
 | Tom Cole | 74 | 50% | 2 |
-| David Rouzer | 74 | 0% | 1 |
 | Tommy Tuberville | 74 | 0% | 6 |
 | Dave Min | 73 | 0% | 1 |
+| David Rouzer | 73 | 0% | 1 |
 | Sara Jacobs | 72 | 0% | 9 |
 | Kim Schrier | 71 | 0% | 7 |
 | Brad Knott | 69 | 50% | 2 |
