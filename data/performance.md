@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-02 18:01 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-02 19:01 UTC._
 
 ## Total
 
@@ -110,7 +110,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Stephen F. Lynch | 47.2% | 1 |
 | Raúl M. Grijalva | 47.0% | 47 |
 | Bob Gibbs | 46.7% | 94 |
-| Dan Newhouse | 46.4% | 110 |
+| Dan Newhouse | 46.5% | 110 |
 | Brad Knott | 43.5% | 2 |
 | John A. Yarmuth | 42.5% | 139 |
 | Harley E. Rouda | 42.4% | 3 |
@@ -164,7 +164,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Mike Kelly | 21.4% | 9 |
 | Julia Letlow | 20.9% | 154 |
 | Michael G. Fitzpatrick | 20.9% | 8 |
-| Rob Bresnahan | 20.1% | 248 |
+| Rob Bresnahan | 20.2% | 248 |
 | Lou Barletta | 20.1% | 17 |
 | Nicholas Van Taylor | 20.1% | 49 |
 | Thomas R Carper | 19.6% | 494 |
@@ -219,7 +219,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Patrick Fallon | 4.9% | 56 |
 | Lindsey Graham | 4.9% | 6 |
 | Sheri Biggs | 4.6% | 50 |
-| Maria Elvira Salazar | 4.5% | 79 |
+| Maria Elvira Salazar | 4.6% | 79 |
 | Thomas Kean | 4.4% | 3 |
 | John James | 4.4% | 126 |
 | April McClain Delaney | 4.3% | 229 |
@@ -243,7 +243,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Harriet Hageman | 1.2% | 77 |
 | Abigail Spanberger | 1.0% | 2 |
 | George Miller | 0.8% | 1 |
-| Valerie Hoyle | 0.7% | 193 |
+| Valerie Hoyle | 0.8% | 193 |
 | Greg Stanton | 0.7% | 94 |
 | Alan Armstrong | 0.5% | 322 |
 | Kenneth R. Buck | 0.2% | 28 |
