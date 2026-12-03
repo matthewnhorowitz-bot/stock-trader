@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-03 08:01 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-03 08:13 UTC._
 
 ## Total
 
@@ -285,7 +285,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Larry Bucshon | -43.1% | 1 |
 | Steve Knight | -43.3% | 3 |
 | Roy Blunt | -44.5% | 2 |
-| Felix Barry Moore | -45.1% | 5 |
+| Felix Barry Moore | -45.7% | 5 |
 | Elaine Luria | -67.6% | 3 |
 | Chip Roy | -70.3% | 2 |
 | Tom Cole | -70.5% | 1 |
