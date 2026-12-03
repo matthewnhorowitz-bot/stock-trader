@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-03 03:01 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-03 04:00 UTC._
 
 ## Total
 
@@ -127,7 +127,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Cliff Bentz | 38.2% | 2 |
 | Susie Lee | 38.0% | 628 |
 | Jim McDermott | 37.1% | 2 |
-| Gilbert Cisneros | 36.6% | 1626 |
+| Gilbert Cisneros | 36.7% | 1626 |
 | Daniel Crenshaw | 35.9% | 17 |
 | Donald Sternoff Beyer | 34.6% | 371 |
 | Marjorie Taylor Greene | 34.0% | 484 |
@@ -203,7 +203,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Scott Scott Franklin | 10.5% | 50 |
 | Katie Britt | 9.9% | 16 |
 | David J. Taylor | 9.8% | 128 |
-| Byron Donalds | 9.8% | 47 |
+| Byron Donalds | 9.7% | 47 |
 | Mick Mulvaney | 9.7% | 4 |
 | Laurel Lee | 9.2% | 9 |
 | John Boozman | 9.1% | 251 |
