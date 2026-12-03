@@ -1,6 +1,6 @@
 # Congressional Divergence Score (Hypocrisy Score)
 
-_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-03 02:07 UTC._
+_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-03 03:08 UTC._
 
 | Member | Divergence | Votes match disclosures | Sectors |
 | --- | ---: | ---: | ---: |
@@ -46,9 +46,9 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Robert C. "Bobby" Scott | 93 | 0% | 8 |
 | Chris Van Hollen | 93 | 0% | 5 |
 | John B. Larson | 93 | 0% | 8 |
+| Gus M. Bilirakis | 92 | 0% | 4 |
 | Lori Trahan | 92 | 0% | 1 |
-| Gus M. Bilirakis | 91 | 0% | 4 |
-| Victoria Spartz | 91 | 0% | 1 |
+| Victoria Spartz | 90 | 0% | 1 |
 | Joseph D. Morelle | 89 | 0% | 8 |
 | Stephanie Bice | 88 | 0% | 1 |
 | Lance Gooden | 88 | 0% | 3 |
@@ -57,9 +57,9 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Ted Cruz | 85 | 0% | 1 |
 | Cory A Booker | 84 | 0% | 6 |
 | Marcy Kaptur | 84 | 0% | 1 |
+| Scott DesJarlais | 83 | 0% | 2 |
 | Thomas Kean | 83 | 20% | 5 |
 | Shri Thanedar | 81 | 0% | 6 |
-| Scott DesJarlais | 81 | 0% | 2 |
 | Lloyd K. Smucker | 80 | 0% | 6 |
 | Tina Smith | 79 | 0% | 5 |
 | Shelley Moore Capito | 77 | 25% | 4 |
@@ -67,8 +67,8 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Sara Jacobs | 73 | 0% | 9 |
 | Tom Cole | 73 | 50% | 2 |
 | Dave Min | 73 | 0% | 1 |
+| David Rouzer | 73 | 0% | 1 |
 | Kim Schrier | 71 | 0% | 7 |
-| David Rouzer | 71 | 0% | 1 |
 | Brad Knott | 69 | 50% | 2 |
 | John W Hickenlooper | 64 | 13% | 8 |
 | Robert B. Aderholt | 64 | 33% | 3 |
@@ -110,9 +110,9 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Judy Chu | 20 | 50% | 2 |
 | Zoe Lofgren | 19 | 0% | 9 |
 | Jerry Moran, | 19 | 29% | 7 |
+| David Kustoff | 19 | 20% | 5 |
 | Valerie Hoyle | 19 | 22% | 9 |
 | Brian Babin | 18 | 0% | 2 |
-| David Kustoff | 18 | 20% | 5 |
 | August Lee Pfluger | 18 | 33% | 6 |
 | Angus S King, Jr. | 17 | 44% | 9 |
 | John Fetterman | 17 | 60% | 5 |
