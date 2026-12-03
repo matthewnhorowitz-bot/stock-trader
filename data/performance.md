@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-03 18:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-03 19:01 UTC._
 
 ## Total
 
@@ -204,7 +204,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Katie Britt | 9.9% | 16 |
 | David J. Taylor | 9.8% | 128 |
 | Mick Mulvaney | 9.7% | 4 |
-| Byron Donalds | 9.7% | 47 |
+| Byron Donalds | 9.6% | 47 |
 | Laurel Lee | 9.2% | 9 |
 | John Boozman | 9.1% | 251 |
 | Kurt Schrader | 8.9% | 150 |
