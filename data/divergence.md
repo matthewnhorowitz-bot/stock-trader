@@ -1,6 +1,6 @@
 # Congressional Divergence Score (Hypocrisy Score)
 
-_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-04 16:07 UTC._
+_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-04 17:01 UTC._
 
 | Member | Divergence | Votes match disclosures | Sectors |
 | --- | ---: | ---: | ---: |
@@ -123,6 +123,7 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Virginia Foxx | 11 | 11% | 9 |
 | David P. Joyce | 11 | 29% | 7 |
 | William R. Keating | 11 | 56% | 9 |
+| Harriet Hageman | 11 | 75% | 8 |
 | Scott H. Peters | 10 | 38% | 8 |
 | Lloyd Doggett | 10 | 75% | 4 |
 | Brian Mast | 9 | 43% | 7 |
@@ -132,7 +133,6 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Terri A. Sewell | 8 | 33% | 3 |
 | Kevin Hern | 7 | 56% | 9 |
 | Daniel Meuser | 7 | 29% | 7 |
-| Harriet Hageman | 7 | 88% | 8 |
 | Ro Khanna | 6 | 75% | 8 |
 | Patty Murray | 5 | 13% | 8 |
 | Blake Moore | 5 | 67% | 6 |
