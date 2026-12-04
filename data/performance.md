@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-04 14:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-04 15:00 UTC._
 
 ## Total
 
@@ -95,8 +95,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Carol Devine Miller | 61.4% | 62 |
 | Lois Frankel | 60.6% | 439 |
 | James Comer | 60.3% | 32 |
-| Michael Patrick Guest | 59.8% | 48 |
 | Diana Harshbarger | 59.7% | 7 |
+| Michael Patrick Guest | 59.7% | 48 |
 | Richard W. Allen | 59.3% | 164 |
 | Peter Welch | 58.9% | 36 |
 | Neal Patrick MD, Facs Dunn | 57.5% | 6 |
@@ -107,7 +107,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Virginia Foxx | 52.0% | 602 |
 | Cheri Bustos | 52.0% | 13 |
 | Garret Graves | 51.0% | 6 |
-| Dan Newhouse | 47.9% | 110 |
+| Dan Newhouse | 48.0% | 110 |
 | Raúl M. Grijalva | 47.0% | 47 |
 | Bob Gibbs | 46.7% | 94 |
 | Stephen F. Lynch | 45.3% | 1 |
@@ -153,7 +153,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | John Fetterman | 24.9% | 10 |
 | Christopher L. Jacobs | 24.4% | 95 |
 | Ashley Hinson Arenholz | 24.2% | 4 |
-| Julia Letlow | 23.0% | 154 |
+| Julia Letlow | 23.1% | 154 |
 | Mike Kelly | 22.8% | 9 |
 | Kelly Loeffler | 22.8% | 97 |
 | Thomas H Tuberville | 22.6% | 491 |
@@ -198,19 +198,19 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Zoe Lofgren | 11.8% | 159 |
 | Earl Leroy Carter | 11.6% | 1 |
 | Thomas J. Rooney | 11.4% | 249 |
+| Scott Scott Franklin | 11.4% | 50 |
 | Peter Meijer | 11.4% | 18 |
 | Byron Donalds | 11.1% | 47 |
-| Scott Scott Franklin | 11.1% | 50 |
-| Roger Williams | 10.6% | 12 |
-| David J. Taylor | 10.4% | 128 |
+| Roger Williams | 10.5% | 12 |
 | Michael McCaul | 10.3% | 15 |
+| David J. Taylor | 10.3% | 128 |
 | Mick Mulvaney | 9.7% | 4 |
 | Katie Britt | 9.7% | 16 |
 | John Boozman | 9.3% | 251 |
 | Kurt Schrader | 8.9% | 150 |
-| Laurel Lee | 8.8% | 9 |
 | David Trone | 8.7% | 14 |
 | Ed Whitfield | 8.5% | 56 |
+| Laurel Lee | 8.5% | 9 |
 | Ritchie John Torres | 8.0% | 69 |
 | Adam Kinzinger | 7.9% | 17 |
 | Cleo Fields | 7.8% | 188 |
@@ -231,16 +231,16 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Tracey Robert Mann | 3.0% | 5 |
 | E. Scott Rigell | 2.6% | 31 |
 | Bruce Westerman | 2.4% | 105 |
+| Harriet Hageman | 2.2% | 77 |
 | Thomas MacArthur | 2.2% | 915 |
-| Harriet Hageman | 2.0% | 77 |
 | John A. Boehner | 1.7% | 2 |
 | Randy Neugebauer | 1.7% | 16 |
 | William L. Owens | 1.5% | 6 |
 | Louise McIntosh Slaughter | 1.4% | 17 |
 | Bill Flores | 1.4% | 220 |
 | Doug Lamborn | 1.4% | 34 |
-| Alan Armstrong | 1.3% | 322 |
-| Ro Khanna | 1.1% | 33 |
+| Alan Armstrong | 1.4% | 322 |
+| Ro Khanna | 1.0% | 33 |
 | Valerie Hoyle | 1.0% | 193 |
 | Abigail Spanberger | 1.0% | 2 |
 | Rand Paul | 0.9% | 3 |
