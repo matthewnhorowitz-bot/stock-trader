@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-05 08:09 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-05 08:24 UTC._
 
 ## Total
 
@@ -118,7 +118,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Cynthia M Lummis | 41.5% | 1 |
 | Peter Allen Stauber | 41.2% | 1 |
 | Bradley S. Schneider | 40.9% | 40 |
-| William R. Keating | 40.3% | 92 |
+| William R. Keating | 40.2% | 92 |
 | Cliff Bentz | 40.1% | 2 |
 | Josh Gottheimer | 39.5% | 1445 |
 | David B. McKinley | 39.5% | 195 |
