@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-05 08:24 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-05 09:01 UTC._
 
 ## Total
 
@@ -21,7 +21,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Luis V. Gutierrez | 501.2% | 6 |
 | Barbara J Comstock | 404.0% | 29 |
 | Michael Fq San Nicolas | 333.1% | 1 |
-| Brenda Lulenar Lawrence | 324.6% | 19 |
+| Brenda Lulenar Lawrence | 324.7% | 19 |
 | Christopher A Coons | 315.1% | 2 |
 | William M. Cassidy | 296.3% | 1 |
 | Ashley Moody | 284.6% | 3 |
