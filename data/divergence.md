@@ -1,6 +1,6 @@
 # Congressional Divergence Score (Hypocrisy Score)
 
-_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-05 20:02 UTC._
+_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-05 20:43 UTC._
 
 | Member | Divergence | Votes match disclosures | Sectors |
 | --- | ---: | ---: | ---: |
@@ -117,6 +117,7 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | John Fetterman | 17 | 60% | 5 |
 | Michael K. Simpson | 16 | 13% | 8 |
 | Judy Chu | 16 | 50% | 2 |
+| Harriet Hageman | 15 | 75% | 8 |
 | John J McGuire | 14 | 50% | 2 |
 | Tim Moore | 13 | 38% | 8 |
 | John Curtis | 12 | 44% | 9 |
@@ -124,7 +125,6 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Virginia Foxx | 11 | 11% | 9 |
 | David P. Joyce | 11 | 29% | 7 |
 | William R. Keating | 11 | 56% | 9 |
-| Harriet Hageman | 11 | 75% | 8 |
 | Lloyd Doggett | 10 | 75% | 4 |
 | Brian Mast | 9 | 43% | 7 |
 | Maria Elvira Salazar | 9 | 88% | 8 |
