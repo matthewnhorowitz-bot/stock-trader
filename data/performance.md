@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-05 01:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-05 02:00 UTC._
 
 ## Total
 
@@ -201,7 +201,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Peter Meijer | 11.4% | 18 |
 | Scott Scott Franklin | 11.3% | 50 |
 | Roger Williams | 10.9% | 12 |
-| Byron Donalds | 10.7% | 47 |
+| Byron Donalds | 10.8% | 47 |
 | Michael McCaul | 10.3% | 15 |
 | David J. Taylor | 10.2% | 128 |
 | Mick Mulvaney | 9.7% | 4 |
