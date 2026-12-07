@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-07 15:01 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-07 16:01 UTC._
 
 ## Total
 
@@ -239,7 +239,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Bill Flores | 1.4% | 220 |
 | Doug Lamborn | 1.4% | 34 |
 | Harriet Hageman | 1.4% | 83 |
-| Alan Armstrong | 1.3% | 322 |
+| Alan Armstrong | 1.2% | 322 |
 | Abigail Spanberger | 1.0% | 2 |
 | Ro Khanna | 0.9% | 33 |
 | George Miller | 0.8% | 1 |
