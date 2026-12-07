@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:02:18.696Z",
+  "generatedAt": "2026-12-07T17:02:48.274Z",
   "method": "divergence score (votes vs. money), 0=aligned 100=hypocrisy",
   "members": [
     {
@@ -5534,8 +5534,8 @@
       "member": "Mike Kelly",
       "chamber": "house",
       "ds": 51,
-      "alignmentRate": 38,
-      "sectorsScored": 8,
+      "alignmentRate": 44,
+      "sectorsScored": 9,
       "sectors": [
         {
           "sector": "Energy",
@@ -5682,6 +5682,23 @@
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
+          }
+        },
+        {
+          "sector": "Consumer Cyclical",
+          "voteStance": -0.067,
+          "portfolioStance": -1,
+          "divergence": 0,
+          "exposure": 1001,
+          "aligned": true,
+          "tickers": [
+            "MCD"
+          ],
+          "example": {
+            "title": "To amend the Internal Revenue Code of 1986 to permanently extend the 15-year recovery period for qualified leasehold improvement property, qualified restaurant property, and qualified retail improvement property.",
+            "action": "sponsor",
+            "billStance": -1,
+            "recordStance": -1
           }
         }
       ]
@@ -13916,9 +13933,9 @@
         {
           "sector": "Consumer Defensive",
           "voteStance": 0.158,
-          "portfolioStance": -0.703,
+          "portfolioStance": -0.7,
           "divergence": 0.111,
-          "exposure": 587088,
+          "exposure": 588089,
           "aligned": false,
           "tickers": [
             "PG",

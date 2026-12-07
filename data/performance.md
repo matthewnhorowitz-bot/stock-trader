@@ -1,12 +1,12 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-07 16:01 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-07 17:01 UTC._
 
 ## Total
 
 - **Index (all tracked buys): 68.7%**
 - S&P 500 (SPY) over the same windows: 93.8%
-- Priced positions: 26768  ·  still open: 10536  ·  awaiting price data: 569
+- Priced positions: 26769  ·  still open: 10537  ·  awaiting price data: 569
 - Price coverage: 97.9% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
 
 ## By member (average return, # positions)
@@ -69,7 +69,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | John F Reed | 85.7% | 55 |
 | Judy Chu | 84.6% | 5 |
 | Hakeem S. Jeffries | 83.8% | 7 |
-| Lloyd Doggett | 83.2% | 215 |
+| Lloyd Doggett | 83.0% | 216 |
 | Deborah K. Ross | 82.8% | 21 |
 | Shelley M Capito | 81.5% | 345 |
 | Dean Phillips | 78.4% | 347 |
@@ -114,7 +114,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Brad Knott | 43.5% | 2 |
 | Rafael E Cruz | 43.2% | 3 |
 | John A. Yarmuth | 42.5% | 139 |
-| Cliff Bentz | 42.2% | 2 |
+| Cliff Bentz | 42.4% | 2 |
 | Harley E. Rouda | 40.7% | 3 |
 | Bradley S. Schneider | 40.1% | 40 |
 | William R. Keating | 40.0% | 92 |
