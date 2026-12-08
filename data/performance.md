@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-08 19:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-08 19:08 UTC._
 
 ## Total
 
@@ -19,7 +19,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Sheldon Whitehouse | 513.3% | 445 |
 | Charlie Joseph Crist | 507.6% | 1 |
 | Luis V. Gutierrez | 504.7% | 6 |
-| Barbara J Comstock | 391.1% | 29 |
+| Barbara J Comstock | 391.0% | 29 |
 | Michael Fq San Nicolas | 351.8% | 1 |
 | Christopher A Coons | 317.9% | 2 |
 | William M. Cassidy | 295.7% | 1 |
@@ -75,7 +75,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Dean Phillips | 78.4% | 347 |
 | Joseph Manchin, III | 78.2% | 1 |
 | David P. Joyce | 76.3% | 76 |
-| John Rutherford | 74.4% | 165 |
+| John Rutherford | 74.5% | 165 |
 | Jerry Moran, | 74.1% | 75 |
 | Michael K. Simpson | 71.1% | 34 |
 | Morgan McGarvey | 70.6% | 9 |
@@ -214,7 +214,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Laurel Lee | 7.5% | 9 |
 | Ritchie John Torres | 7.1% | 69 |
 | Tom Rice | 6.5% | 5 |
-| April McClain Delaney | 5.1% | 229 |
+| April McClain Delaney | 4.9% | 229 |
 | Lindsey Graham | 4.9% | 6 |
 | Lisa McClain | 4.8% | 728 |
 | Tommy Tuberville | 4.7% | 3 |
