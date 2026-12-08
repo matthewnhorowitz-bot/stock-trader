@@ -1,12 +1,12 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-08 18:51 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-08 19:00 UTC._
 
 ## Total
 
 - **Index (all tracked buys): 67.9%**
-- S&P 500 (SPY) over the same windows: 93.8%
-- Priced positions: 26769  ·  still open: 10537  ·  awaiting price data: 569
+- S&P 500 (SPY) over the same windows: 93.9%
+- Priced positions: 26770  ·  still open: 10538  ·  awaiting price data: 569
 - Price coverage: 97.9% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
 
 ## By member (average return, # positions)
@@ -90,8 +90,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | William Cassidy | 62.1% | 87 |
 | Kevin Hern | 61.4% | 558 |
 | Blake Moore | 60.8% | 83 |
-| Carol Devine Miller | 60.1% | 62 |
 | Lois Frankel | 59.5% | 439 |
+| Carol Devine Miller | 59.2% | 63 |
 | James Comer | 58.4% | 32 |
 | Richard W. Allen | 58.1% | 164 |
 | Peter Welch | 57.2% | 36 |
@@ -203,7 +203,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Roger Williams | 10.6% | 12 |
 | Mick Mulvaney | 9.7% | 4 |
 | David J. Taylor | 9.5% | 128 |
-| Byron Donalds | 9.0% | 47 |
+| Byron Donalds | 9.1% | 47 |
 | Kurt Schrader | 8.9% | 150 |
 | David Trone | 8.7% | 14 |
 | Katie Britt | 8.7% | 16 |
