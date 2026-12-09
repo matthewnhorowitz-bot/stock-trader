@@ -1,12 +1,12 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-09 13:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-09 14:00 UTC._
 
 ## Total
 
 - **Index (all tracked buys): 67.9%**
 - S&P 500 (SPY) over the same windows: 93.9%
-- Priced positions: 26770  ·  still open: 10538  ·  awaiting price data: 569
+- Priced positions: 26771  ·  still open: 10537  ·  awaiting price data: 569
 - Price coverage: 97.9% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
 
 ## By member (average return, # positions)
@@ -22,7 +22,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Barbara J Comstock | 391.0% | 29 |
 | Michael Fq San Nicolas | 351.8% | 1 |
 | Christopher A Coons | 317.9% | 2 |
-| William M. Cassidy | 295.7% | 1 |
+| William M. Cassidy | 296.5% | 1 |
 | Brenda Lulenar Lawrence | 287.9% | 19 |
 | Steve Chabot | 255.9% | 2 |
 | Ashley Moody | 249.2% | 3 |
@@ -36,7 +36,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Neal P. Dunn | 178.2% | 2 |
 | Gary C. Peters | 177.0% | 7 |
 | Roger W. Marshall | 176.1% | 51 |
-| John Hoeven | 146.9% | 128 |
+| John Hoeven | 147.0% | 128 |
 | David Cheston Rouzer | 144.3% | 8 |
 | Beto O'Rourke | 142.9% | 3 |
 | Michael T. McCaul | 142.8% | 108 |
@@ -49,7 +49,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Pat Roberts | 126.9% | 287 |
 | Suzan K. DelBene | 126.2% | 71 |
 | James French Hill | 124.6% | 24 |
-| Rubén Hinojosa | 122.1% | 30 |
+| Rubén Hinojosa | 122.2% | 30 |
 | Victoria Spartz | 121.8% | 21 |
 | Kathy Castor | 121.3% | 39 |
 | Shri Thanedar | 121.0% | 1 |
@@ -82,7 +82,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Tina Smith | 70.6% | 5 |
 | Katherine M. Clark | 70.2% | 155 |
 | Joseph D. Morelle | 69.3% | 1 |
-| Robert J. Wittman | 68.5% | 117 |
+| Robert J. Wittman | 68.6% | 117 |
 | Daniel S Sullivan | 65.5% | 30 |
 | Scott Franklin | 64.1% | 49 |
 | Debbie Wasserman Schultz | 64.0% | 36 |
@@ -91,8 +91,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Kevin Hern | 61.4% | 558 |
 | Blake Moore | 60.8% | 83 |
 | Lois Frankel | 59.5% | 439 |
-| Carol Devine Miller | 59.2% | 63 |
 | James Comer | 58.4% | 32 |
+| Carol Devine Miller | 58.3% | 64 |
 | Richard W. Allen | 58.1% | 164 |
 | Peter Welch | 57.2% | 36 |
 | Neal Patrick MD, Facs Dunn | 55.9% | 6 |
@@ -168,7 +168,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | William R. Timmons | 19.2% | 6 |
 | Jackie Speier | 19.2% | 3 |
 | Mike Kennedy | 18.9% | 1 |
-| Rob Bresnahan | 18.6% | 248 |
+| Rob Bresnahan | 18.7% | 248 |
 | Mike Kelly | 18.6% | 9 |
 | Jared Moskowitz | 18.4% | 229 |
 | C. Scott Franklin | 18.2% | 35 |
