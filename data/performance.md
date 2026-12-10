@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-10 14:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-10 15:00 UTC._
 
 ## Total
 
@@ -137,7 +137,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Susan A. Davis | 31.1% | 32 |
 | Joe Courtney | 30.7% | 72 |
 | Linda T. Sanchez | 29.9% | 3 |
-| Rohit Khanna | 29.8% | 139 |
+| Rohit Khanna | 29.7% | 139 |
 | Richard Dean McCormick | 28.9% | 72 |
 | Donna Shalala | 28.8% | 169 |
 | Angus S King, Jr. | 28.7% | 34 |
