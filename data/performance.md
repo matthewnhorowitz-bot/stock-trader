@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-10 19:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-10 20:00 UTC._
 
 ## Total
 
@@ -203,7 +203,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Roger Williams | 10.4% | 12 |
 | Mick Mulvaney | 9.7% | 4 |
 | David J. Taylor | 9.5% | 128 |
-| Byron Donalds | 9.3% | 47 |
+| Byron Donalds | 9.2% | 47 |
 | Kurt Schrader | 8.9% | 150 |
 | Katie Britt | 8.8% | 16 |
 | David Trone | 8.7% | 14 |
