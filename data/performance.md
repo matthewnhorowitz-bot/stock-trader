@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-10 16:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-10 17:00 UTC._
 
 ## Total
 
@@ -32,7 +32,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Richard L. Hanna | 199.5% | 91 |
 | Raul Ruiz | 189.7% | 1 |
 | Seth Moulton | 187.4% | 1 |
-| Ron L Wyden | 183.2% | 196 |
+| Ron L Wyden | 183.3% | 196 |
 | Roger W. Marshall | 178.7% | 51 |
 | Neal P. Dunn | 178.2% | 2 |
 | Gary C. Peters | 177.1% | 7 |
@@ -137,7 +137,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Susan A. Davis | 31.1% | 32 |
 | Joe Courtney | 30.7% | 72 |
 | Linda T. Sanchez | 29.9% | 3 |
-| Rohit Khanna | 29.7% | 139 |
+| Rohit Khanna | 29.8% | 139 |
 | Richard Dean McCormick | 28.9% | 72 |
 | Donna Shalala | 28.8% | 169 |
 | Angus S King, Jr. | 28.7% | 34 |
@@ -203,7 +203,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Roger Williams | 10.4% | 12 |
 | Mick Mulvaney | 9.7% | 4 |
 | David J. Taylor | 9.5% | 128 |
-| Byron Donalds | 9.3% | 47 |
+| Byron Donalds | 9.2% | 47 |
 | Kurt Schrader | 8.9% | 150 |
 | Katie Britt | 8.8% | 16 |
 | David Trone | 8.7% | 14 |
