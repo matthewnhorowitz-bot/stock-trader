@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-11 02:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-11 03:00 UTC._
 
 ## Total
 
@@ -241,7 +241,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | George Miller | 0.8% | 1 |
 | Greg Stanton | 0.6% | 94 |
 | Harriet Hageman | 0.5% | 83 |
-| Alan Armstrong | 0.3% | 322 |
+| Alan Armstrong | 0.2% | 322 |
 | Kenneth R. Buck | 0.1% | 28 |
 | Thomas R. Suozzi | 0.0% | 1 |
 | John Garamendi | 0.0% | 1 |
