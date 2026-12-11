@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-11 18:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-11 19:00 UTC._
 
 ## Total
 
@@ -223,8 +223,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | John James | 3.5% | 126 |
 | James R. Langevin | 3.1% | 182 |
 | Tommy Tuberville | 2.9% | 3 |
-| Gary Peters | 2.7% | 2 |
 | E. Scott Rigell | 2.6% | 31 |
+| Gary Peters | 2.6% | 2 |
 | Tracey Robert Mann | 2.2% | 5 |
 | Thomas MacArthur | 2.2% | 915 |
 | Bruce Westerman | 1.8% | 105 |
