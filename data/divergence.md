@@ -1,11 +1,10 @@
 # Congressional Divergence Score (Hypocrisy Score)
 
-_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-12 13:07 UTC._
+_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-12 14:08 UTC._
 
 | Member | Divergence | Votes match disclosures | Sectors |
 | --- | ---: | ---: | ---: |
 | Maria Cantwell | 100 | 0% | 1 |
-| Marc A. Veasey | 100 | 0% | 1 |
 | Michael F Bennet | 100 | 0% | 1 |
 | Mario Diaz-Balart | 100 | 0% | 2 |
 | Jacklyn S Rosen | 100 | 0% | 1 |
@@ -29,17 +28,16 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | James A. Himes | 98 | 0% | 4 |
 | Ladda Tammy Duckworth | 98 | 0% | 3 |
 | William F Hagerty, IV | 98 | 25% | 8 |
-| Emily Randall | 98 | 0% | 6 |
+| Emily Randall | 97 | 0% | 6 |
 | Frank Pallone | 96 | 0% | 6 |
-| George Whitesides | 96 | 0% | 7 |
+| Sharice Davids | 96 | 0% | 4 |
 | Michael R. Turner | 95 | 0% | 1 |
 | Doris O. Matsui | 95 | 0% | 2 |
+| George Whitesides | 95 | 0% | 7 |
 | Bernie Moreno | 95 | 0% | 2 |
-| Adam Smith | 95 | 0% | 7 |
 | Richard Blumenthal | 95 | 0% | 1 |
 | Thomas R Tillis | 94 | 0% | 9 |
-| Shri Thanedar | 94 | 0% | 6 |
-| Sharice Davids | 94 | 0% | 4 |
+| Adam Smith | 94 | 0% | 7 |
 | Robert C. "Bobby" Scott | 93 | 0% | 8 |
 | Chris Van Hollen | 93 | 0% | 5 |
 | John B. Larson | 93 | 0% | 8 |
@@ -51,22 +49,24 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Joseph D. Morelle | 88 | 0% | 8 |
 | Stephanie Bice | 88 | 0% | 1 |
 | Lance Gooden | 88 | 0% | 3 |
-| Raul Ruiz | 87 | 0% | 4 |
+| Shri Thanedar | 87 | 0% | 6 |
 | Alan Armstrong | 86 | 40% | 5 |
+| Raul Ruiz | 85 | 0% | 4 |
 | Ted Cruz | 85 | 0% | 1 |
 | Cory A Booker | 84 | 0% | 6 |
 | James M. Costa | 84 | 0% | 1 |
 | Marcy Kaptur | 84 | 0% | 1 |
 | Thomas Kean | 83 | 20% | 5 |
-| W. Gregory Steube | 82 | 0% | 1 |
+| W. Gregory Steube | 83 | 0% | 1 |
+| Marc A. Veasey | 82 | 0% | 1 |
+| Lloyd K. Smucker | 81 | 0% | 6 |
 | Scott DesJarlais | 81 | 0% | 2 |
-| Lloyd K. Smucker | 80 | 0% | 6 |
 | Tina Smith | 79 | 0% | 5 |
+| Dave Min | 77 | 0% | 1 |
 | Shelley Moore Capito | 77 | 25% | 4 |
 | Teresa Leger Fernandez | 75 | 0% | 1 |
 | Tom Cole | 74 | 50% | 2 |
 | Tommy Tuberville | 74 | 0% | 6 |
-| Dave Min | 73 | 0% | 1 |
 | Sara Jacobs | 72 | 0% | 9 |
 | Kim Schrier | 71 | 0% | 7 |
 | David Rouzer | 71 | 0% | 1 |
@@ -75,11 +75,11 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Greg Landsman | 63 | 0% | 9 |
 | James P. McGovern | 61 | 0% | 1 |
 | April McClain Delaney | 56 | 0% | 7 |
+| Morgan McGarvey | 53 | 0% | 5 |
 | John W Hickenlooper | 52 | 11% | 9 |
-| Morgan McGarvey | 52 | 0% | 5 |
 | Peter Welch | 51 | 11% | 9 |
 | Mike Kelly | 51 | 44% | 9 |
-| Julie Johnson | 50 | 22% | 9 |
+| Julie Johnson | 50 | 11% | 9 |
 | Seth Moulton | 49 | 0% | 3 |
 | David Taylor | 49 | 25% | 8 |
 | Warren Davidson | 48 | 25% | 4 |
@@ -87,9 +87,9 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Scott Franklin | 43 | 71% | 7 |
 | Andrew Garbarino | 43 | 25% | 4 |
 | Sheldon Whitehouse | 41 | 10% | 10 |
-| Debbie Wasserman Schultz | 35 | 43% | 7 |
 | John W. Rose | 35 | 0% | 3 |
 | Jefferson Shreve | 34 | 0% | 8 |
+| Debbie Wasserman Schultz | 33 | 43% | 7 |
 | Christopher A Coons | 33 | 0% | 1 |
 | Thomas R. Suozzi | 33 | 0% | 3 |
 | Cliff Bentz | 33 | 67% | 3 |
@@ -121,10 +121,10 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Harriet Hageman | 15 | 75% | 8 |
 | Tim Moore | 13 | 38% | 8 |
 | John Curtis | 12 | 44% | 9 |
-| Scott H. Peters | 11 | 38% | 8 |
 | Virginia Foxx | 11 | 11% | 9 |
 | David P. Joyce | 11 | 29% | 7 |
 | William R. Keating | 11 | 56% | 9 |
+| Scott H. Peters | 10 | 38% | 8 |
 | Lloyd Doggett | 10 | 75% | 4 |
 | Brian Mast | 9 | 43% | 7 |
 | John J McGuire | 9 | 67% | 3 |
