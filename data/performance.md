@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-12 05:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-12 06:00 UTC._
 
 ## Total
 
@@ -125,7 +125,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Susie Lee | 36.3% | 628 |
 | Josh Gottheimer | 36.2% | 1445 |
 | James E. Banks | 35.3% | 14 |
-| Gilbert Cisneros | 34.6% | 1626 |
+| Gilbert Cisneros | 34.5% | 1626 |
 | Marjorie Taylor Greene | 34.0% | 484 |
 | Donald Sternoff Beyer | 33.9% | 371 |
 | Elizabeth Fletcher | 33.2% | 23 |
