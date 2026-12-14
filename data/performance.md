@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-14 19:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-14 20:00 UTC._
 
 ## Total
 
