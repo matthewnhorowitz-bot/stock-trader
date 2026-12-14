@@ -1,6 +1,6 @@
 # Congressional Divergence Score (Hypocrisy Score)
 
-_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-14 00:02 UTC._
+_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-14 01:07 UTC._
 
 | Member | Divergence | Votes match disclosures | Sectors |
 | --- | ---: | ---: | ---: |
@@ -12,6 +12,8 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Tim Burchett | 100 | 0% | 1 |
 | Adam B. Schiff | 100 | 0% | 2 |
 | Thomas Massie | 100 | 0% | 1 |
+| Teresa Leger Fernandez | 100 | 0% | 1 |
+| John Garamendi | 100 | 0% | 4 |
 | John R Thune | 100 | 0% | 1 |
 | Mary Gay Scanlon | 100 | 0% | 1 |
 | Rick Scott | 100 | 0% | 2 |
@@ -29,7 +31,6 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Ladda Tammy Duckworth | 98 | 0% | 3 |
 | William F Hagerty, IV | 98 | 25% | 8 |
 | Frank Pallone | 96 | 0% | 6 |
-| Sharice Davids | 96 | 0% | 4 |
 | Emily Randall | 96 | 0% | 6 |
 | Michael R. Turner | 95 | 0% | 1 |
 | Doris O. Matsui | 95 | 0% | 2 |
@@ -37,55 +38,54 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Bernie Moreno | 95 | 0% | 2 |
 | Richard Blumenthal | 95 | 0% | 1 |
 | Thomas R Tillis | 94 | 0% | 9 |
+| Sharice Davids | 94 | 0% | 4 |
 | Adam Smith | 94 | 0% | 7 |
-| Robert C. "Bobby" Scott | 93 | 0% | 8 |
 | Chris Van Hollen | 93 | 0% | 5 |
 | John B. Larson | 93 | 0% | 8 |
-| John Garamendi | 93 | 0% | 4 |
-| Gus M. Bilirakis | 92 | 0% | 4 |
+| Robert C. "Bobby" Scott | 92 | 0% | 8 |
 | Lori Trahan | 92 | 0% | 1 |
+| Gus M. Bilirakis | 91 | 0% | 4 |
 | Victoria Spartz | 90 | 0% | 1 |
-| Jake Auchincloss | 90 | 0% | 1 |
+| Jake Auchincloss | 89 | 0% | 1 |
 | Joseph D. Morelle | 88 | 0% | 8 |
 | Stephanie Bice | 88 | 0% | 1 |
-| Lance Gooden | 88 | 0% | 3 |
-| Shri Thanedar | 87 | 0% | 6 |
+| Lance Gooden | 87 | 0% | 3 |
+| Shri Thanedar | 86 | 0% | 6 |
 | Alan Armstrong | 86 | 40% | 5 |
 | Raul Ruiz | 85 | 0% | 4 |
 | Ted Cruz | 85 | 0% | 1 |
 | Cory A Booker | 84 | 0% | 6 |
 | James M. Costa | 84 | 0% | 1 |
 | Marcy Kaptur | 84 | 0% | 1 |
-| Scott DesJarlais | 83 | 0% | 2 |
 | Thomas Kean | 83 | 20% | 5 |
-| W. Gregory Steube | 83 | 0% | 1 |
-| Marc A. Veasey | 82 | 0% | 1 |
-| Lloyd K. Smucker | 81 | 0% | 6 |
+| W. Gregory Steube | 82 | 0% | 1 |
+| Scott DesJarlais | 81 | 0% | 2 |
+| Marc A. Veasey | 80 | 0% | 1 |
+| Lloyd K. Smucker | 80 | 0% | 6 |
 | Tina Smith | 79 | 0% | 5 |
-| Dave Min | 77 | 0% | 1 |
 | Shelley Moore Capito | 77 | 25% | 4 |
-| Teresa Leger Fernandez | 75 | 0% | 1 |
 | Tom Cole | 74 | 50% | 2 |
-| David Rouzer | 74 | 0% | 1 |
 | Tommy Tuberville | 74 | 0% | 6 |
-| Sara Jacobs | 72 | 0% | 9 |
+| Sara Jacobs | 73 | 0% | 9 |
+| Dave Min | 73 | 0% | 1 |
 | Kim Schrier | 71 | 0% | 7 |
+| David Rouzer | 71 | 0% | 1 |
 | Brad Knott | 69 | 50% | 2 |
 | Robert B. Aderholt | 64 | 33% | 3 |
 | Greg Landsman | 63 | 0% | 9 |
 | James P. McGovern | 61 | 0% | 1 |
 | April McClain Delaney | 56 | 0% | 7 |
-| Morgan McGarvey | 53 | 0% | 5 |
 | John W Hickenlooper | 52 | 11% | 9 |
+| Morgan McGarvey | 52 | 0% | 5 |
+| Julie Johnson | 52 | 22% | 9 |
 | Peter Welch | 51 | 11% | 9 |
-| Mike Kelly | 51 | 44% | 9 |
-| Julie Johnson | 50 | 11% | 9 |
+| Mike Kelly | 50 | 44% | 9 |
 | Seth Moulton | 49 | 0% | 3 |
 | David Taylor | 49 | 25% | 8 |
 | Warren Davidson | 48 | 25% | 4 |
 | Pete Sessions | 44 | 0% | 10 |
-| Scott Franklin | 43 | 71% | 7 |
 | Andrew Garbarino | 43 | 25% | 4 |
+| Scott Franklin | 42 | 71% | 7 |
 | Sheldon Whitehouse | 41 | 10% | 10 |
 | John W. Rose | 35 | 0% | 3 |
 | Jefferson Shreve | 34 | 0% | 8 |
@@ -104,15 +104,15 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Michael Rulli | 22 | 17% | 6 |
 | Debbie Dingell | 21 | 22% | 9 |
 | Dwight Evans | 21 | 38% | 8 |
-| Jared Moskowitz | 21 | 44% | 9 |
+| Lois Frankel | 20 | 11% | 9 |
 | Kathy Castor | 20 | 25% | 4 |
 | Roger F Wicker | 20 | 0% | 1 |
+| Jared Moskowitz | 20 | 44% | 9 |
+| Zoe Lofgren | 19 | 0% | 9 |
 | Jerry Moran, | 19 | 29% | 7 |
-| David Kustoff | 19 | 20% | 5 |
 | Valerie Hoyle | 19 | 22% | 9 |
-| Lois Frankel | 18 | 11% | 9 |
-| Zoe Lofgren | 18 | 0% | 9 |
 | Brian Babin | 18 | 0% | 2 |
+| David Kustoff | 18 | 20% | 5 |
 | August Lee Pfluger | 18 | 33% | 6 |
 | Angus S King, Jr. | 17 | 44% | 9 |
 | John Fetterman | 17 | 60% | 5 |
@@ -121,10 +121,10 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Harriet Hageman | 15 | 75% | 8 |
 | Tim Moore | 13 | 38% | 8 |
 | John Curtis | 12 | 44% | 9 |
-| Virginia Foxx | 11 | 11% | 9 |
 | David P. Joyce | 11 | 29% | 7 |
 | William R. Keating | 11 | 56% | 9 |
 | Scott H. Peters | 10 | 38% | 8 |
+| Virginia Foxx | 10 | 11% | 9 |
 | Lloyd Doggett | 10 | 75% | 4 |
 | Brian Mast | 9 | 43% | 7 |
 | John J McGuire | 9 | 67% | 3 |
