@@ -1,12 +1,12 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-14 04:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-14 05:00 UTC._
 
 ## Total
 
 - **Index (all tracked buys): 66.4%**
 - S&P 500 (SPY) over the same windows: 95.3%
-- Priced positions: 26806  ·  still open: 10569  ·  awaiting price data: 569
+- Priced positions: 26807  ·  still open: 10569  ·  awaiting price data: 569
 - Price coverage: 97.9% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
 
 ## By member (average return, # positions)
@@ -258,7 +258,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Cindy Axne | -3.2% | 78 |
 | Tom Malinowski | -3.7% | 163 |
 | Andrew Garbarino | -3.8% | 5 |
-| David Taylor | -4.5% | 17 |
+| David Taylor | -4.2% | 18 |
 | Tim Walberg | -5.0% | 13 |
 | Charles J. "Chuck" Fleischmann | -6.8% | 9 |
 | Rodney Leland Blum | -6.9% | 4 |
