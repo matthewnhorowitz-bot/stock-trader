@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T18:01:00.063Z",
+  "generatedAt": "2026-12-15T19:01:12.344Z",
   "method": "divergence score (votes vs. money), 0=aligned 100=hypocrisy",
   "members": [
     {
@@ -18118,9 +18118,9 @@
         {
           "sector": "Technology",
           "voteStance": 1,
-          "portfolioStance": 0.126,
+          "portfolioStance": 0.166,
           "divergence": 0,
-          "exposure": 899045,
+          "exposure": 979048,
           "aligned": true,
           "tickers": [
             "NVDA",
@@ -18150,9 +18150,9 @@
         {
           "sector": "Consumer Defensive",
           "voteStance": 1,
-          "portfolioStance": 0.107,
+          "portfolioStance": 0.11,
           "divergence": 0,
-          "exposure": 363020,
+          "exposure": 364021,
           "aligned": true,
           "tickers": [
             "EL",
@@ -18160,7 +18160,8 @@
             "ACI",
             "CHD",
             "FMX",
-            "WMT"
+            "WMT",
+            "ELF"
           ],
           "example": {
             "title": "JUST Act of 2025",
@@ -18172,9 +18173,9 @@
         {
           "sector": "Financial Services",
           "voteStance": 1,
-          "portfolioStance": 0.406,
+          "portfolioStance": 0.401,
           "divergence": 0,
-          "exposure": 286027,
+          "exposure": 287028,
           "aligned": true,
           "tickers": [
             "BHF",
@@ -18224,9 +18225,9 @@
         {
           "sector": "Healthcare",
           "voteStance": 0.971,
-          "portfolioStance": 0.22,
+          "portfolioStance": 0.148,
           "divergence": 0,
-          "exposure": 241024,
+          "exposure": 256025,
           "aligned": true,
           "tickers": [
             "UNH",
@@ -18272,6 +18273,26 @@
           }
         },
         {
+          "sector": "Energy",
+          "voteStance": 0.565,
+          "portfolioStance": 0.145,
+          "divergence": 0,
+          "exposure": 110012,
+          "aligned": true,
+          "tickers": [
+            "BP",
+            "CHX",
+            "COP",
+            "WMB"
+          ],
+          "example": {
+            "title": "Prohibit Corrupt Russia Oil Deals Act",
+            "action": "cosponsor",
+            "billStance": -1,
+            "recordStance": -1
+          }
+        },
+        {
           "sector": "Basic Materials",
           "voteStance": -1,
           "portfolioStance": -0.182,
@@ -18284,26 +18305,6 @@
           ],
           "example": {
             "title": "Rare Earth Magnet Security Act of 2025",
-            "action": "cosponsor",
-            "billStance": -1,
-            "recordStance": -1
-          }
-        },
-        {
-          "sector": "Energy",
-          "voteStance": 0.565,
-          "portfolioStance": 0.156,
-          "divergence": 0,
-          "exposure": 109011,
-          "aligned": true,
-          "tickers": [
-            "BP",
-            "CHX",
-            "COP",
-            "WMB"
-          ],
-          "example": {
-            "title": "Prohibit Corrupt Russia Oil Deals Act",
             "action": "cosponsor",
             "billStance": -1,
             "recordStance": -1
