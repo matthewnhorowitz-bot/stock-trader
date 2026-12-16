@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-16 15:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-16 16:00 UTC._
 
 ## Total
 
@@ -33,7 +33,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Seth Moulton | 181.8% | 1 |
 | Raul Ruiz | 180.6% | 1 |
 | Roger W. Marshall | 179.2% | 51 |
-| Ron L Wyden | 172.1% | 196 |
+| Ron L Wyden | 172.2% | 196 |
 | Neal P. Dunn | 169.1% | 2 |
 | Gary C. Peters | 165.3% | 7 |
 | Warren Davidson | 145.8% | 2 |
@@ -204,7 +204,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | David Trone | 8.7% | 14 |
 | Ed Whitfield | 8.5% | 56 |
 | Scott Scott Franklin | 8.2% | 50 |
-| Byron Donalds | 8.0% | 47 |
+| Byron Donalds | 7.9% | 47 |
 | Adam Kinzinger | 7.9% | 17 |
 | David J. Taylor | 7.1% | 129 |
 | John Boozman | 6.8% | 251 |
