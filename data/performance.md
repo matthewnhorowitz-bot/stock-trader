@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-16 13:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-16 14:00 UTC._
 
 ## Total
 
@@ -138,7 +138,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Markwayne Mullin | 27.8% | 272 |
 | Joe Courtney | 27.7% | 72 |
 | Richard Dean McCormick | 26.7% | 72 |
-| Rohit Khanna | 26.7% | 139 |
+| Rohit Khanna | 26.6% | 139 |
 | Earl Blumenauer | 26.1% | 239 |
 | Angus S King, Jr. | 25.9% | 34 |
 | Kathy Manning | 25.3% | 276 |
