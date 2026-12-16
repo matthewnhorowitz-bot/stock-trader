@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-16 08:51 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-16 09:00 UTC._
 
 ## Total
 
@@ -56,7 +56,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Kathy Castor | 116.9% | 39 |
 | Neal Patrick Dunn MD, FACS | 113.3% | 1 |
 | Lamar Smith | 111.1% | 222 |
-| Scott H. Peters | 109.1% | 105 |
+| Scott H. Peters | 109.2% | 105 |
 | Justin Amash | 105.9% | 11 |
 | Gary C Peters | 101.8% | 50 |
 | Mark Green | 100.4% | 463 |
@@ -76,13 +76,13 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Deborah K. Ross | 73.0% | 21 |
 | David P. Joyce | 72.7% | 76 |
 | Morgan McGarvey | 70.6% | 9 |
+| A. Mitchell McConnell, Jr. | 70.3% | 38 |
 | Jerry Moran, | 69.9% | 75 |
 | John Rutherford | 69.8% | 165 |
 | Joseph D. Morelle | 69.3% | 1 |
-| A. Mitchell McConnell, Jr. | 68.7% | 38 |
 | Michael K. Simpson | 67.3% | 34 |
 | Katherine M. Clark | 66.9% | 155 |
-| Robert J. Wittman | 66.2% | 117 |
+| Robert J. Wittman | 66.3% | 117 |
 | Debbie Wasserman Schultz | 62.1% | 36 |
 | Scott Franklin | 61.3% | 49 |
 | Daniel S Sullivan | 60.0% | 30 |
@@ -138,7 +138,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Markwayne Mullin | 27.8% | 272 |
 | Joe Courtney | 27.7% | 72 |
 | Richard Dean McCormick | 26.7% | 72 |
-| Rohit Khanna | 26.6% | 139 |
+| Rohit Khanna | 26.7% | 139 |
 | Earl Blumenauer | 26.1% | 239 |
 | Angus S King, Jr. | 25.9% | 34 |
 | Kathy Manning | 25.3% | 276 |
@@ -244,7 +244,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Kenneth R. Buck | -0.2% | 28 |
 | Maria Elvira Salazar | -0.5% | 105 |
 | Kenny Marchant | -0.6% | 40 |
-| Ro Khanna | -0.7% | 49 |
+| Ro Khanna | -0.6% | 49 |
 | Valerie Hoyle | -0.9% | 193 |
 | Michael C. Burgess | -0.9% | 42 |
 | Cleo Fields | -1.2% | 188 |
@@ -258,7 +258,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Tom Malinowski | -3.7% | 163 |
 | Andrew Garbarino | -3.8% | 5 |
 | David Taylor | -6.1% | 18 |
-| Tim Walberg | -6.3% | 13 |
+| Tim Walberg | -6.2% | 13 |
 | Rodney Leland Blum | -6.9% | 4 |
 | Charles J. "Chuck" Fleischmann | -7.5% | 9 |
 | Thomas Kean | -7.5% | 3 |
@@ -267,9 +267,9 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | John W Hickenlooper | -9.5% | 38 |
 | David A. Trott | -10.2% | 89 |
 | Brandon Gill | -10.5% | 5 |
+| Mitch McConnell | -11.0% | 1 |
 | Mark R Meadows | -11.0% | 5 |
 | Michael Rulli | -11.3% | 18 |
-| Mitch McConnell | -11.8% | 1 |
 | Ron Estes | -12.1% | 6 |
 | James E Banks | -12.2% | 16 |
 | Eric Cantor | -15.1% | 1 |
