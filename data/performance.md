@@ -1,12 +1,12 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-16 21:16 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-16 21:23 UTC._
 
 ## Total
 
 - **Index (all tracked buys): 65.3%**
 - S&P 500 (SPY) over the same windows: 83.4%
-- Priced positions: 26867  ·  still open: 10286  ·  awaiting price data: 577
+- Priced positions: 26868  ·  still open: 10286  ·  awaiting price data: 576
 - Price coverage: 97.9% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
 
 ## By member (average return, # positions)
@@ -128,7 +128,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Marjorie Taylor Greene | 34.0% | 484 |
 | Donald Sternoff Beyer | 33.0% | 371 |
 | Elizabeth Fletcher | 32.8% | 23 |
-| Gilbert Cisneros | 32.4% | 1665 |
+| Gilbert Cisneros | 32.4% | 1666 |
 | Susan A. Davis | 31.1% | 32 |
 | Daniel Crenshaw | 30.0% | 17 |
 | Sara Jacobs | 29.9% | 10 |
