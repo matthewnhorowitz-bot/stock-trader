@@ -1,6 +1,6 @@
 # Congressional Divergence Score (Hypocrisy Score)
 
-_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-16 18:08 UTC._
+_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-16 19:02 UTC._
 
 | Member | Divergence | Votes match disclosures | Sectors |
 | --- | ---: | ---: | ---: |
@@ -28,9 +28,9 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | James A. Himes | 98 | 0% | 4 |
 | Ladda Tammy Duckworth | 98 | 0% | 3 |
 | William F Hagerty, IV | 98 | 25% | 8 |
-| Emily Randall | 97 | 0% | 6 |
 | Frank Pallone | 96 | 0% | 6 |
 | Sharice Davids | 96 | 0% | 4 |
+| Emily Randall | 96 | 0% | 6 |
 | Michael R. Turner | 95 | 0% | 1 |
 | Doris O. Matsui | 95 | 0% | 2 |
 | George Whitesides | 95 | 0% | 7 |
@@ -38,13 +38,13 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Richard Blumenthal | 95 | 0% | 1 |
 | Thomas R Tillis | 94 | 0% | 9 |
 | Adam Smith | 94 | 0% | 7 |
-| Robert C. "Bobby" Scott | 93 | 0% | 8 |
 | Chris Van Hollen | 93 | 0% | 5 |
 | John B. Larson | 93 | 0% | 8 |
 | John Garamendi | 93 | 0% | 4 |
+| Robert C. "Bobby" Scott | 92 | 0% | 8 |
 | Lori Trahan | 92 | 0% | 1 |
 | Gus M. Bilirakis | 91 | 0% | 4 |
-| Victoria Spartz | 91 | 0% | 1 |
+| Victoria Spartz | 90 | 0% | 1 |
 | Jake Auchincloss | 90 | 0% | 1 |
 | Joseph D. Morelle | 88 | 0% | 8 |
 | Stephanie Bice | 88 | 0% | 1 |
@@ -66,9 +66,9 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Teresa Leger Fernandez | 75 | 0% | 1 |
 | Tom Cole | 74 | 50% | 2 |
 | Tommy Tuberville | 74 | 0% | 6 |
+| David Rouzer | 73 | 0% | 1 |
 | Sara Jacobs | 72 | 0% | 9 |
 | Kim Schrier | 71 | 0% | 7 |
-| David Rouzer | 71 | 0% | 1 |
 | Brad Knott | 69 | 50% | 2 |
 | Robert B. Aderholt | 64 | 33% | 3 |
 | Greg Landsman | 63 | 0% | 9 |
