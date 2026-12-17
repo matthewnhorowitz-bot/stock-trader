@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-17 19:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-17 20:00 UTC._
 
 ## Total
 
@@ -81,7 +81,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Joseph D. Morelle | 69.3% | 1 |
 | Katherine M. Clark | 67.6% | 155 |
 | Michael K. Simpson | 67.3% | 34 |
-| Grace Meng | 66.8% | 7 |
+| Grace Meng | 66.9% | 7 |
 | Robert J. Wittman | 66.2% | 117 |
 | Debbie Wasserman Schultz | 62.1% | 36 |
 | Scott Franklin | 61.1% | 49 |
