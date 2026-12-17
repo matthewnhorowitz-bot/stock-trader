@@ -1,12 +1,12 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-17 18:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-17 19:00 UTC._
 
 ## Total
 
 - **Index (all tracked buys): 65.3%**
 - S&P 500 (SPY) over the same windows: 84.0%
-- Priced positions: 26881  ·  still open: 10291  ·  awaiting price data: 576
+- Priced positions: 26882  ·  still open: 10292  ·  awaiting price data: 576
 - Price coverage: 97.9% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
 
 ## By member (average return, # positions)
@@ -17,7 +17,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Brian Babin | 733.1% | 6 |
 | Barbara J. Comstock | 622.5% | 2 |
 | Charlie Joseph Crist | 508.1% | 1 |
-| Sheldon Whitehouse | 505.4% | 445 |
+| Sheldon Whitehouse | 505.5% | 445 |
 | Luis V. Gutierrez | 477.4% | 6 |
 | Michael Fq San Nicolas | 404.7% | 1 |
 | Barbara J Comstock | 380.0% | 29 |
@@ -28,12 +28,12 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Steve Chabot | 255.9% | 2 |
 | Brian Higgins | 236.4% | 1 |
 | Michael Waltz | 210.8% | 2 |
-| Susan M Collins | 202.4% | 188 |
-| Richard L. Hanna | 192.0% | 91 |
+| Susan M Collins | 202.5% | 188 |
+| Richard L. Hanna | 192.1% | 91 |
 | Seth Moulton | 181.8% | 1 |
 | Raul Ruiz | 180.6% | 1 |
 | Roger W. Marshall | 180.0% | 51 |
-| Ron L Wyden | 173.2% | 196 |
+| Ron L Wyden | 173.1% | 196 |
 | Neal P. Dunn | 169.1% | 2 |
 | Gary C. Peters | 165.2% | 7 |
 | Warren Davidson | 145.8% | 2 |
@@ -55,7 +55,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Victoria Spartz | 117.2% | 21 |
 | Kathy Castor | 116.9% | 39 |
 | Neal Patrick Dunn MD, FACS | 113.3% | 1 |
-| Lamar Smith | 110.9% | 222 |
+| Lamar Smith | 111.0% | 222 |
 | Scott H. Peters | 109.0% | 105 |
 | Justin Amash | 105.9% | 11 |
 | Gary C Peters | 101.7% | 50 |
@@ -71,9 +71,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Joseph Manchin, III | 78.2% | 1 |
 | Hakeem S. Jeffries | 78.2% | 7 |
 | Lloyd Doggett | 77.4% | 216 |
-| Shelley M Capito | 77.2% | 345 |
-| Grace Meng | 77.1% | 6 |
-| Deborah K. Ross | 76.3% | 21 |
+| Shelley M Capito | 77.3% | 345 |
+| Deborah K. Ross | 76.4% | 21 |
 | David P. Joyce | 72.7% | 76 |
 | A. Mitchell McConnell, Jr. | 71.0% | 38 |
 | Morgan McGarvey | 70.6% | 9 |
@@ -82,12 +81,13 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Joseph D. Morelle | 69.3% | 1 |
 | Katherine M. Clark | 67.6% | 155 |
 | Michael K. Simpson | 67.3% | 34 |
+| Grace Meng | 66.8% | 7 |
 | Robert J. Wittman | 66.2% | 117 |
 | Debbie Wasserman Schultz | 62.1% | 36 |
 | Scott Franklin | 61.1% | 49 |
 | Daniel S Sullivan | 59.9% | 30 |
 | William Cassidy | 58.9% | 87 |
-| Nancy Pelosi | 56.8% | 98 |
+| Nancy Pelosi | 56.9% | 98 |
 | Kevin Hern | 56.7% | 558 |
 | Blake Moore | 56.6% | 83 |
 | Lois Frankel | 56.0% | 439 |
@@ -142,7 +142,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Rohit Khanna | 26.6% | 139 |
 | Earl Blumenauer | 26.1% | 239 |
 | Kathy Manning | 25.3% | 276 |
-| Daniel Goldman | 24.9% | 369 |
+| Daniel Goldman | 25.0% | 369 |
 | Robert E. Latta | 24.8% | 26 |
 | Steve Cohen | 24.4% | 20 |
 | Austin Scott | 23.3% | 42 |
@@ -193,7 +193,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Thomas J. Rooney | 11.4% | 249 |
 | Peter Meijer | 11.4% | 18 |
 | Brian Mast | 11.2% | 31 |
-| Rick Larsen | 10.9% | 48 |
+| Rick Larsen | 11.0% | 48 |
 | Zoe Lofgren | 10.9% | 159 |
 | Julie Johnson | 10.5% | 117 |
 | Mike Kelly | 10.4% | 9 |
@@ -207,7 +207,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Scott Scott Franklin | 7.9% | 50 |
 | Adam Kinzinger | 7.9% | 17 |
 | David J. Taylor | 7.2% | 129 |
-| John Boozman | 7.0% | 251 |
+| John Boozman | 7.1% | 251 |
 | Tom Rice | 6.5% | 5 |
 | Roger Williams | 5.9% | 12 |
 | Katie Britt | 5.9% | 16 |
