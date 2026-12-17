@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-17 00:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-17 01:00 UTC._
 
 ## Total
 
@@ -17,7 +17,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Brian Babin | 733.1% | 6 |
 | Barbara J. Comstock | 622.5% | 2 |
 | Charlie Joseph Crist | 508.1% | 1 |
-| Sheldon Whitehouse | 505.2% | 445 |
+| Sheldon Whitehouse | 505.1% | 445 |
 | Luis V. Gutierrez | 477.4% | 6 |
 | Michael Fq San Nicolas | 404.7% | 1 |
 | Barbara J Comstock | 380.0% | 29 |
@@ -33,7 +33,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Seth Moulton | 181.8% | 1 |
 | Raul Ruiz | 180.6% | 1 |
 | Roger W. Marshall | 180.0% | 51 |
-| Ron L Wyden | 173.2% | 196 |
+| Ron L Wyden | 173.1% | 196 |
 | Neal P. Dunn | 169.1% | 2 |
 | Gary C. Peters | 165.2% | 7 |
 | Warren Davidson | 145.8% | 2 |
