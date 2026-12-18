@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:08:33.880Z",
+  "generatedAt": "2026-12-18T12:09:15.154Z",
   "method": "divergence score (votes vs. money), 0=aligned 100=hypocrisy",
   "members": [
     {
@@ -1481,9 +1481,9 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.938,
+          "voteStance": 0.94,
           "portfolioStance": -1,
-          "divergence": 0.938,
+          "divergence": 0.94,
           "exposure": 100001,
           "aligned": false,
           "tickers": [
@@ -12581,7 +12581,7 @@
             "COIN"
           ],
           "example": {
-            "title": "TRUST Act of 2025",
+            "title": "Financial Services Innovation Act of 2026",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -12589,7 +12589,7 @@
         },
         {
           "sector": "Healthcare",
-          "voteStance": 1,
+          "voteStance": 0.882,
           "portfolioStance": 0.088,
           "divergence": 0,
           "exposure": 548028,
@@ -12600,10 +12600,10 @@
             "GNPX"
           ],
           "example": {
-            "title": "To amend title XIX of the Social Security to permit a State plan to provide for making medical assistance available to certain disabled adult children under the Medicaid program.",
+            "title": "To amend section 232 and section 242 of the National Housing Act to prohibit the Secretary of Housing and Urban Development from insuring mortgages for hospitals if the mortgagor is foreign owned, and for other purposes.",
             "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
+            "billStance": -1,
+            "recordStance": -1
           }
         },
         {
@@ -21930,7 +21930,7 @@
       "sectors": [
         {
           "sector": "Technology",
-          "voteStance": 0.85,
+          "voteStance": 1,
           "portfolioStance": 0.5,
           "divergence": 0,
           "exposure": 200003,
