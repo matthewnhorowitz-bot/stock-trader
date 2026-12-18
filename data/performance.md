@@ -1,12 +1,12 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-18 15:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-18 16:00 UTC._
 
 ## Total
 
 - **Index (all tracked buys): 65.9%**
-- S&P 500 (SPY) over the same windows: 84.0%
-- Priced positions: 26882  ·  still open: 10292  ·  awaiting price data: 576
+- S&P 500 (SPY) over the same windows: 84.1%
+- Priced positions: 26885  ·  still open: 10295  ·  awaiting price data: 576
 - Price coverage: 97.9% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
 
 ## By member (average return, # positions)
@@ -184,7 +184,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | C. Scott Franklin | 13.5% | 35 |
 | Michael Garcia | 13.5% | 20 |
 | Brad Ashford | 13.1% | 5 |
-| Jefferson Shreve | 13.0% | 173 |
+| Jefferson Shreve | 13.1% | 173 |
 | Kim Schrier | 12.7% | 3 |
 | Mikie Sherrill | 12.5% | 38 |
 | Charles J. Chuck Fleischmann | 12.5% | 57 |
@@ -237,6 +237,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Cleo Fields | 1.4% | 188 |
 | Abigail Spanberger | 1.0% | 2 |
 | George Miller | 0.8% | 1 |
+| Thomas Kean | 0.8% | 6 |
 | Sheri Biggs | 0.6% | 50 |
 | Greg Stanton | 0.6% | 94 |
 | Alan Armstrong | 0.3% | 317 |
@@ -250,7 +251,6 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Harriet Hageman | -0.8% | 83 |
 | Michael C. Burgess | -0.9% | 42 |
 | Mitch McConnell | -1.1% | 2 |
-| Thomas Kean | -1.3% | 3 |
 | Fred Upton | -1.7% | 7 |
 | Ed Perlmutter | -1.8% | 35 |
 | Greg Landsman | -1.9% | 55 |
