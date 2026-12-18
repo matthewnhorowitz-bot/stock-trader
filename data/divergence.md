@@ -1,6 +1,6 @@
 # Congressional Divergence Score (Hypocrisy Score)
 
-_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-18 10:01 UTC._
+_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-18 11:08 UTC._
 
 | Member | Divergence | Votes match disclosures | Sectors |
 | --- | ---: | ---: | ---: |
@@ -29,7 +29,6 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Ladda Tammy Duckworth | 98 | 0% | 3 |
 | William F Hagerty, IV | 98 | 25% | 8 |
 | Frank Pallone | 96 | 0% | 6 |
-| Sharice Davids | 96 | 0% | 4 |
 | Emily Randall | 96 | 0% | 6 |
 | Michael R. Turner | 95 | 0% | 1 |
 | Doris O. Matsui | 95 | 0% | 2 |
@@ -37,14 +36,15 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Bernie Moreno | 95 | 0% | 2 |
 | Richard Blumenthal | 95 | 0% | 1 |
 | Thomas R Tillis | 94 | 0% | 9 |
+| Sharice Davids | 94 | 0% | 4 |
 | Adam Smith | 94 | 0% | 7 |
+| Robert C. "Bobby" Scott | 93 | 0% | 8 |
 | Chris Van Hollen | 93 | 0% | 5 |
 | John B. Larson | 93 | 0% | 8 |
-| Robert C. "Bobby" Scott | 92 | 0% | 8 |
-| Gus M. Bilirakis | 92 | 0% | 4 |
 | Lori Trahan | 92 | 0% | 1 |
 | John Garamendi | 92 | 0% | 4 |
-| Victoria Spartz | 90 | 0% | 1 |
+| Gus M. Bilirakis | 91 | 0% | 4 |
+| Victoria Spartz | 91 | 0% | 1 |
 | Jake Auchincloss | 89 | 0% | 1 |
 | Joseph D. Morelle | 88 | 0% | 8 |
 | Stephanie Bice | 88 | 0% | 1 |
@@ -55,20 +55,20 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Cory A Booker | 84 | 0% | 6 |
 | James M. Costa | 84 | 0% | 1 |
 | Marcy Kaptur | 84 | 0% | 1 |
-| Scott DesJarlais | 83 | 0% | 2 |
 | Thomas Kean | 83 | 20% | 5 |
 | W. Gregory Steube | 82 | 0% | 1 |
+| Scott DesJarlais | 81 | 0% | 2 |
 | Marc A. Veasey | 80 | 0% | 1 |
 | Lloyd K. Smucker | 80 | 0% | 6 |
 | Tina Smith | 79 | 0% | 5 |
 | Shelley Moore Capito | 77 | 25% | 4 |
 | Tom Cole | 74 | 50% | 2 |
-| David Rouzer | 74 | 0% | 1 |
 | Tommy Tuberville | 74 | 0% | 6 |
 | Dave Min | 73 | 0% | 1 |
 | Sara Jacobs | 72 | 0% | 9 |
 | Kim Schrier | 71 | 0% | 7 |
 | Teresa Leger Fernandez | 71 | 0% | 1 |
+| David Rouzer | 71 | 0% | 1 |
 | Brad Knott | 69 | 50% | 2 |
 | Robert B. Aderholt | 64 | 33% | 3 |
 | Mark Messmer | 64 | 0% | 1 |
@@ -109,12 +109,12 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Roger F Wicker | 20 | 0% | 1 |
 | Jared Moskowitz | 20 | 44% | 9 |
 | Jerry Moran, | 19 | 29% | 7 |
-| David Kustoff | 19 | 20% | 5 |
 | Valerie Hoyle | 19 | 22% | 9 |
-| Lois Frankel | 18 | 11% | 9 |
 | Zoe Lofgren | 18 | 0% | 9 |
 | Brian Babin | 18 | 0% | 2 |
+| David Kustoff | 18 | 20% | 5 |
 | August Lee Pfluger | 18 | 33% | 6 |
+| Lois Frankel | 17 | 11% | 9 |
 | Angus S King, Jr. | 17 | 44% | 9 |
 | John Fetterman | 17 | 60% | 5 |
 | Michael K. Simpson | 16 | 13% | 8 |
@@ -142,12 +142,12 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Rick Larsen | 3 | 50% | 8 |
 | John James | 3 | 40% | 10 |
 | Ro Khanna | 3 | 78% | 9 |
-| Gilbert Cisneros | 2 | 78% | 9 |
 | James Comer | 2 | 63% | 8 |
 | Sheri Biggs | 2 | 63% | 8 |
 | John Hoeven | 1 | 86% | 7 |
 | Nancy Pelosi | 1 | 71% | 7 |
 | John Rutherford | 1 | 78% | 9 |
+| Gilbert Cisneros | 1 | 78% | 9 |
 | Jonathan Jackson | 1 | 90% | 10 |
 | Greg Stanton | 1 | 11% | 9 |
 | Bruce Westerman | 1 | 75% | 8 |
