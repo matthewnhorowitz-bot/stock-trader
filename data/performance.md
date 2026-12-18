@@ -1,12 +1,12 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-18 22:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-18 22:13 UTC._
 
 ## Total
 
 - **Index (all tracked buys): 65.9%**
-- S&P 500 (SPY) over the same windows: 84.1%
-- Priced positions: 26885  ·  still open: 10295  ·  awaiting price data: 576
+- S&P 500 (SPY) over the same windows: 84.3%
+- Priced positions: 26888  ·  still open: 10297  ·  awaiting price data: 576
 - Price coverage: 97.9% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
 
 ## By member (average return, # positions)
@@ -55,8 +55,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | W. Greg Steube | 117.9% | 2 |
 | Victoria Spartz | 113.3% | 21 |
 | Neal Patrick Dunn MD, FACS | 113.3% | 1 |
-| Lamar Smith | 112.5% | 222 |
-| Scott H. Peters | 109.9% | 105 |
+| Lamar Smith | 112.6% | 222 |
+| Scott H. Peters | 110.0% | 105 |
 | Justin Amash | 105.9% | 11 |
 | Gary C Peters | 100.9% | 50 |
 | Mark Green | 100.4% | 463 |
@@ -178,7 +178,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Francis Rooney | 15.1% | 19 |
 | Ed Case | 15.1% | 15 |
 | Greg Steube | 15.0% | 12 |
-| Thomas H. Kean | 14.9% | 88 |
+| Thomas H. Kean | 14.8% | 91 |
 | Patrick J Toomey | 14.4% | 84 |
 | Jonathan Jackson | 14.3% | 124 |
 | C. Scott Franklin | 13.5% | 35 |
