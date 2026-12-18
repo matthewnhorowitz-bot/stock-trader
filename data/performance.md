@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-18 13:20 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-18 14:00 UTC._
 
 ## Total
 
@@ -36,7 +36,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Ron L Wyden | 177.0% | 196 |
 | Gary C. Peters | 168.2% | 7 |
 | Neal P. Dunn | 167.0% | 2 |
-| John Hoeven | 142.9% | 128 |
+| John Hoeven | 143.0% | 128 |
 | Michael T. McCaul | 141.9% | 108 |
 | Warren Davidson | 141.0% | 2 |
 | Debbie Dingell | 137.6% | 100 |
@@ -98,7 +98,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Tammy Duckworth | 55.4% | 4 |
 | James Comer | 54.7% | 32 |
 | Richard W. Allen | 54.1% | 164 |
-| David A Perdue , Jr | 53.6% | 1255 |
+| David A Perdue , Jr | 53.5% | 1255 |
 | John Curtis | 52.6% | 128 |
 | Kelly Louise Morrison | 52.1% | 13 |
 | Cheri Bustos | 52.0% | 13 |
@@ -107,7 +107,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Michael Patrick Guest | 50.2% | 48 |
 | Vicente Gonzalez | 50.0% | 1 |
 | Raúl M. Grijalva | 47.0% | 47 |
-| Virginia Foxx | 46.8% | 602 |
+| Virginia Foxx | 46.9% | 602 |
 | Bob Gibbs | 46.7% | 94 |
 | Brad Knott | 43.5% | 2 |
 | Dan Newhouse | 43.4% | 110 |
