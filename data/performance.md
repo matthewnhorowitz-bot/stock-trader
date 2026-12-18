@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-18 07:01 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-18 08:00 UTC._
 
 ## Total
 
@@ -197,7 +197,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Zoe Lofgren | 11.0% | 159 |
 | Brian Mast | 10.9% | 31 |
 | Julie Johnson | 10.8% | 117 |
-| Byron Donalds | 10.3% | 47 |
+| Byron Donalds | 10.4% | 47 |
 | Peter Allen Stauber | 10.1% | 1 |
 | Mick Mulvaney | 9.7% | 4 |
 | Kurt Schrader | 8.9% | 150 |
