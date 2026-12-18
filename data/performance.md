@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-18 01:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-18 02:00 UTC._
 
 ## Total
 
@@ -202,7 +202,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Peter Allen Stauber | 9.3% | 1 |
 | Kurt Schrader | 8.9% | 150 |
 | David Trone | 8.7% | 14 |
-| Byron Donalds | 8.7% | 47 |
+| Byron Donalds | 8.6% | 47 |
 | Ed Whitfield | 8.5% | 56 |
 | Scott Scott Franklin | 7.9% | 50 |
 | Adam Kinzinger | 7.9% | 17 |
