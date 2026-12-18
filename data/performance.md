@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-18 22:13 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-18 22:25 UTC._
 
 ## Total
 
@@ -46,7 +46,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Gary Palmer | 134.2% | 182 |
 | Daniel Meuser | 132.4% | 9 |
 | Rubén Hinojosa | 126.8% | 30 |
-| James French Hill | 122.8% | 24 |
+| James French Hill | 122.9% | 24 |
 | Shri Thanedar | 121.0% | 1 |
 | Suzan K. DelBene | 119.5% | 71 |
 | Pat Roberts | 119.0% | 287 |
@@ -235,9 +235,9 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Bill Flores | 1.4% | 220 |
 | Doug Lamborn | 1.4% | 34 |
 | Cleo Fields | 1.4% | 188 |
+| Thomas Kean | 1.0% | 6 |
 | Abigail Spanberger | 1.0% | 2 |
 | George Miller | 0.8% | 1 |
-| Thomas Kean | 0.8% | 6 |
 | Sheri Biggs | 0.6% | 50 |
 | Greg Stanton | 0.6% | 94 |
 | Alan Armstrong | 0.3% | 317 |
