@@ -1,6 +1,6 @@
 # Congressional Divergence Score (Hypocrisy Score)
 
-_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-18 23:02 UTC._
+_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-19 00:11 UTC._
 
 | Member | Divergence | Votes match disclosures | Sectors |
 | --- | ---: | ---: | ---: |
@@ -49,22 +49,22 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Joseph D. Morelle | 88 | 0% | 8 |
 | Stephanie Bice | 88 | 0% | 1 |
 | Lance Gooden | 88 | 0% | 3 |
-| Shri Thanedar | 87 | 0% | 6 |
+| Shri Thanedar | 86 | 0% | 6 |
 | Raul Ruiz | 85 | 0% | 4 |
 | Ted Cruz | 85 | 0% | 1 |
 | Cory A Booker | 84 | 0% | 6 |
 | James M. Costa | 84 | 0% | 1 |
 | Marcy Kaptur | 84 | 0% | 1 |
-| W. Gregory Steube | 83 | 0% | 1 |
-| Marc A. Veasey | 82 | 0% | 1 |
-| Lloyd K. Smucker | 81 | 0% | 6 |
+| W. Gregory Steube | 82 | 0% | 1 |
 | Scott DesJarlais | 81 | 0% | 2 |
+| Marc A. Veasey | 80 | 0% | 1 |
+| Lloyd K. Smucker | 80 | 0% | 6 |
 | Tina Smith | 79 | 0% | 5 |
+| Dave Min | 79 | 0% | 1 |
 | Shelley Moore Capito | 77 | 25% | 4 |
 | Tom Cole | 74 | 50% | 2 |
 | Tommy Tuberville | 74 | 0% | 6 |
 | Thomas Kean | 74 | 20% | 5 |
-| Dave Min | 73 | 0% | 1 |
 | Sara Jacobs | 72 | 0% | 9 |
 | Kim Schrier | 71 | 0% | 7 |
 | Teresa Leger Fernandez | 71 | 0% | 1 |
@@ -91,9 +91,9 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Sheldon Whitehouse | 41 | 10% | 10 |
 | John W. Rose | 35 | 0% | 3 |
 | Jefferson Shreve | 34 | 0% | 8 |
-| Debbie Wasserman Schultz | 33 | 43% | 7 |
 | Thomas R. Suozzi | 33 | 0% | 3 |
 | Cliff Bentz | 33 | 67% | 3 |
+| Debbie Wasserman Schultz | 32 | 43% | 7 |
 | Susie Lee | 32 | 33% | 9 |
 | Diana Harshbarger | 31 | 29% | 7 |
 | Laurel Lee | 30 | 33% | 6 |
