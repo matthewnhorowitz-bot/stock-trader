@@ -1,12 +1,12 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-19 12:45 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-19 13:00 UTC._
 
 ## Total
 
 - **Index (all tracked buys): 66.5%**
-- S&P 500 (SPY) over the same windows: 84.3%
-- Priced positions: 26888  ·  still open: 10297  ·  awaiting price data: 576
+- S&P 500 (SPY) over the same windows: 84.2%
+- Priced positions: 26888  ·  still open: 10296  ·  awaiting price data: 576
 - Price coverage: 97.9% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
 
 ## By member (average return, # positions)
@@ -177,8 +177,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Trey Hollingsworth | 15.3% | 54 |
 | Francis Rooney | 15.1% | 19 |
 | Ed Case | 15.1% | 15 |
+| Thomas H. Kean | 15.1% | 91 |
 | Greg Steube | 15.0% | 12 |
-| Thomas H. Kean | 14.9% | 91 |
 | Jonathan Jackson | 14.9% | 124 |
 | Patrick J Toomey | 14.4% | 84 |
 | C. Scott Franklin | 13.5% | 35 |
@@ -224,10 +224,10 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | James R. Langevin | 3.2% | 182 |
 | April McClain Delaney | 2.9% | 229 |
 | Tommy Tuberville | 2.7% | 3 |
+| Thomas Kean | 2.6% | 6 |
 | E. Scott Rigell | 2.6% | 31 |
 | Gary Peters | 2.2% | 2 |
 | Thomas MacArthur | 2.2% | 915 |
-| Thomas Kean | 2.0% | 6 |
 | Bruce Westerman | 1.8% | 105 |
 | John A. Boehner | 1.7% | 2 |
 | Randy Neugebauer | 1.7% | 16 |
