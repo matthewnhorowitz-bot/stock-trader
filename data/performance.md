@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-21 16:11 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-21 17:00 UTC._
 
 ## Total
 
@@ -21,7 +21,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Luis V. Gutierrez | 483.4% | 6 |
 | Michael Fq San Nicolas | 409.3% | 1 |
 | Barbara J Comstock | 401.0% | 29 |
-| Brenda Lulenar Lawrence | 320.1% | 19 |
+| Brenda Lulenar Lawrence | 320.3% | 19 |
 | Christopher A Coons | 305.5% | 2 |
 | Ashley Moody | 299.1% | 3 |
 | William M. Cassidy | 274.3% | 1 |
@@ -32,18 +32,18 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Richard L. Hanna | 200.1% | 91 |
 | Roger W. Marshall | 198.7% | 51 |
 | Seth Moulton | 194.2% | 1 |
-| Ron L Wyden | 193.9% | 196 |
+| Ron L Wyden | 194.0% | 196 |
 | Raul Ruiz | 179.4% | 1 |
-| Gary C. Peters | 173.0% | 7 |
+| Gary C. Peters | 173.2% | 7 |
 | Neal P. Dunn | 167.3% | 2 |
 | David Cheston Rouzer | 149.7% | 8 |
 | Michael T. McCaul | 149.1% | 108 |
-| John Hoeven | 146.9% | 128 |
+| John Hoeven | 147.2% | 128 |
 | Warren Davidson | 146.5% | 2 |
 | Debbie Dingell | 142.1% | 100 |
 | Beto O'Rourke | 139.9% | 3 |
 | Daniel Meuser | 138.8% | 9 |
-| Gary Palmer | 137.8% | 182 |
+| Gary Palmer | 137.9% | 182 |
 | Neal Patrick MD, FACS Dunn | 136.2% | 1 |
 | Rubén Hinojosa | 128.2% | 30 |
 | Pat Roberts | 127.9% | 287 |
@@ -54,7 +54,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Kathy Castor | 120.5% | 39 |
 | W. Greg Steube | 117.9% | 2 |
 | Lamar Smith | 115.8% | 222 |
-| Scott H. Peters | 113.4% | 105 |
+| Scott H. Peters | 113.5% | 105 |
 | Neal Patrick Dunn MD, FACS | 113.3% | 1 |
 | Victoria Spartz | 113.0% | 21 |
 | Justin Amash | 105.9% | 11 |
@@ -69,19 +69,19 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Judy Chu | 84.6% | 5 |
 | Tina Smith | 81.7% | 5 |
 | Hakeem S. Jeffries | 81.4% | 7 |
-| A. Mitchell McConnell, Jr. | 80.3% | 38 |
-| Shelley M Capito | 78.5% | 345 |
+| A. Mitchell McConnell, Jr. | 79.9% | 38 |
+| Shelley M Capito | 78.6% | 345 |
 | Dean Phillips | 78.4% | 347 |
 | Joseph Manchin, III | 78.2% | 1 |
 | Lloyd Doggett | 77.6% | 216 |
 | David P. Joyce | 75.2% | 76 |
-| Jerry Moran, | 72.5% | 75 |
+| Jerry Moran, | 72.4% | 75 |
 | John Rutherford | 72.1% | 165 |
 | Morgan McGarvey | 70.6% | 9 |
 | Katherine M. Clark | 70.2% | 155 |
 | Joseph D. Morelle | 69.3% | 1 |
 | Grace Meng | 68.9% | 7 |
-| Robert J. Wittman | 68.6% | 117 |
+| Robert J. Wittman | 68.7% | 117 |
 | David Kustoff | 68.3% | 9 |
 | Michael K. Simpson | 68.0% | 34 |
 | Debbie Wasserman Schultz | 65.9% | 36 |
@@ -92,22 +92,22 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Blake Moore | 61.8% | 83 |
 | Vicente Gonzalez | 60.6% | 1 |
 | James Comer | 60.5% | 32 |
-| Kevin Hern | 59.7% | 558 |
+| Kevin Hern | 59.6% | 558 |
 | William Cassidy | 59.1% | 87 |
 | Carol Devine Miller | 58.7% | 64 |
 | Lois Frankel | 57.6% | 439 |
 | Peter Welch | 56.1% | 36 |
-| Richard W. Allen | 55.9% | 164 |
-| Michael Patrick Guest | 55.6% | 48 |
+| Richard W. Allen | 56.0% | 164 |
+| Kelly Louise Morrison | 55.9% | 13 |
+| Michael Patrick Guest | 55.7% | 48 |
 | Tammy Duckworth | 55.4% | 4 |
-| Kelly Louise Morrison | 55.4% | 13 |
 | John Curtis | 54.5% | 128 |
 | David A Perdue , Jr | 54.2% | 1255 |
 | Neal Patrick MD, Facs Dunn | 52.4% | 6 |
 | Cheri Bustos | 52.0% | 13 |
 | Garret Graves | 51.0% | 6 |
 | Terri A. Sewell | 49.4% | 2 |
-| Virginia Foxx | 48.5% | 602 |
+| Virginia Foxx | 48.6% | 602 |
 | Raúl M. Grijalva | 47.0% | 47 |
 | Bob Gibbs | 46.7% | 94 |
 | Dan Newhouse | 46.7% | 110 |
@@ -140,9 +140,9 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Rohit Khanna | 28.1% | 139 |
 | Markwayne Mullin | 27.8% | 272 |
 | Richard Dean McCormick | 27.6% | 72 |
-| Daniel Goldman | 27.0% | 369 |
-| Aston Donald McEachin | 26.7% | 6 |
+| Daniel Goldman | 27.1% | 369 |
 | Tim Moore | 26.5% | 159 |
+| Aston Donald McEachin | 26.4% | 6 |
 | Austin Scott | 26.2% | 42 |
 | Earl Blumenauer | 26.1% | 239 |
 | Harold Dallas Rogers | 25.4% | 8 |
@@ -150,7 +150,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Steve Cohen | 24.6% | 20 |
 | Robert E. Latta | 23.3% | 26 |
 | Kelly Loeffler | 22.8% | 97 |
-| Julia Letlow | 22.7% | 154 |
+| Julia Letlow | 22.8% | 154 |
 | Mike Kelly | 22.5% | 9 |
 | Alan S. Lowenthal | 22.4% | 410 |
 | John Cornyn | 22.3% | 1 |
@@ -174,7 +174,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Jared Moskowitz | 18.0% | 229 |
 | Gerald E. Connolly | 16.8% | 25 |
 | Mo Brooks | 16.4% | 41 |
-| Thomas H. Kean | 16.3% | 91 |
+| Thomas H. Kean | 16.2% | 91 |
 | James M Inhofe | 15.8% | 78 |
 | Michael Garcia | 15.6% | 20 |
 | Jonathan Jackson | 15.6% | 124 |
@@ -187,7 +187,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Charles J. Chuck Fleischmann | 12.9% | 57 |
 | Kim Schrier | 12.7% | 3 |
 | Mikie Sherrill | 12.5% | 38 |
-| Byron Donalds | 12.2% | 47 |
+| Byron Donalds | 12.3% | 47 |
 | Frank A. LoBiondo | 12.2% | 8 |
 | Rick Larsen | 12.2% | 48 |
 | David P. Roe | 12.0% | 15 |
@@ -204,8 +204,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Kurt Schrader | 8.9% | 150 |
 | David Trone | 8.7% | 14 |
 | Ed Whitfield | 8.5% | 56 |
-| Scott Scott Franklin | 8.3% | 50 |
 | David J. Taylor | 8.3% | 129 |
+| Scott Scott Franklin | 8.3% | 50 |
 | Adam Kinzinger | 7.9% | 17 |
 | Katie Britt | 7.6% | 16 |
 | Roger Williams | 7.5% | 12 |
@@ -223,12 +223,12 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Gary Peters | 3.9% | 2 |
 | John James | 3.8% | 126 |
 | Patty Murray | 3.6% | 75 |
-| April McClain Delaney | 3.4% | 229 |
+| April McClain Delaney | 3.5% | 229 |
 | James R. Langevin | 3.3% | 182 |
 | Maria Elvira Salazar | 2.8% | 105 |
 | Tommy Tuberville | 2.7% | 3 |
-| Thomas Kean | 2.6% | 6 |
 | E. Scott Rigell | 2.6% | 31 |
+| Thomas Kean | 2.2% | 6 |
 | Thomas MacArthur | 2.2% | 915 |
 | Bruce Westerman | 2.0% | 105 |
 | John A. Boehner | 1.7% | 2 |
@@ -238,11 +238,11 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Louise McIntosh Slaughter | 1.4% | 17 |
 | Bill Flores | 1.4% | 220 |
 | Doug Lamborn | 1.4% | 34 |
-| Ro Khanna | 1.2% | 49 |
+| Ro Khanna | 1.1% | 49 |
 | Abigail Spanberger | 1.0% | 2 |
 | George Miller | 0.8% | 1 |
-| Mitch McConnell | 0.7% | 2 |
 | Greg Stanton | 0.6% | 94 |
+| Mitch McConnell | 0.5% | 2 |
 | Valerie Hoyle | 0.4% | 193 |
 | Alan Armstrong | 0.3% | 317 |
 | Harriet Hageman | 0.3% | 83 |
@@ -256,9 +256,9 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Ed Perlmutter | -1.8% | 35 |
 | John D. Dingell | -2.2% | 3 |
 | Nick J. Rahall | -2.3% | 14 |
-| David Taylor | -2.9% | 18 |
+| David Taylor | -2.8% | 18 |
 | Cindy Axne | -3.2% | 78 |
-| John McGuire | -3.4% | 18 |
+| John McGuire | -3.3% | 18 |
 | Tom Malinowski | -3.7% | 163 |
 | Andrew Garbarino | -3.8% | 5 |
 | Tim Walberg | -4.3% | 13 |
@@ -273,7 +273,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Mark R Meadows | -11.0% | 5 |
 | James E Banks | -11.6% | 16 |
 | Ron Estes | -12.1% | 6 |
-| John J McGuire | -12.3% | 9 |
+| John J McGuire | -12.2% | 9 |
 | Eric Cantor | -15.1% | 1 |
 | Dave McCormick | -18.9% | 16 |
 | John N Kennedy | -19.1% | 2 |
