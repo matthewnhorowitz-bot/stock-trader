@@ -1,10 +1,10 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-21 18:01 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-21 19:01 UTC._
 
 ## Total
 
-- **Index (all tracked buys): 67.6%**
+- **Index (all tracked buys): 67.7%**
 - S&P 500 (SPY) over the same windows: 85.1%
 - Priced positions: 26908  ·  still open: 10314  ·  awaiting price data: 576
 - Price coverage: 97.9% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
@@ -174,10 +174,10 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Jared Moskowitz | 18.0% | 229 |
 | Gerald E. Connolly | 16.8% | 25 |
 | Mo Brooks | 16.4% | 41 |
-| Thomas H. Kean | 16.2% | 91 |
+| Thomas H. Kean | 16.3% | 91 |
 | James M Inhofe | 15.8% | 78 |
-| Michael Garcia | 15.6% | 20 |
 | Jonathan Jackson | 15.6% | 124 |
+| Michael Garcia | 15.6% | 20 |
 | Trey Hollingsworth | 15.3% | 54 |
 | Francis Rooney | 15.1% | 19 |
 | C. Scott Franklin | 14.7% | 35 |
@@ -242,8 +242,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Abigail Spanberger | 1.0% | 2 |
 | George Miller | 0.8% | 1 |
 | Greg Stanton | 0.6% | 94 |
+| Valerie Hoyle | 0.5% | 193 |
 | Mitch McConnell | 0.5% | 2 |
-| Valerie Hoyle | 0.4% | 193 |
 | Alan Armstrong | 0.3% | 317 |
 | Harriet Hageman | 0.3% | 83 |
 | Kenneth R. Buck | 0.0% | 28 |
