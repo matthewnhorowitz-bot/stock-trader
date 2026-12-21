@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T02:00:55.449Z",
+  "generatedAt": "2026-12-21T03:02:44.654Z",
   "method": "divergence score (votes vs. money), 0=aligned 100=hypocrisy",
   "members": [
     {
@@ -282,6 +282,109 @@
       ]
     },
     {
+      "member": "John Garamendi",
+      "chamber": "house",
+      "ds": 100,
+      "alignmentRate": 0,
+      "sectorsScored": 4,
+      "sectors": [
+        {
+          "sector": "Financial Services",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 15001,
+          "aligned": false,
+          "tickers": [
+            "FB"
+          ],
+          "example": {
+            "title": "Rosie the Riveter Commemorative Coin Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Technology",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "SQ"
+          ],
+          "example": {
+            "title": "Congressional Office of Technology Improvement and Enhancement Act",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Communication Services",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "TWTR"
+          ],
+          "example": {
+            "title": "Expressing the sense of the House of Representatives that President Donald Trump, his Special Envoy Steven Witkoff, and all Federal officials must comply with the Foreign Emoluments Clause of the Constitution by immediately turning over to the Department of the Treasury any payments received from the United Arab Emirates or any other foreign state and divest from all business interests linked to foreign governments.",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Industrials",
+          "voteStance": 0.959,
+          "portfolioStance": -1,
+          "divergence": 0.959,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "GVA"
+          ],
+          "example": {
+            "title": "ADAPT Assets Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
+      "member": "James M. Costa",
+      "chamber": "house",
+      "ds": 100,
+      "alignmentRate": 0,
+      "sectorsScored": 1,
+      "sectors": [
+        {
+          "sector": "Financial Services",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 15001,
+          "aligned": false,
+          "tickers": [
+            "WABC"
+          ],
+          "example": {
+            "title": "Rural Homeownership Continuity Act of 2025",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
       "member": "John R Thune",
       "chamber": "senate",
       "ds": 100,
@@ -395,6 +498,32 @@
           ],
           "example": {
             "title": "Family Grocery and Farmer Relief Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
+      "member": "Jake Auchincloss",
+      "chamber": "house",
+      "ds": 100,
+      "alignmentRate": 0,
+      "sectorsScored": 1,
+      "sectors": [
+        {
+          "sector": "Financial Services",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 80003,
+          "aligned": false,
+          "tickers": [
+            "STT"
+          ],
+          "example": {
+            "title": "Power of the Mint Act",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -755,9 +884,9 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.804,
+          "voteStance": 0.878,
           "portfolioStance": -1,
-          "divergence": 0.804,
+          "divergence": 0.878,
           "exposure": 15001,
           "aligned": false,
           "tickers": [
@@ -772,9 +901,9 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.786,
+          "voteStance": 0.814,
           "portfolioStance": -1,
-          "divergence": 0.786,
+          "divergence": 0.814,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -1024,9 +1153,9 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.875,
+          "voteStance": 0.888,
           "portfolioStance": -1,
-          "divergence": 0.875,
+          "divergence": 0.888,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -1052,6 +1181,182 @@
           "example": {
             "title": "Congratulating the Jewish War Veterans on the 130th anniversary of the organization's founding and honoring their commitment to Jewish war veterans.",
             "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
+      "member": "Sharice Davids",
+      "chamber": "house",
+      "ds": 96,
+      "alignmentRate": 0,
+      "sectorsScored": 4,
+      "sectors": [
+        {
+          "sector": "Consumer Cyclical",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "IGT"
+          ],
+          "example": {
+            "title": "Entrepreneurship Corps for National Service Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Healthcare",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "ONVO"
+          ],
+          "example": {
+            "title": "Long-Term Rural Health Investment Act of 2026",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Industrials",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "FCEL"
+          ],
+          "example": {
+            "title": "To amend section 125 of title 23, United States Code, to require that a project for the permanent repair or reconstruction of a repeatedly damaged facility includes feasible and economically justifiable improvements to increase the resilience of such facility, and for other purposes.",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Energy",
+          "voteStance": 0.906,
+          "portfolioStance": -1,
+          "divergence": 0.906,
+          "exposure": 2002,
+          "aligned": false,
+          "tickers": [
+            "SPWR",
+            "MAXN"
+          ],
+          "example": {
+            "title": "Truth in National Parks Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
+      "member": "Emily Randall",
+      "chamber": "house",
+      "ds": 96,
+      "alignmentRate": 0,
+      "sectorsScored": 5,
+      "sectors": [
+        {
+          "sector": "Healthcare",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 3003,
+          "aligned": false,
+          "tickers": [
+            "ABT",
+            "AMGN",
+            "MDT"
+          ],
+          "example": {
+            "title": "Calling for the immediate and unconditional release of Dr. Hussam Abu Safiya, a Palestinian pediatrician and director of Kamal Adwan Hospital in the Gaza Strip, who has been unlawfully and arbitrarily detained without charge by the Government of Israel since December 27, 2024.",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Consumer Defensive",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 3003,
+          "aligned": false,
+          "tickers": [
+            "MDLZ",
+            "PEP",
+            "PG"
+          ],
+          "example": {
+            "title": "Calling for a trade policy that supports workers, consumers, independent farmers, small businesses, and the environment.",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Industrials",
+          "voteStance": 0.921,
+          "portfolioStance": -1,
+          "divergence": 0.921,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "FTV"
+          ],
+          "example": {
+            "title": "Encouraging the recognition of a \"National LGBTQ+ Servicemembers and Veterans Day\".",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Energy",
+          "voteStance": 0.903,
+          "portfolioStance": -1,
+          "divergence": 0.903,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "XOM"
+          ],
+          "example": {
+            "title": "EQUAL Parks Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Financial Services",
+          "voteStance": 0.826,
+          "portfolioStance": -1,
+          "divergence": 0.826,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "WFC"
+          ],
+          "example": {
+            "title": "Floodplain Enhancement and Recovery Act",
+            "action": "cosponsor",
             "billStance": 1,
             "recordStance": 1
           }
@@ -1121,104 +1426,6 @@
           "example": {
             "title": "Enhancing K–12 Cybersecurity Act",
             "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
-      "member": "Emily Randall",
-      "chamber": "house",
-      "ds": 95,
-      "alignmentRate": 0,
-      "sectorsScored": 5,
-      "sectors": [
-        {
-          "sector": "Healthcare",
-          "voteStance": 1,
-          "portfolioStance": -1,
-          "divergence": 1,
-          "exposure": 3003,
-          "aligned": false,
-          "tickers": [
-            "ABT",
-            "AMGN",
-            "MDT"
-          ],
-          "example": {
-            "title": "Calling for the immediate and unconditional release of Dr. Hussam Abu Safiya, a Palestinian pediatrician and director of Kamal Adwan Hospital in the Gaza Strip, who has been unlawfully and arbitrarily detained without charge by the Government of Israel since December 27, 2024.",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Consumer Defensive",
-          "voteStance": 1,
-          "portfolioStance": -1,
-          "divergence": 1,
-          "exposure": 3003,
-          "aligned": false,
-          "tickers": [
-            "MDLZ",
-            "PEP",
-            "PG"
-          ],
-          "example": {
-            "title": "Calling for a trade policy that supports workers, consumers, independent farmers, small businesses, and the environment.",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Industrials",
-          "voteStance": 0.923,
-          "portfolioStance": -1,
-          "divergence": 0.923,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "FTV"
-          ],
-          "example": {
-            "title": "Encouraging the recognition of a \"National LGBTQ+ Servicemembers and Veterans Day\".",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Energy",
-          "voteStance": 0.844,
-          "portfolioStance": -1,
-          "divergence": 0.844,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "XOM"
-          ],
-          "example": {
-            "title": "EQUAL Parks Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Financial Services",
-          "voteStance": 0.826,
-          "portfolioStance": -1,
-          "divergence": 0.826,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "WFC"
-          ],
-          "example": {
-            "title": "Floodplain Enhancement and Recovery Act",
-            "action": "cosponsor",
             "billStance": 1,
             "recordStance": 1
           }
@@ -1523,84 +1730,6 @@
       ]
     },
     {
-      "member": "Sharice Davids",
-      "chamber": "house",
-      "ds": 94,
-      "alignmentRate": 0,
-      "sectorsScored": 4,
-      "sectors": [
-        {
-          "sector": "Consumer Cyclical",
-          "voteStance": 1,
-          "portfolioStance": -1,
-          "divergence": 1,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "IGT"
-          ],
-          "example": {
-            "title": "Entrepreneurship Corps for National Service Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Healthcare",
-          "voteStance": 1,
-          "portfolioStance": -1,
-          "divergence": 1,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "ONVO"
-          ],
-          "example": {
-            "title": "Long-Term Rural Health Investment Act of 2026",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Industrials",
-          "voteStance": 1,
-          "portfolioStance": -1,
-          "divergence": 1,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "FCEL"
-          ],
-          "example": {
-            "title": "To amend section 125 of title 23, United States Code, to require that a project for the permanent repair or reconstruction of a repeatedly damaged facility includes feasible and economically justifiable improvements to increase the resilience of such facility, and for other purposes.",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Energy",
-          "voteStance": 0.848,
-          "portfolioStance": -1,
-          "divergence": 0.848,
-          "exposure": 2002,
-          "aligned": false,
-          "tickers": [
-            "SPWR",
-            "MAXN"
-          ],
-          "example": {
-            "title": "Truth in National Parks Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
       "member": "George Whitesides",
       "chamber": "house",
       "ds": 94,
@@ -1728,9 +1857,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.849,
+          "voteStance": 0.851,
           "portfolioStance": -1,
-          "divergence": 0.849,
+          "divergence": 0.851,
           "exposure": 351007,
           "aligned": false,
           "tickers": [
@@ -1899,6 +2028,154 @@
           ],
           "example": {
             "title": "Dollars and Sense Act of 2011",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
+      "member": "Robert C. \"Bobby\" Scott",
+      "chamber": "house",
+      "ds": 93,
+      "alignmentRate": 0,
+      "sectorsScored": 8,
+      "sectors": [
+        {
+          "sector": "Consumer Defensive",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 16002,
+          "aligned": false,
+          "tickers": [
+            "SYY",
+            "PG"
+          ],
+          "example": {
+            "title": "WIC Benefits Protection Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Technology",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 2002,
+          "aligned": false,
+          "tickers": [
+            "CDK",
+            "INTC"
+          ],
+          "example": {
+            "title": "Condemning attempts to use Federal regulatory power or litigation to suppress lawful speech, particularly speech critical of a political party or the President of the United States, and warning against the rise of authoritarianism.",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Consumer Cyclical",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "YUMC"
+          ],
+          "example": {
+            "title": "RISE Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Communication Services",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "VZ"
+          ],
+          "example": {
+            "title": "Expressing the sense of the House of Representatives that President Trump must comply with the Foreign Emoluments Clause, by submitting all plans for his jumbo jet gift from Qatar immediately to Congress.",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Healthcare",
+          "voteStance": 0.94,
+          "portfolioStance": -1,
+          "divergence": 0.94,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "PFE"
+          ],
+          "example": {
+            "title": "Supporting Positive Outcomes After Release Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Energy",
+          "voteStance": 0.908,
+          "portfolioStance": -1,
+          "divergence": 0.908,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "CVX"
+          ],
+          "example": {
+            "title": "Chesapeake Bay Watershed Advancement for Training, Education, Restoration, and Science (WATERS) Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Financial Services",
+          "voteStance": 0.882,
+          "portfolioStance": -1,
+          "divergence": 0.882,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "JPM"
+          ],
+          "example": {
+            "title": "Roberto Clemente Commemorative Coin Act",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Industrials",
+          "voteStance": 0.836,
+          "portfolioStance": -1,
+          "divergence": 0.836,
+          "exposure": 16002,
+          "aligned": false,
+          "tickers": [
+            "ADP",
+            "PAYX"
+          ],
+          "example": {
+            "title": "EMBRACE Storm­water Management Act",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -2172,6 +2449,25 @@
           }
         },
         {
+          "sector": "Energy",
+          "voteStance": 0.748,
+          "portfolioStance": -1,
+          "divergence": 0.748,
+          "exposure": 3003,
+          "aligned": false,
+          "tickers": [
+            "ENB",
+            "KMI",
+            "TRP"
+          ],
+          "example": {
+            "title": "America's Energy Security Trust Fund Act of 2014",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
           "sector": "Industrials",
           "voteStance": 0.747,
           "portfolioStance": -1,
@@ -2184,25 +2480,6 @@
           ],
           "example": {
             "title": "Assault Weapon Financing Accountability Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Energy",
-          "voteStance": 0.724,
-          "portfolioStance": -1,
-          "divergence": 0.724,
-          "exposure": 3003,
-          "aligned": false,
-          "tickers": [
-            "ENB",
-            "KMI",
-            "TRP"
-          ],
-          "example": {
-            "title": "America's Energy Security Trust Fund Act of 2014",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -2230,260 +2507,9 @@
       ]
     },
     {
-      "member": "John Garamendi",
-      "chamber": "house",
-      "ds": 93,
-      "alignmentRate": 0,
-      "sectorsScored": 4,
-      "sectors": [
-        {
-          "sector": "Technology",
-          "voteStance": 1,
-          "portfolioStance": -1,
-          "divergence": 1,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "SQ"
-          ],
-          "example": {
-            "title": "Congressional Office of Technology Improvement and Enhancement Act",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Communication Services",
-          "voteStance": 1,
-          "portfolioStance": -1,
-          "divergence": 1,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "TWTR"
-          ],
-          "example": {
-            "title": "Expressing the sense of the House of Representatives that President Donald Trump, his Special Envoy Steven Witkoff, and all Federal officials must comply with the Foreign Emoluments Clause of the Constitution by immediately turning over to the Department of the Treasury any payments received from the United Arab Emirates or any other foreign state and divest from all business interests linked to foreign governments.",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Industrials",
-          "voteStance": 0.959,
-          "portfolioStance": -1,
-          "divergence": 0.959,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "GVA"
-          ],
-          "example": {
-            "title": "ADAPT Assets Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Financial Services",
-          "voteStance": 0.913,
-          "portfolioStance": -1,
-          "divergence": 0.913,
-          "exposure": 15001,
-          "aligned": false,
-          "tickers": [
-            "FB"
-          ],
-          "example": {
-            "title": "Rosie the Riveter Commemorative Coin Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
-      "member": "Robert C. \"Bobby\" Scott",
-      "chamber": "house",
-      "ds": 92,
-      "alignmentRate": 0,
-      "sectorsScored": 8,
-      "sectors": [
-        {
-          "sector": "Consumer Defensive",
-          "voteStance": 1,
-          "portfolioStance": -1,
-          "divergence": 1,
-          "exposure": 16002,
-          "aligned": false,
-          "tickers": [
-            "SYY",
-            "PG"
-          ],
-          "example": {
-            "title": "WIC Benefits Protection Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Technology",
-          "voteStance": 1,
-          "portfolioStance": -1,
-          "divergence": 1,
-          "exposure": 2002,
-          "aligned": false,
-          "tickers": [
-            "CDK",
-            "INTC"
-          ],
-          "example": {
-            "title": "Condemning attempts to use Federal regulatory power or litigation to suppress lawful speech, particularly speech critical of a political party or the President of the United States, and warning against the rise of authoritarianism.",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Consumer Cyclical",
-          "voteStance": 1,
-          "portfolioStance": -1,
-          "divergence": 1,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "YUMC"
-          ],
-          "example": {
-            "title": "RISE Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Communication Services",
-          "voteStance": 1,
-          "portfolioStance": -1,
-          "divergence": 1,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "VZ"
-          ],
-          "example": {
-            "title": "Expressing the sense of the House of Representatives that President Trump must comply with the Foreign Emoluments Clause, by submitting all plans for his jumbo jet gift from Qatar immediately to Congress.",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Healthcare",
-          "voteStance": 0.94,
-          "portfolioStance": -1,
-          "divergence": 0.94,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "PFE"
-          ],
-          "example": {
-            "title": "Supporting Positive Outcomes After Release Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Financial Services",
-          "voteStance": 0.882,
-          "portfolioStance": -1,
-          "divergence": 0.882,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "JPM"
-          ],
-          "example": {
-            "title": "Roberto Clemente Commemorative Coin Act",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Energy",
-          "voteStance": 0.851,
-          "portfolioStance": -1,
-          "divergence": 0.851,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "CVX"
-          ],
-          "example": {
-            "title": "Chesapeake Bay Watershed Advancement for Training, Education, Restoration, and Science (WATERS) Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Industrials",
-          "voteStance": 0.836,
-          "portfolioStance": -1,
-          "divergence": 0.836,
-          "exposure": 16002,
-          "aligned": false,
-          "tickers": [
-            "ADP",
-            "PAYX"
-          ],
-          "example": {
-            "title": "EMBRACE Storm­water Management Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
-      "member": "Lori Trahan",
-      "chamber": "house",
-      "ds": 92,
-      "alignmentRate": 0,
-      "sectorsScored": 1,
-      "sectors": [
-        {
-          "sector": "Industrials",
-          "voteStance": 0.92,
-          "portfolioStance": -1,
-          "divergence": 0.92,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "GE"
-          ],
-          "example": {
-            "title": "To direct the Secretary of Defense to establish a pilot program to facilitate the development of certain traumatic brain injury diagnostics for members of the Armed Forces.",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
       "member": "Gus M. Bilirakis",
       "chamber": "house",
-      "ds": 91,
+      "ds": 92,
       "alignmentRate": 0,
       "sectorsScored": 4,
       "sectors": [
@@ -2506,9 +2532,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.946,
+          "voteStance": 0.958,
           "portfolioStance": -1,
-          "divergence": 0.946,
+          "divergence": 0.958,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -2523,9 +2549,9 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.898,
+          "voteStance": 0.895,
           "portfolioStance": -1,
-          "divergence": 0.898,
+          "divergence": 0.895,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -2558,6 +2584,32 @@
       ]
     },
     {
+      "member": "Lori Trahan",
+      "chamber": "house",
+      "ds": 92,
+      "alignmentRate": 0,
+      "sectorsScored": 1,
+      "sectors": [
+        {
+          "sector": "Industrials",
+          "voteStance": 0.922,
+          "portfolioStance": -1,
+          "divergence": 0.922,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "GE"
+          ],
+          "example": {
+            "title": "To direct the Secretary of Defense to establish a pilot program to facilitate the development of certain traumatic brain injury diagnostics for members of the Armed Forces.",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
       "member": "Victoria Spartz",
       "chamber": "house",
       "ds": 90,
@@ -2577,32 +2629,6 @@
           ],
           "example": {
             "title": "Combat Veterans Retirement Restoration Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
-      "member": "Jake Auchincloss",
-      "chamber": "house",
-      "ds": 90,
-      "alignmentRate": 0,
-      "sectorsScored": 1,
-      "sectors": [
-        {
-          "sector": "Financial Services",
-          "voteStance": 0.9,
-          "portfolioStance": -1,
-          "divergence": 0.9,
-          "exposure": 80003,
-          "aligned": false,
-          "tickers": [
-            "STT"
-          ],
-          "example": {
-            "title": "Power of the Mint Act",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -2672,9 +2698,9 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.937,
+          "voteStance": 1,
           "portfolioStance": -1,
-          "divergence": 0.937,
+          "divergence": 1,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -2771,9 +2797,9 @@
       "sectors": [
         {
           "sector": "Financial Services",
-          "voteStance": 0.882,
+          "voteStance": 0.878,
           "portfolioStance": -1,
-          "divergence": 0.882,
+          "divergence": 0.878,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -2831,9 +2857,9 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.88,
+          "voteStance": 0.875,
           "portfolioStance": -1,
-          "divergence": 0.88,
+          "divergence": 0.875,
           "exposure": 50001,
           "aligned": false,
           "tickers": [
@@ -3197,32 +3223,6 @@
       ]
     },
     {
-      "member": "James M. Costa",
-      "chamber": "house",
-      "ds": 84,
-      "alignmentRate": 0,
-      "sectorsScored": 1,
-      "sectors": [
-        {
-          "sector": "Financial Services",
-          "voteStance": 0.84,
-          "portfolioStance": -1,
-          "divergence": 0.84,
-          "exposure": 15001,
-          "aligned": false,
-          "tickers": [
-            "WABC"
-          ],
-          "example": {
-            "title": "Rural Homeownership Continuity Act of 2025",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
       "member": "Marcy Kaptur",
       "chamber": "house",
       "ds": 84,
@@ -3231,9 +3231,9 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.843,
+          "voteStance": 0.841,
           "portfolioStance": -1,
-          "divergence": 0.843,
+          "divergence": 0.841,
           "exposure": 1280,
           "aligned": false,
           "tickers": [
@@ -3241,6 +3241,75 @@
           ],
           "example": {
             "title": "To amend the Water Resources Development Act of 1992 to increase the amount of funds authorized for the Secretary of the Army to carry out wastewater infrastructure projects in Village of Kelleys Island, Ohio, and for other purposes.",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
+      "member": "Dave Min",
+      "chamber": "house",
+      "ds": 84,
+      "alignmentRate": 0,
+      "sectorsScored": 1,
+      "sectors": [
+        {
+          "sector": "Energy",
+          "voteStance": 0.842,
+          "portfolioStance": -1,
+          "divergence": 0.842,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "FSLR"
+          ],
+          "example": {
+            "title": "Energy Cost Fairness and Reliability Act of 2026",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
+      "member": "Scott DesJarlais",
+      "chamber": "house",
+      "ds": 83,
+      "alignmentRate": 0,
+      "sectorsScored": 2,
+      "sectors": [
+        {
+          "sector": "Consumer Defensive",
+          "voteStance": 0.85,
+          "portfolioStance": -1,
+          "divergence": 0.85,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "PEP"
+          ],
+          "example": {
+            "title": "Stopping Needless Additional Performance Bonuses (SNAP) Act of 2013",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Industrials",
+          "voteStance": 0.83,
+          "portfolioStance": -1,
+          "divergence": 0.83,
+          "exposure": 15001,
+          "aligned": false,
+          "tickers": [
+            "UPS"
+          ],
+          "example": {
+            "title": "Acknowledging and commemorating the women in the Army who served in the Women's Army Auxiliary Corps and the Women's Army Corp during World War II.",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -3378,9 +3447,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.921,
+          "voteStance": 0.925,
           "portfolioStance": -1,
-          "divergence": 0.921,
+          "divergence": 0.925,
           "exposure": 15001,
           "aligned": false,
           "tickers": [
@@ -3411,49 +3480,6 @@
           "example": {
             "title": "America’s Olympic and Paralympic Games Commemorative Coins Act",
             "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
-      "member": "Scott DesJarlais",
-      "chamber": "house",
-      "ds": 81,
-      "alignmentRate": 0,
-      "sectorsScored": 2,
-      "sectors": [
-        {
-          "sector": "Consumer Defensive",
-          "voteStance": 0.85,
-          "portfolioStance": -1,
-          "divergence": 0.85,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "PEP"
-          ],
-          "example": {
-            "title": "Stopping Needless Additional Performance Bonuses (SNAP) Act of 2013",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Industrials",
-          "voteStance": 0.807,
-          "portfolioStance": -1,
-          "divergence": 0.807,
-          "exposure": 15001,
-          "aligned": false,
-          "tickers": [
-            "UPS"
-          ],
-          "example": {
-            "title": "Acknowledging and commemorating the women in the Army who served in the Women's Army Auxiliary Corps and the Women's Army Corp during World War II.",
-            "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
           }
@@ -3556,32 +3582,6 @@
           ],
           "example": {
             "title": "Rural Residency Planning and Development Act of 2026",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
-      "member": "Dave Min",
-      "chamber": "house",
-      "ds": 79,
-      "alignmentRate": 0,
-      "sectorsScored": 1,
-      "sectors": [
-        {
-          "sector": "Energy",
-          "voteStance": 0.795,
-          "portfolioStance": -1,
-          "divergence": 0.795,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "FSLR"
-          ],
-          "example": {
-            "title": "Energy Cost Fairness and Reliability Act of 2026",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -3694,41 +3694,24 @@
       ]
     },
     {
-      "member": "Tom Cole",
+      "member": "David Rouzer",
       "chamber": "house",
       "ds": 74,
-      "alignmentRate": 50,
-      "sectorsScored": 2,
+      "alignmentRate": 0,
+      "sectorsScored": 1,
       "sectors": [
         {
-          "sector": "Financial Services",
-          "voteStance": 0.745,
+          "sector": "Industrials",
+          "voteStance": 0.738,
           "portfolioStance": -1,
-          "divergence": 0.745,
-          "exposure": 500001,
+          "divergence": 0.738,
+          "exposure": 1001,
           "aligned": false,
           "tickers": [
-            "WFC"
+            "BA"
           ],
           "example": {
-            "title": "761st Tank Battalion Congressional Gold Medal Act",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Healthcare",
-          "voteStance": 0.959,
-          "portfolioStance": 1,
-          "divergence": 0,
-          "exposure": 1001,
-          "aligned": true,
-          "tickers": [
-            "EMBC"
-          ],
-          "example": {
-            "title": "Medical Student Education Authorization Act of 2025",
+            "title": "Atlantic Coast Shipping Safety Act",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -3855,6 +3838,49 @@
       ]
     },
     {
+      "member": "Tom Cole",
+      "chamber": "house",
+      "ds": 73,
+      "alignmentRate": 50,
+      "sectorsScored": 2,
+      "sectors": [
+        {
+          "sector": "Financial Services",
+          "voteStance": 0.733,
+          "portfolioStance": -1,
+          "divergence": 0.733,
+          "exposure": 500001,
+          "aligned": false,
+          "tickers": [
+            "WFC"
+          ],
+          "example": {
+            "title": "761st Tank Battalion Congressional Gold Medal Act",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Healthcare",
+          "voteStance": 0.959,
+          "portfolioStance": 1,
+          "divergence": 0,
+          "exposure": 1001,
+          "aligned": true,
+          "tickers": [
+            "EMBC"
+          ],
+          "example": {
+            "title": "Medical Student Education Authorization Act of 2025",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
       "member": "Sara Jacobs",
       "chamber": "house",
       "ds": 72,
@@ -3932,9 +3958,9 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.737,
+          "voteStance": 0.833,
           "portfolioStance": -1,
-          "divergence": 0.737,
+          "divergence": 0.833,
           "exposure": 16002,
           "aligned": false,
           "tickers": [
@@ -4132,9 +4158,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.928,
+          "voteStance": 0.931,
           "portfolioStance": -1,
-          "divergence": 0.928,
+          "divergence": 0.931,
           "exposure": 32004,
           "aligned": false,
           "tickers": [
@@ -4184,32 +4210,6 @@
           ],
           "example": {
             "title": "Fire Ready Nation Act of 2022",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
-      "member": "David Rouzer",
-      "chamber": "house",
-      "ds": 71,
-      "alignmentRate": 0,
-      "sectorsScored": 1,
-      "sectors": [
-        {
-          "sector": "Industrials",
-          "voteStance": 0.71,
-          "portfolioStance": -1,
-          "divergence": 0.71,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "BA"
-          ],
-          "example": {
-            "title": "Atlantic Coast Shipping Safety Act",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -4299,7 +4299,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.913,
+          "voteStance": 0.934,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 4004,
@@ -4586,9 +4586,9 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.698,
+          "voteStance": 0.765,
           "portfolioStance": -0.493,
-          "divergence": 0.344,
+          "divergence": 0.377,
           "exposure": 67011,
           "aligned": false,
           "tickers": [
@@ -4681,7 +4681,7 @@
     {
       "member": "April McClain Delaney",
       "chamber": "house",
-      "ds": 56,
+      "ds": 55,
       "alignmentRate": 0,
       "sectorsScored": 7,
       "sectors": [
@@ -4755,10 +4755,28 @@
           }
         },
         {
+          "sector": "Consumer Defensive",
+          "voteStance": 0.943,
+          "portfolioStance": -0.581,
+          "divergence": 0.548,
+          "exposure": 129016,
+          "aligned": false,
+          "tickers": [
+            "BJ",
+            "SGI"
+          ],
+          "example": {
+            "title": "AGRI–FLOOD Resilience and Infrastructure Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
           "sector": "Industrials",
-          "voteStance": 0.838,
+          "voteStance": 0.833,
           "portfolioStance": -0.655,
-          "divergence": 0.549,
+          "divergence": 0.546,
           "exposure": 1387087,
           "aligned": false,
           "tickers": [
@@ -4781,24 +4799,6 @@
           ],
           "example": {
             "title": "VA Work-Study Improvement Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Consumer Defensive",
-          "voteStance": 0.943,
-          "portfolioStance": -0.581,
-          "divergence": 0.548,
-          "exposure": 129016,
-          "aligned": false,
-          "tickers": [
-            "BJ",
-            "SGI"
-          ],
-          "example": {
-            "title": "AGRI–FLOOD Resilience and Infrastructure Act",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -4837,6 +4837,105 @@
           ],
           "example": {
             "title": "CFTC Charitable Organization Exemption Act of 2025",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
+      "member": "Morgan McGarvey",
+      "chamber": "house",
+      "ds": 53,
+      "alignmentRate": 0,
+      "sectorsScored": 5,
+      "sectors": [
+        {
+          "sector": "Energy",
+          "voteStance": 0.882,
+          "portfolioStance": -1,
+          "divergence": 0.882,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "SHEL"
+          ],
+          "example": {
+            "title": "Bluegrass National Heritage Area Feasibility Study Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Technology",
+          "voteStance": 1,
+          "portfolioStance": -0.739,
+          "divergence": 0.739,
+          "exposure": 23009,
+          "aligned": false,
+          "tickers": [
+            "NVDA",
+            "TWLO",
+            "AAPL",
+            "MSFT"
+          ],
+          "example": {
+            "title": "Securing Elections From AI Deception Act",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Consumer Cyclical",
+          "voteStance": 1,
+          "portfolioStance": 0,
+          "divergence": 0,
+          "exposure": 4004,
+          "aligned": false,
+          "tickers": [
+            "AMZN",
+            "TSLA"
+          ],
+          "example": {
+            "title": "Prison to Proprietorship for the Formerly Incarcerated Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Financial Services",
+          "voteStance": 0.886,
+          "portfolioStance": 0,
+          "divergence": 0,
+          "exposure": 4004,
+          "aligned": false,
+          "tickers": [
+            "SCHW",
+            "IBKR"
+          ],
+          "example": {
+            "title": "American Sovereign Wealth Fund Exploration Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Industrials",
+          "voteStance": 0.83,
+          "portfolioStance": 0,
+          "divergence": 0,
+          "exposure": 2002,
+          "aligned": false,
+          "tickers": [
+            "DAL"
+          ],
+          "example": {
+            "title": "INNOVATE Act",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -5035,105 +5134,6 @@
           ],
           "example": {
             "title": "National Guard for National Service Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
-      "member": "Morgan McGarvey",
-      "chamber": "house",
-      "ds": 52,
-      "alignmentRate": 0,
-      "sectorsScored": 5,
-      "sectors": [
-        {
-          "sector": "Energy",
-          "voteStance": 0.811,
-          "portfolioStance": -1,
-          "divergence": 0.811,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "SHEL"
-          ],
-          "example": {
-            "title": "Bluegrass National Heritage Area Feasibility Study Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Technology",
-          "voteStance": 1,
-          "portfolioStance": -0.739,
-          "divergence": 0.739,
-          "exposure": 23009,
-          "aligned": false,
-          "tickers": [
-            "NVDA",
-            "TWLO",
-            "AAPL",
-            "MSFT"
-          ],
-          "example": {
-            "title": "Securing Elections From AI Deception Act",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Consumer Cyclical",
-          "voteStance": 1,
-          "portfolioStance": 0,
-          "divergence": 0,
-          "exposure": 4004,
-          "aligned": false,
-          "tickers": [
-            "AMZN",
-            "TSLA"
-          ],
-          "example": {
-            "title": "Prison to Proprietorship for the Formerly Incarcerated Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Financial Services",
-          "voteStance": 0.886,
-          "portfolioStance": 0,
-          "divergence": 0,
-          "exposure": 4004,
-          "aligned": false,
-          "tickers": [
-            "SCHW",
-            "IBKR"
-          ],
-          "example": {
-            "title": "American Sovereign Wealth Fund Exploration Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Industrials",
-          "voteStance": 0.83,
-          "portfolioStance": 0,
-          "divergence": 0,
-          "exposure": 2002,
-          "aligned": false,
-          "tickers": [
-            "DAL"
-          ],
-          "example": {
-            "title": "INNOVATE Act",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -5347,9 +5347,9 @@
       "sectors": [
         {
           "sector": "Energy",
-          "voteStance": 0.877,
+          "voteStance": 0.873,
           "portfolioStance": -1,
-          "divergence": 0.877,
+          "divergence": 0.873,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -5419,9 +5419,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.387,
+          "voteStance": 0.423,
           "portfolioStance": -1,
-          "divergence": 0.387,
+          "divergence": 0.423,
           "exposure": 15001,
           "aligned": false,
           "tickers": [
@@ -5515,7 +5515,7 @@
       "member": "Julie Johnson",
       "chamber": "house",
       "ds": 50,
-      "alignmentRate": 22,
+      "alignmentRate": 11,
       "sectorsScored": 9,
       "sectors": [
         {
@@ -5841,11 +5841,11 @@
         },
         {
           "sector": "Energy",
-          "voteStance": -0.143,
+          "voteStance": 0,
           "portfolioStance": -0.571,
           "divergence": 0,
           "exposure": 14014,
-          "aligned": true,
+          "aligned": false,
           "tickers": [
             "COP",
             "ENPH",
@@ -5951,9 +5951,9 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.707,
+          "voteStance": 0.692,
           "portfolioStance": -1,
-          "divergence": 0.707,
+          "divergence": 0.692,
           "exposure": 15001,
           "aligned": false,
           "tickers": [
@@ -5985,7 +5985,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.804,
+          "voteStance": 0.839,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 15001,
@@ -6011,9 +6011,9 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.952,
+          "voteStance": 0.953,
           "portfolioStance": -1,
-          "divergence": 0.952,
+          "divergence": 0.953,
           "exposure": 2002,
           "aligned": false,
           "tickers": [
@@ -6054,9 +6054,9 @@
       "sectors": [
         {
           "sector": "Energy",
-          "voteStance": 0.854,
+          "voteStance": 0.846,
           "portfolioStance": -1,
-          "divergence": 0.854,
+          "divergence": 0.846,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -6163,7 +6163,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.901,
+          "voteStance": 0.87,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 1001,
@@ -6361,9 +6361,9 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.882,
+          "voteStance": 0.879,
           "portfolioStance": -0.282,
-          "divergence": 0.249,
+          "divergence": 0.248,
           "exposure": 131019,
           "aligned": false,
           "tickers": [
@@ -6551,9 +6551,9 @@
       "sectors": [
         {
           "sector": "Financial Services",
-          "voteStance": 0.878,
+          "voteStance": 0.872,
           "portfolioStance": -0.643,
-          "divergence": 0.564,
+          "divergence": 0.561,
           "exposure": 2535020,
           "aligned": false,
           "tickers": [
@@ -6677,7 +6677,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.919,
+          "voteStance": 0.951,
           "portfolioStance": 0.545,
           "divergence": 0,
           "exposure": 66003,
@@ -6761,7 +6761,7 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.68,
+          "voteStance": 0.671,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 2002,
@@ -7400,9 +7400,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.885,
+          "voteStance": 0.849,
           "portfolioStance": -0.315,
-          "divergence": 0.279,
+          "divergence": 0.268,
           "exposure": 1563072,
           "aligned": false,
           "tickers": [
@@ -7571,9 +7571,9 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.776,
+          "voteStance": 0.813,
           "portfolioStance": -0.33,
-          "divergence": 0.256,
+          "divergence": 0.268,
           "exposure": 5976,
           "aligned": false,
           "tickers": [
@@ -7717,9 +7717,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.951,
+          "voteStance": 0.952,
           "portfolioStance": -1,
-          "divergence": 0.951,
+          "divergence": 0.952,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -7939,9 +7939,9 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.965,
+          "voteStance": 1,
           "portfolioStance": -0.174,
-          "divergence": 0.168,
+          "divergence": 0.174,
           "exposure": 46032,
           "aligned": false,
           "tickers": [
@@ -8326,7 +8326,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.786,
+          "voteStance": 0.769,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 2002,
@@ -8344,7 +8344,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.867,
+          "voteStance": 0.92,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 1001,
@@ -8563,9 +8563,9 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.725,
+          "voteStance": 0.75,
           "portfolioStance": -1,
-          "divergence": 0.725,
+          "divergence": 0.75,
           "exposure": 10010,
           "aligned": false,
           "tickers": [
@@ -8644,7 +8644,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.945,
+          "voteStance": 1,
           "portfolioStance": 0.667,
           "divergence": 0,
           "exposure": 420028,
@@ -8700,10 +8700,48 @@
     {
       "member": "Katherine M. Clark",
       "chamber": "house",
-      "ds": 24,
+      "ds": 25,
       "alignmentRate": 25,
       "sectorsScored": 8,
       "sectors": [
+        {
+          "sector": "Financial Services",
+          "voteStance": 1,
+          "portfolioStance": -0.678,
+          "divergence": 0.678,
+          "exposure": 118048,
+          "aligned": false,
+          "tickers": [
+            "AMLP",
+            "AMP",
+            "CME",
+            "DFS",
+            "JPM",
+            "PNC",
+            "TRV",
+            "USB",
+            "WFC",
+            "BLK",
+            "CB",
+            "MET",
+            "V",
+            "IVZ",
+            "HSBC",
+            "FSK",
+            "UBS",
+            "MA",
+            "SPGI",
+            "STT",
+            "VAW",
+            "NYCB"
+          ],
+          "example": {
+            "title": "West Bank Violence Prevention Act of 2025",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
         {
           "sector": "Real Estate",
           "voteStance": 1,
@@ -8763,44 +8801,6 @@
           }
         },
         {
-          "sector": "Financial Services",
-          "voteStance": 0.871,
-          "portfolioStance": -0.678,
-          "divergence": 0.59,
-          "exposure": 118048,
-          "aligned": false,
-          "tickers": [
-            "AMLP",
-            "AMP",
-            "CME",
-            "DFS",
-            "JPM",
-            "PNC",
-            "TRV",
-            "USB",
-            "WFC",
-            "BLK",
-            "CB",
-            "MET",
-            "V",
-            "IVZ",
-            "HSBC",
-            "FSK",
-            "UBS",
-            "MA",
-            "SPGI",
-            "STT",
-            "VAW",
-            "NYCB"
-          ],
-          "example": {
-            "title": "West Bank Violence Prevention Act of 2025",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
           "sector": "Industrials",
           "voteStance": 0.687,
           "portfolioStance": -0.649,
@@ -8834,9 +8834,9 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.846,
+          "voteStance": 1,
           "portfolioStance": -0.237,
-          "divergence": 0.2,
+          "divergence": 0.237,
           "exposure": 76034,
           "aligned": false,
           "tickers": [
@@ -8954,7 +8954,7 @@
     {
       "member": "Joe Courtney",
       "chamber": "house",
-      "ds": 24,
+      "ds": 25,
       "alignmentRate": 0,
       "sectorsScored": 8,
       "sectors": [
@@ -9005,9 +9005,9 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.718,
+          "voteStance": 0.759,
           "portfolioStance": -0.333,
-          "divergence": 0.239,
+          "divergence": 0.253,
           "exposure": 3003,
           "aligned": false,
           "tickers": [
@@ -9045,9 +9045,9 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.93,
+          "voteStance": 1,
           "portfolioStance": -0.071,
-          "divergence": 0.066,
+          "divergence": 0.071,
           "exposure": 127057,
           "aligned": false,
           "tickers": [
@@ -9190,9 +9190,9 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.842,
+          "voteStance": 0.838,
           "portfolioStance": -0.727,
-          "divergence": 0.612,
+          "divergence": 0.61,
           "exposure": 22008,
           "aligned": false,
           "tickers": [
@@ -9226,9 +9226,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.92,
+          "voteStance": 0.9,
           "portfolioStance": -0.245,
-          "divergence": 0.225,
+          "divergence": 0.22,
           "exposure": 143059,
           "aligned": false,
           "tickers": [
@@ -9311,9 +9311,9 @@
       "sectors": [
         {
           "sector": "Energy",
-          "voteStance": 0.954,
+          "voteStance": 0.972,
           "portfolioStance": -1,
-          "divergence": 0.954,
+          "divergence": 0.972,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -9363,9 +9363,9 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.789,
+          "voteStance": 1,
           "portfolioStance": -0.01,
-          "divergence": 0.008,
+          "divergence": 0.01,
           "exposure": 101003,
           "aligned": false,
           "tickers": [
@@ -9559,9 +9559,9 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.959,
+          "voteStance": 0.975,
           "portfolioStance": -0.575,
-          "divergence": 0.552,
+          "divergence": 0.561,
           "exposure": 179018,
           "aligned": false,
           "tickers": [
@@ -9726,7 +9726,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.789,
+          "voteStance": 1,
           "portfolioStance": 0.397,
           "divergence": 0,
           "exposure": 199017,
@@ -9876,7 +9876,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.6,
+          "voteStance": 0.714,
           "portfolioStance": 0.238,
           "divergence": 0,
           "exposure": 42028,
@@ -9908,7 +9908,7 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.821,
+          "voteStance": 0.889,
           "portfolioStance": 0.158,
           "divergence": 0,
           "exposure": 38010,
@@ -10185,7 +10185,7 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.636,
+          "voteStance": 0.714,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 4004,
@@ -10199,6 +10199,397 @@
             "action": "cosponsor",
             "billStance": -1,
             "recordStance": -1
+          }
+        }
+      ]
+    },
+    {
+      "member": "Lois Frankel",
+      "chamber": "house",
+      "ds": 20,
+      "alignmentRate": 11,
+      "sectorsScored": 9,
+      "sectors": [
+        {
+          "sector": "Communication Services",
+          "voteStance": 1,
+          "portfolioStance": -0.806,
+          "divergence": 0.806,
+          "exposure": 31017,
+          "aligned": false,
+          "tickers": [
+            "BIDU",
+            "NPSNY",
+            "VOD",
+            "DIS",
+            "VZ",
+            "DISCK",
+            "OMC",
+            "CNK",
+            "CMCSA",
+            "LSXMK",
+            "LBRDK"
+          ],
+          "example": {
+            "title": "Condemning antisemitic hate-filled rhetoric and content disseminated by prominent online personalities, and urging social media platforms and public leaders to denounce and address such conduct.",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Technology",
+          "voteStance": 1,
+          "portfolioStance": -0.315,
+          "divergence": 0.315,
+          "exposure": 108108,
+          "aligned": false,
+          "tickers": [
+            "CTSH",
+            "DOX",
+            "ACN",
+            "WDAY",
+            "NXPI",
+            "ASX",
+            "BRCM",
+            "INFY",
+            "MCHP",
+            "TWX",
+            "BR",
+            "DBD",
+            "TXN",
+            "IBM",
+            "ORCL",
+            "PAY",
+            "AMAT",
+            "FIS",
+            "ADI",
+            "MSTR",
+            "CNDT",
+            "CDK",
+            "FISV",
+            "SSNC",
+            "EPAM",
+            "INTC",
+            "CIEN",
+            "VNT",
+            "KLAC",
+            "UI",
+            "ADSK",
+            "TEL"
+          ],
+          "example": {
+            "title": "Reproductive Data Privacy and Protection Act",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Financial Services",
+          "voteStance": 1,
+          "portfolioStance": -0.244,
+          "divergence": 0.244,
+          "exposure": 238182,
+          "aligned": false,
+          "tickers": [
+            "AAGIY",
+            "AIG",
+            "CICHY",
+            "CIT",
+            "DFS",
+            "GNW",
+            "ITUB",
+            "MS",
+            "V",
+            "BEN",
+            "CB",
+            "USB",
+            "GS",
+            "AXP",
+            "MON",
+            "PNC",
+            "TRV",
+            "C",
+            "WFC",
+            "STT",
+            "AON",
+            "PRU",
+            "RGT",
+            "RVT",
+            "SYF",
+            "MKL",
+            "JPM",
+            "NYCB",
+            "NDAQ",
+            "Y",
+            "UBSI",
+            "MCO",
+            "BBT",
+            "FRC",
+            "HBAN",
+            "MMC",
+            "TFC",
+            "FHB",
+            "BLK",
+            "BOH",
+            "CBOE",
+            "PGR",
+            "KKR",
+            "WLTW",
+            "MTB",
+            "WRB",
+            "SHV",
+            "WTW",
+            "FAF",
+            "GL"
+          ],
+          "example": {
+            "title": "West Bank Violence Prevention Act of 2025",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Healthcare",
+          "voteStance": 1,
+          "portfolioStance": -0.219,
+          "divergence": 0.219,
+          "exposure": 146132,
+          "aligned": false,
+          "tickers": [
+            "PFE",
+            "MRK",
+            "CVS",
+            "NVS",
+            "MCK",
+            "MDT",
+            "STJ",
+            "ESRX",
+            "ABT",
+            "BAX",
+            "CI",
+            "DGX",
+            "DHR",
+            "BSX",
+            "JNJ",
+            "RGC",
+            "XRAY",
+            "RHHBY",
+            "WAT",
+            "TMO",
+            "BLUE",
+            "ZBH",
+            "HAE",
+            "HSIC",
+            "NUVA",
+            "CRL",
+            "BIO",
+            "ABBV"
+          ],
+          "example": {
+            "title": "Supporting the designation of the week of September 21 through September 25, 2026, as \"National Falls Prevention Awareness Week\" to raise awareness and encourage the prevention of falls among older adults.",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Real Estate",
+          "voteStance": 1,
+          "portfolioStance": -0.154,
+          "divergence": 0.154,
+          "exposure": 52038,
+          "aligned": false,
+          "tickers": [
+            "BDN",
+            "AGNC",
+            "CXW",
+            "SBRA",
+            "STOR",
+            "HPP",
+            "HST",
+            "COLD",
+            "ARE",
+            "PLD",
+            "LAMR",
+            "NSA",
+            "SUI"
+          ],
+          "example": {
+            "title": "Fair and Equal Housing Act of 2025",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Consumer Defensive",
+          "voteStance": 1,
+          "portfolioStance": -0.139,
+          "divergence": 0.139,
+          "exposure": 79079,
+          "aligned": false,
+          "tickers": [
+            "ADM",
+            "BG",
+            "NSRGY",
+            "CLX",
+            "RAI",
+            "DEO",
+            "HSY",
+            "SJM",
+            "GIS",
+            "COTY",
+            "TGT",
+            "HAIN",
+            "UNFI",
+            "MO",
+            "KMB",
+            "PEP",
+            "PM",
+            "OLLI",
+            "DG",
+            "HELE",
+            "SYY",
+            "CL",
+            "KVUE"
+          ],
+          "example": {
+            "title": "Hot Foods Act of 2025",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Industrials",
+          "voteStance": 0.824,
+          "portfolioStance": -0.091,
+          "divergence": 0.075,
+          "exposure": 154154,
+          "aligned": false,
+          "tickers": [
+            "LMT",
+            "CBI",
+            "ETN",
+            "FANUY",
+            "HTZ",
+            "MMM",
+            "JCI",
+            "NOC",
+            "FAST",
+            "BW",
+            "HON",
+            "UNP",
+            "CMI",
+            "COL",
+            "WWD",
+            "WOR",
+            "ITW",
+            "OA",
+            "EFX",
+            "IR",
+            "BAH",
+            "ARNC",
+            "HXL",
+            "AOS",
+            "SWK",
+            "STI",
+            "NSP",
+            "DCI",
+            "IT",
+            "WSO",
+            "EXPD",
+            "FLR",
+            "GXO",
+            "TT",
+            "BWXT",
+            "IAA",
+            "GD",
+            "HUBB",
+            "NSC",
+            "PCAR"
+          ],
+          "example": {
+            "title": "Acknowledging the courage and sacrifice of veterans of the Korean War and Korean Defense Veterans.",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Energy",
+          "voteStance": 0.6,
+          "portfolioStance": -0.123,
+          "divergence": 0.074,
+          "exposure": 89075,
+          "aligned": false,
+          "tickers": [
+            "HES",
+            "XOM",
+            "CNQ",
+            "SLB",
+            "SU",
+            "TS",
+            "CVX",
+            "EOG",
+            "CPGX",
+            "OXY",
+            "APC",
+            "COG",
+            "PBF",
+            "PXD",
+            "APA",
+            "NFG",
+            "PDCE",
+            "FANG",
+            "SEDG",
+            "COP",
+            "HAL"
+          ],
+          "example": {
+            "title": "Energy Bills Relief Act",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Consumer Cyclical",
+          "voteStance": 0.793,
+          "portfolioStance": 0.067,
+          "divergence": 0,
+          "exposure": 45045,
+          "aligned": true,
+          "tickers": [
+            "HD",
+            "TTM",
+            "MCD",
+            "CCK",
+            "MAT",
+            "CASY",
+            "APTV",
+            "DORM",
+            "ULTA",
+            "LEA",
+            "MHK",
+            "LOW",
+            "BURL",
+            "EXPE",
+            "GPC",
+            "SON",
+            "CARG",
+            "MAR",
+            "LKQ",
+            "HAS"
+          ],
+          "example": {
+            "title": "Stop Online Booking Scams Act of 2017",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
           }
         }
       ]
@@ -10252,7 +10643,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.897,
+          "voteStance": 1,
           "portfolioStance": 0.1,
           "divergence": 0,
           "exposure": 40012,
@@ -10311,6 +10702,52 @@
           ],
           "example": {
             "title": "Flood Insurance Continuing Education and Training Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
+      "member": "Judy Chu",
+      "chamber": "house",
+      "ds": 20,
+      "alignmentRate": 50,
+      "sectorsScored": 2,
+      "sectors": [
+        {
+          "sector": "Financial Services",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 110005,
+          "aligned": false,
+          "tickers": [
+            "DFS",
+            "MS",
+            "ALL"
+          ],
+          "example": {
+            "title": "Mortgage Relief for Disaster Survivors Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Healthcare",
+          "voteStance": 0.981,
+          "portfolioStance": 0.101,
+          "divergence": 0,
+          "exposure": 445007,
+          "aligned": true,
+          "tickers": [
+            "AMEH",
+            "ASTH"
+          ],
+          "example": {
+            "title": "Breast Cancer Patient Equity Act",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -10474,6 +10911,103 @@
           ],
           "example": {
             "title": "Parents Over Platforms Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
+      "member": "David Kustoff",
+      "chamber": "house",
+      "ds": 19,
+      "alignmentRate": 20,
+      "sectorsScored": 5,
+      "sectors": [
+        {
+          "sector": "Energy",
+          "voteStance": 0.806,
+          "portfolioStance": -1,
+          "divergence": 0.806,
+          "exposure": 15001,
+          "aligned": false,
+          "tickers": [
+            "XOM"
+          ],
+          "example": {
+            "title": "Hatchie River Wild and Scenic River Study Act of 2025",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Industrials",
+          "voteStance": 0.774,
+          "portfolioStance": -1,
+          "divergence": 0.774,
+          "exposure": 15001,
+          "aligned": false,
+          "tickers": [
+            "GE"
+          ],
+          "example": {
+            "title": "Honoring the life, achievements, and legacy of Frederick W. Smith.",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Technology",
+          "voteStance": 1,
+          "portfolioStance": 0.118,
+          "divergence": 0,
+          "exposure": 34006,
+          "aligned": true,
+          "tickers": [
+            "MSFT",
+            "AMD"
+          ],
+          "example": {
+            "title": "Cellphone Jamming Reform Act of 2025",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Communication Services",
+          "voteStance": 1,
+          "portfolioStance": 0,
+          "divergence": 0,
+          "exposure": 34006,
+          "aligned": false,
+          "tickers": [
+            "ROKU",
+            "WBD"
+          ],
+          "example": {
+            "title": "Condemning Hamas for its premeditated, coordinated, and brutal terrorist attacks on October 7, 2023, against Israel and demanding that Hamas immediately release all remaining hostages and return them to safety, and for other purposes.",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Consumer Cyclical",
+          "voteStance": 1,
+          "portfolioStance": 0,
+          "divergence": 0,
+          "exposure": 30002,
+          "aligned": false,
+          "tickers": [
+            "SBUX",
+            "AMZN"
+          ],
+          "example": {
+            "title": "DO NOT Call Act",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -10697,7 +11231,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.333,
+          "voteStance": 0.429,
           "portfolioStance": 0.016,
           "divergence": 0,
           "exposure": 63063,
@@ -10783,7 +11317,7 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.957,
+          "voteStance": 1,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 10010,
@@ -10805,397 +11339,6 @@
       ]
     },
     {
-      "member": "Lois Frankel",
-      "chamber": "house",
-      "ds": 18,
-      "alignmentRate": 11,
-      "sectorsScored": 9,
-      "sectors": [
-        {
-          "sector": "Communication Services",
-          "voteStance": 1,
-          "portfolioStance": -0.806,
-          "divergence": 0.806,
-          "exposure": 31017,
-          "aligned": false,
-          "tickers": [
-            "BIDU",
-            "NPSNY",
-            "VOD",
-            "DIS",
-            "VZ",
-            "DISCK",
-            "OMC",
-            "CNK",
-            "CMCSA",
-            "LSXMK",
-            "LBRDK"
-          ],
-          "example": {
-            "title": "Condemning antisemitic hate-filled rhetoric and content disseminated by prominent online personalities, and urging social media platforms and public leaders to denounce and address such conduct.",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Technology",
-          "voteStance": 1,
-          "portfolioStance": -0.315,
-          "divergence": 0.315,
-          "exposure": 108108,
-          "aligned": false,
-          "tickers": [
-            "CTSH",
-            "DOX",
-            "ACN",
-            "WDAY",
-            "NXPI",
-            "ASX",
-            "BRCM",
-            "INFY",
-            "MCHP",
-            "TWX",
-            "BR",
-            "DBD",
-            "TXN",
-            "IBM",
-            "ORCL",
-            "PAY",
-            "AMAT",
-            "FIS",
-            "ADI",
-            "MSTR",
-            "CNDT",
-            "CDK",
-            "FISV",
-            "SSNC",
-            "EPAM",
-            "INTC",
-            "CIEN",
-            "VNT",
-            "KLAC",
-            "UI",
-            "ADSK",
-            "TEL"
-          ],
-          "example": {
-            "title": "Reproductive Data Privacy and Protection Act",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Healthcare",
-          "voteStance": 1,
-          "portfolioStance": -0.219,
-          "divergence": 0.219,
-          "exposure": 146132,
-          "aligned": false,
-          "tickers": [
-            "PFE",
-            "MRK",
-            "CVS",
-            "NVS",
-            "MCK",
-            "MDT",
-            "STJ",
-            "ESRX",
-            "ABT",
-            "BAX",
-            "CI",
-            "DGX",
-            "DHR",
-            "BSX",
-            "JNJ",
-            "RGC",
-            "XRAY",
-            "RHHBY",
-            "WAT",
-            "TMO",
-            "BLUE",
-            "ZBH",
-            "HAE",
-            "HSIC",
-            "NUVA",
-            "CRL",
-            "BIO",
-            "ABBV"
-          ],
-          "example": {
-            "title": "Supporting the designation of the week of September 21 through September 25, 2026, as \"National Falls Prevention Awareness Week\" to raise awareness and encourage the prevention of falls among older adults.",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Financial Services",
-          "voteStance": 0.692,
-          "portfolioStance": -0.244,
-          "divergence": 0.169,
-          "exposure": 238182,
-          "aligned": false,
-          "tickers": [
-            "AAGIY",
-            "AIG",
-            "CICHY",
-            "CIT",
-            "DFS",
-            "GNW",
-            "ITUB",
-            "MS",
-            "V",
-            "BEN",
-            "CB",
-            "USB",
-            "GS",
-            "AXP",
-            "MON",
-            "PNC",
-            "TRV",
-            "C",
-            "WFC",
-            "STT",
-            "AON",
-            "PRU",
-            "RGT",
-            "RVT",
-            "SYF",
-            "MKL",
-            "JPM",
-            "NYCB",
-            "NDAQ",
-            "Y",
-            "UBSI",
-            "MCO",
-            "BBT",
-            "FRC",
-            "HBAN",
-            "MMC",
-            "TFC",
-            "FHB",
-            "BLK",
-            "BOH",
-            "CBOE",
-            "PGR",
-            "KKR",
-            "WLTW",
-            "MTB",
-            "WRB",
-            "SHV",
-            "WTW",
-            "FAF",
-            "GL"
-          ],
-          "example": {
-            "title": "West Bank Violence Prevention Act of 2025",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Real Estate",
-          "voteStance": 1,
-          "portfolioStance": -0.154,
-          "divergence": 0.154,
-          "exposure": 52038,
-          "aligned": false,
-          "tickers": [
-            "BDN",
-            "AGNC",
-            "CXW",
-            "SBRA",
-            "STOR",
-            "HPP",
-            "HST",
-            "COLD",
-            "ARE",
-            "PLD",
-            "LAMR",
-            "NSA",
-            "SUI"
-          ],
-          "example": {
-            "title": "Fair and Equal Housing Act of 2025",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Consumer Defensive",
-          "voteStance": 1,
-          "portfolioStance": -0.139,
-          "divergence": 0.139,
-          "exposure": 79079,
-          "aligned": false,
-          "tickers": [
-            "ADM",
-            "BG",
-            "NSRGY",
-            "CLX",
-            "RAI",
-            "DEO",
-            "HSY",
-            "SJM",
-            "GIS",
-            "COTY",
-            "TGT",
-            "HAIN",
-            "UNFI",
-            "MO",
-            "KMB",
-            "PEP",
-            "PM",
-            "OLLI",
-            "DG",
-            "HELE",
-            "SYY",
-            "CL",
-            "KVUE"
-          ],
-          "example": {
-            "title": "Hot Foods Act of 2025",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Industrials",
-          "voteStance": 0.824,
-          "portfolioStance": -0.091,
-          "divergence": 0.075,
-          "exposure": 154154,
-          "aligned": false,
-          "tickers": [
-            "LMT",
-            "CBI",
-            "ETN",
-            "FANUY",
-            "HTZ",
-            "MMM",
-            "JCI",
-            "NOC",
-            "FAST",
-            "BW",
-            "HON",
-            "UNP",
-            "CMI",
-            "COL",
-            "WWD",
-            "WOR",
-            "ITW",
-            "OA",
-            "EFX",
-            "IR",
-            "BAH",
-            "ARNC",
-            "HXL",
-            "AOS",
-            "SWK",
-            "STI",
-            "NSP",
-            "DCI",
-            "IT",
-            "WSO",
-            "EXPD",
-            "FLR",
-            "GXO",
-            "TT",
-            "BWXT",
-            "IAA",
-            "GD",
-            "HUBB",
-            "NSC",
-            "PCAR"
-          ],
-          "example": {
-            "title": "Acknowledging the courage and sacrifice of veterans of the Korean War and Korean Defense Veterans.",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Energy",
-          "voteStance": 0.412,
-          "portfolioStance": -0.123,
-          "divergence": 0.051,
-          "exposure": 89075,
-          "aligned": false,
-          "tickers": [
-            "HES",
-            "XOM",
-            "CNQ",
-            "SLB",
-            "SU",
-            "TS",
-            "CVX",
-            "EOG",
-            "CPGX",
-            "OXY",
-            "APC",
-            "COG",
-            "PBF",
-            "PXD",
-            "APA",
-            "NFG",
-            "PDCE",
-            "FANG",
-            "SEDG",
-            "COP",
-            "HAL"
-          ],
-          "example": {
-            "title": "Energy Bills Relief Act",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Consumer Cyclical",
-          "voteStance": 0.793,
-          "portfolioStance": 0.067,
-          "divergence": 0,
-          "exposure": 45045,
-          "aligned": true,
-          "tickers": [
-            "HD",
-            "TTM",
-            "MCD",
-            "CCK",
-            "MAT",
-            "CASY",
-            "APTV",
-            "DORM",
-            "ULTA",
-            "LEA",
-            "MHK",
-            "LOW",
-            "BURL",
-            "EXPE",
-            "GPC",
-            "SON",
-            "CARG",
-            "MAR",
-            "LKQ",
-            "HAS"
-          ],
-          "example": {
-            "title": "Stop Online Booking Scams Act of 2017",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
       "member": "Zoe Lofgren",
       "chamber": "house",
       "ds": 18,
@@ -11204,9 +11347,9 @@
       "sectors": [
         {
           "sector": "Energy",
-          "voteStance": 0.682,
+          "voteStance": 0.705,
           "portfolioStance": -1,
-          "divergence": 0.682,
+          "divergence": 0.705,
           "exposure": 15001,
           "aligned": false,
           "tickers": [
@@ -11490,9 +11633,9 @@
       "sectors": [
         {
           "sector": "Energy",
-          "voteStance": 0.919,
+          "voteStance": 0.917,
           "portfolioStance": -0.5,
-          "divergence": 0.459,
+          "divergence": 0.458,
           "exposure": 4004,
           "aligned": false,
           "tickers": [
@@ -11523,103 +11666,6 @@
           ],
           "example": {
             "title": "I–47 Future Interstate Act of 2026",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
-      "member": "David Kustoff",
-      "chamber": "house",
-      "ds": 18,
-      "alignmentRate": 20,
-      "sectorsScored": 5,
-      "sectors": [
-        {
-          "sector": "Energy",
-          "voteStance": 0.818,
-          "portfolioStance": -1,
-          "divergence": 0.818,
-          "exposure": 15001,
-          "aligned": false,
-          "tickers": [
-            "XOM"
-          ],
-          "example": {
-            "title": "Hatchie River Wild and Scenic River Study Act of 2025",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Industrials",
-          "voteStance": 0.736,
-          "portfolioStance": -1,
-          "divergence": 0.736,
-          "exposure": 15001,
-          "aligned": false,
-          "tickers": [
-            "GE"
-          ],
-          "example": {
-            "title": "Honoring the life, achievements, and legacy of Frederick W. Smith.",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Technology",
-          "voteStance": 1,
-          "portfolioStance": 0.118,
-          "divergence": 0,
-          "exposure": 34006,
-          "aligned": true,
-          "tickers": [
-            "MSFT",
-            "AMD"
-          ],
-          "example": {
-            "title": "Cellphone Jamming Reform Act of 2025",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Communication Services",
-          "voteStance": 1,
-          "portfolioStance": 0,
-          "divergence": 0,
-          "exposure": 34006,
-          "aligned": false,
-          "tickers": [
-            "ROKU",
-            "WBD"
-          ],
-          "example": {
-            "title": "Condemning Hamas for its premeditated, coordinated, and brutal terrorist attacks on October 7, 2023, against Israel and demanding that Hamas immediately release all remaining hostages and return them to safety, and for other purposes.",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Consumer Cyclical",
-          "voteStance": 1,
-          "portfolioStance": 0,
-          "divergence": 0,
-          "exposure": 30002,
-          "aligned": false,
-          "tickers": [
-            "SBUX",
-            "AMZN"
-          ],
-          "example": {
-            "title": "DO NOT Call Act",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -11691,7 +11737,7 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.958,
+          "voteStance": 0.957,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 60004,
@@ -11711,7 +11757,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.911,
+          "voteStance": 0.927,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 15001,
@@ -12234,52 +12280,6 @@
       ]
     },
     {
-      "member": "Judy Chu",
-      "chamber": "house",
-      "ds": 16,
-      "alignmentRate": 50,
-      "sectorsScored": 2,
-      "sectors": [
-        {
-          "sector": "Financial Services",
-          "voteStance": 0.8,
-          "portfolioStance": -1,
-          "divergence": 0.8,
-          "exposure": 110005,
-          "aligned": false,
-          "tickers": [
-            "DFS",
-            "MS",
-            "ALL"
-          ],
-          "example": {
-            "title": "Mortgage Relief for Disaster Survivors Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Healthcare",
-          "voteStance": 0.981,
-          "portfolioStance": 0.101,
-          "divergence": 0,
-          "exposure": 445007,
-          "aligned": true,
-          "tickers": [
-            "AMEH",
-            "ASTH"
-          ],
-          "example": {
-            "title": "Breast Cancer Patient Equity Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
       "member": "Harriet Hageman",
       "chamber": "house",
       "ds": 15,
@@ -12288,9 +12288,9 @@
       "sectors": [
         {
           "sector": "Energy",
-          "voteStance": 0.853,
+          "voteStance": 0.852,
           "portfolioStance": -0.882,
-          "divergence": 0.753,
+          "divergence": 0.752,
           "exposure": 17003,
           "aligned": false,
           "tickers": [
@@ -12457,7 +12457,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.676,
+          "voteStance": 0.657,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 5005,
@@ -12527,9 +12527,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.912,
+          "voteStance": 0.946,
           "portfolioStance": -0.066,
-          "divergence": 0.06,
+          "divergence": 0.062,
           "exposure": 1372034,
           "aligned": false,
           "tickers": [
@@ -12630,7 +12630,7 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.898,
+          "voteStance": 0.895,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 15001,
@@ -12967,9 +12967,9 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.444,
+          "voteStance": 0.412,
           "portfolioStance": -0.385,
-          "divergence": 0.171,
+          "divergence": 0.158,
           "exposure": 1512095,
           "aligned": false,
           "tickers": [
@@ -13008,10 +13008,41 @@
           }
         },
         {
-          "sector": "Energy",
-          "voteStance": 0.663,
-          "portfolioStance": -0.199,
+          "sector": "Industrials",
+          "voteStance": 1,
+          "portfolioStance": -0.132,
           "divergence": 0.132,
+          "exposure": 569065,
+          "aligned": false,
+          "tickers": [
+            "CAT",
+            "PBI",
+            "CW",
+            "ODFL",
+            "TXT",
+            "MATX",
+            "EBF",
+            "HW",
+            "NAT",
+            "XRX",
+            "R",
+            "KNOP",
+            "USDP",
+            "FLNG",
+            "ASC"
+          ],
+          "example": {
+            "title": "Defense Maintenance Data Transparency Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Energy",
+          "voteStance": 0.655,
+          "portfolioStance": -0.199,
+          "divergence": 0.13,
           "exposure": 1852203,
           "aligned": false,
           "tickers": [
@@ -13047,37 +13078,6 @@
             "action": "sponsor",
             "billStance": -1,
             "recordStance": -1
-          }
-        },
-        {
-          "sector": "Industrials",
-          "voteStance": 0.961,
-          "portfolioStance": -0.132,
-          "divergence": 0.127,
-          "exposure": 569065,
-          "aligned": false,
-          "tickers": [
-            "CAT",
-            "PBI",
-            "CW",
-            "ODFL",
-            "TXT",
-            "MATX",
-            "EBF",
-            "HW",
-            "NAT",
-            "XRX",
-            "R",
-            "KNOP",
-            "USDP",
-            "FLNG",
-            "ASC"
-          ],
-          "example": {
-            "title": "Defense Maintenance Data Transparency Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
           }
         },
         {
@@ -13249,7 +13249,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.872,
+          "voteStance": 0.867,
           "portfolioStance": 0.133,
           "divergence": 0,
           "exposure": 1128089,
@@ -13491,7 +13491,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.926,
+          "voteStance": 0.927,
           "portfolioStance": 0.395,
           "divergence": 0,
           "exposure": 35869,
@@ -13705,7 +13705,7 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.938,
+          "voteStance": 0.963,
           "portfolioStance": 0.065,
           "divergence": 0,
           "exposure": 417017,
@@ -13853,9 +13853,9 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.909,
+          "voteStance": 0.908,
           "portfolioStance": -0.347,
-          "divergence": 0.316,
+          "divergence": 0.315,
           "exposure": 141008,
           "aligned": false,
           "tickers": [
@@ -13872,7 +13872,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.861,
+          "voteStance": 0.871,
           "portfolioStance": -0.016,
           "divergence": 0.014,
           "exposure": 61005,
@@ -14096,9 +14096,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.905,
+          "voteStance": 0.895,
           "portfolioStance": -0.077,
-          "divergence": 0.07,
+          "divergence": 0.069,
           "exposure": 13013,
           "aligned": false,
           "tickers": [
@@ -14304,7 +14304,7 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.902,
+          "voteStance": 0.898,
           "portfolioStance": 0.429,
           "divergence": 0,
           "exposure": 280013,
@@ -14534,9 +14534,9 @@
       "sectors": [
         {
           "sector": "Energy",
-          "voteStance": 0.692,
+          "voteStance": 0.683,
           "portfolioStance": -0.261,
-          "divergence": 0.181,
+          "divergence": 0.178,
           "exposure": 3350136,
           "aligned": false,
           "tickers": [
@@ -14594,9 +14594,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.639,
+          "voteStance": 0.705,
           "portfolioStance": -0.03,
-          "divergence": 0.019,
+          "divergence": 0.021,
           "exposure": 5405114,
           "aligned": false,
           "tickers": [
@@ -14630,7 +14630,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.705,
+          "voteStance": 0.695,
           "portfolioStance": 0.524,
           "divergence": 0,
           "exposure": 5282099,
@@ -14909,9 +14909,9 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.83,
+          "voteStance": 0.822,
           "portfolioStance": -1,
-          "divergence": 0.83,
+          "divergence": 0.822,
           "exposure": 4004,
           "aligned": false,
           "tickers": [
@@ -15067,7 +15067,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.867,
+          "voteStance": 0.872,
           "portfolioStance": 0.333,
           "divergence": 0,
           "exposure": 150003,
@@ -15397,7 +15397,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.633,
+          "voteStance": 0.67,
           "portfolioStance": 0.429,
           "divergence": 0,
           "exposure": 7007,
@@ -15441,9 +15441,9 @@
       "sectors": [
         {
           "sector": "Energy",
-          "voteStance": 0.549,
+          "voteStance": 0.54,
           "portfolioStance": -1,
-          "divergence": 0.549,
+          "divergence": 0.54,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -15512,7 +15512,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.75,
+          "voteStance": 0.758,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 2002,
@@ -15604,7 +15604,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.634,
+          "voteStance": 0.629,
           "portfolioStance": 0.679,
           "divergence": 0,
           "exposure": 81032,
@@ -15711,9 +15711,9 @@
       "sectors": [
         {
           "sector": "Energy",
-          "voteStance": 0.872,
+          "voteStance": 0.902,
           "portfolioStance": -0.2,
-          "divergence": 0.174,
+          "divergence": 0.18,
           "exposure": 5005,
           "aligned": false,
           "tickers": [
@@ -16079,7 +16079,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.977,
+          "voteStance": 1,
           "portfolioStance": 0.362,
           "divergence": 0,
           "exposure": 47033,
@@ -16398,6 +16398,791 @@
       ]
     },
     {
+      "member": "Gilbert Cisneros",
+      "chamber": "house",
+      "ds": 2,
+      "alignmentRate": 78,
+      "sectorsScored": 9,
+      "sectors": [
+        {
+          "sector": "Energy",
+          "voteStance": 1,
+          "portfolioStance": -0.247,
+          "divergence": 0.247,
+          "exposure": 1087070,
+          "aligned": false,
+          "tickers": [
+            "LB",
+            "CHX",
+            "KMI",
+            "SLB",
+            "SEI",
+            "GPOR",
+            "APA",
+            "HAL",
+            "OXY",
+            "WBI",
+            "CCJ",
+            "CVX",
+            "CTRA",
+            "EXE",
+            "OKE",
+            "TRGP",
+            "BKR",
+            "CHRD",
+            "COP",
+            "EOG",
+            "XOM",
+            "FSLR",
+            "MTDR",
+            "VLO",
+            "WMB",
+            "EQT",
+            "ENPH",
+            "PBT"
+          ],
+          "example": {
+            "title": "San Gabriel Basin Restoration Fund Reauthorization Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Healthcare",
+          "voteStance": 1,
+          "portfolioStance": -0.008,
+          "divergence": 0.008,
+          "exposure": 4359420,
+          "aligned": false,
+          "tickers": [
+            "CI",
+            "LLY",
+            "ESRX",
+            "SRPT",
+            "ACAD",
+            "IDXX",
+            "CNC",
+            "CVS",
+            "HCSG",
+            "LH",
+            "LHCG",
+            "MCK",
+            "UNH",
+            "PODD",
+            "BMY",
+            "ABC",
+            "AMRX",
+            "BIIB",
+            "ATRC",
+            "STE",
+            "ALGN",
+            "REGN",
+            "SYNH",
+            "ALXN",
+            "CTLT",
+            "PKI",
+            "VCYT",
+            "WBA",
+            "ABMD",
+            "GILD",
+            "GMED",
+            "IART",
+            "PHR",
+            "ABT",
+            "ANTM",
+            "BSX",
+            "CAH",
+            "EXAS",
+            "HQY",
+            "HUM",
+            "ICUI",
+            "MDT",
+            "PRGO",
+            "QDEL",
+            "UHS",
+            "HAE",
+            "PGNY",
+            "SUPN",
+            "ELAN",
+            "EBS",
+            "NBIX",
+            "CVET",
+            "DXCM",
+            "INCY",
+            "IQV",
+            "SYK",
+            "HALO",
+            "MEDP",
+            "TDOC",
+            "ABBV",
+            "BMRN",
+            "CSTL",
+            "AGIO",
+            "CRNX",
+            "XRAY",
+            "ISRG",
+            "LNTH",
+            "MRK",
+            "FNA",
+            "SWTX",
+            "USPH",
+            "PFE",
+            "HSIC",
+            "HOLX",
+            "JNJ",
+            "TNDM",
+            "ELV",
+            "ITCI",
+            "MOH",
+            "PCVX",
+            "NEO",
+            "RVTY",
+            "DSKYF",
+            "RARE",
+            "AVTR",
+            "BBIO",
+            "WAT",
+            "AZN",
+            "AZTA",
+            "CYTK",
+            "INSM",
+            "BCRX",
+            "VTRS",
+            "ZTS",
+            "COO",
+            "LGND",
+            "ILMN",
+            "ARQT",
+            "GEHCV",
+            "ALKS",
+            "AORT",
+            "PRAX",
+            "WUXIF",
+            "ARGX",
+            "MICR",
+            "MRNA",
+            "CHGCF",
+            "NVS"
+          ],
+          "example": {
+            "title": "Transgender Health Care Access Act",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Technology",
+          "voteStance": 0.333,
+          "portfolioStance": 0.376,
+          "divergence": 0,
+          "exposure": 4955490,
+          "aligned": true,
+          "tickers": [
+            "CGNX",
+            "ENTG",
+            "AAPL",
+            "BR",
+            "SQ",
+            "ATVI",
+            "GDDY",
+            "EPAM",
+            "GLOB",
+            "NVDA",
+            "NOVT",
+            "FLEX",
+            "DOX",
+            "FIS",
+            "SSNC",
+            "DXC",
+            "INTU",
+            "MTSI",
+            "AMAT",
+            "PCTY",
+            "PFPT",
+            "RPD",
+            "CRM",
+            "NOW",
+            "AKAM",
+            "TEAM",
+            "CACI",
+            "CTSH",
+            "EXLS",
+            "FISV",
+            "FLT",
+            "HPE",
+            "IBM",
+            "KLAC",
+            "MCHP",
+            "MSFT",
+            "NATI",
+            "ON",
+            "ORCL",
+            "ROP",
+            "TTWO",
+            "DSGX",
+            "VRSN",
+            "VRSK",
+            "WDC",
+            "XLNX",
+            "GLW",
+            "UBER",
+            "HUBS",
+            "VIAV",
+            "BDC",
+            "SPLK",
+            "CDAY",
+            "NICE",
+            "CCMP",
+            "POWI",
+            "SLAB",
+            "DAVA",
+            "TDY",
+            "TEL",
+            "ADBE",
+            "CRNC",
+            "ERIC",
+            "BRKS",
+            "INTC",
+            "AVGO",
+            "PLTR",
+            "PAR",
+            "ASML",
+            "PTC",
+            "ALKT",
+            "DAY",
+            "OKTA",
+            "APP",
+            "NXPI",
+            "XIACF",
+            "RAL",
+            "CVLT",
+            "INTA",
+            "SMTC",
+            "STRC",
+            "NET",
+            "MDB",
+            "SMCI",
+            "WDAY",
+            "ANET",
+            "CRDO",
+            "SAP",
+            "SNPS",
+            "AMD",
+            "JKHY",
+            "RBLX",
+            "TSM",
+            "ACN",
+            "FICO",
+            "CSCO",
+            "SNDK",
+            "SWKS",
+            "MU",
+            "COHR",
+            "CRWD",
+            "DDOG",
+            "FN",
+            "FTNT",
+            "PANW",
+            "PAYC",
+            "TYL",
+            "GEN",
+            "LITE",
+            "ST",
+            "SNEJF",
+            "TRMB",
+            "CIEN",
+            "THLEF",
+            "BRCM",
+            "MSTR",
+            "MRVL",
+            "SAIL",
+            "APH",
+            "CDW",
+            "SKHY",
+            "SNOW",
+            "ALGM",
+            "BHE",
+            "MBGL",
+            "MRAAF",
+            "DELL"
+          ],
+          "example": {
+            "title": "NSF REU Act of 2026",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Industrials",
+          "voteStance": 0.904,
+          "portfolioStance": 0.014,
+          "divergence": 0,
+          "exposure": 2071292,
+          "aligned": true,
+          "tickers": [
+            "AIMC",
+            "FLR",
+            "GE",
+            "SITE",
+            "ARNC",
+            "FDX",
+            "ECOL",
+            "PWR",
+            "ROLL",
+            "WAB",
+            "ALGT",
+            "NLSN",
+            "UPS",
+            "GWW",
+            "PRIM",
+            "RYAOF",
+            "ICFI",
+            "IT",
+            "SERV",
+            "CYRX",
+            "LUV",
+            "BA",
+            "CHRW",
+            "MMM",
+            "AIR",
+            "CAT",
+            "DAL",
+            "GD",
+            "HTLD",
+            "IR",
+            "J",
+            "JBT",
+            "PAYX",
+            "SWK",
+            "UNP",
+            "URI",
+            "LHX",
+            "RTX",
+            "TT",
+            "TDG",
+            "HLIO",
+            "RBA",
+            "OTIS",
+            "WSC",
+            "SHYF",
+            "APG",
+            "FERG",
+            "FTV",
+            "EPAC",
+            "HLMN",
+            "STRL",
+            "CBZ",
+            "ARMK",
+            "FLYW",
+            "LMT",
+            "RNMBF",
+            "NOC",
+            "CDRE",
+            "SMEGF",
+            "CP",
+            "BE",
+            "MHVYF",
+            "SARO",
+            "THR",
+            "AVAV",
+            "ETN",
+            "SBGSF",
+            "VRT",
+            "CSW",
+            "HON",
+            "LGN",
+            "ITT",
+            "UAL",
+            "AEIS",
+            "AME",
+            "FINMF",
+            "SNDR",
+            "FSS",
+            "EFX",
+            "GTES",
+            "RBC",
+            "VLTO",
+            "DCO",
+            "AGX",
+            "ADP",
+            "CECO",
+            "SPCX"
+          ],
+          "example": {
+            "title": "Small Defense Contractor Cost Relief Act of 2026",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Financial Services",
+          "voteStance": 1,
+          "portfolioStance": 0.086,
+          "divergence": 0,
+          "exposure": 2040303,
+          "aligned": true,
+          "tickers": [
+            "JPM",
+            "GPN",
+            "ATHN",
+            "WRB",
+            "IVZ",
+            "L",
+            "MS",
+            "WFC",
+            "AIG",
+            "ADS",
+            "PRA",
+            "TCBI",
+            "STT",
+            "UNM",
+            "AMG",
+            "HLI",
+            "MSCI",
+            "V",
+            "SBCF",
+            "CNS",
+            "EBSB",
+            "PPBI",
+            "UBSI",
+            "CRY",
+            "HMN",
+            "PYPL",
+            "AFL",
+            "AON",
+            "BHF",
+            "COF",
+            "CB",
+            "C",
+            "CFG",
+            "CMA",
+            "DFS",
+            "FITB",
+            "BEN",
+            "GBCI",
+            "GS",
+            "HIG",
+            "HBAN",
+            "INFO",
+            "JEF",
+            "KEY",
+            "LNC",
+            "MET",
+            "NTRS",
+            "PNC",
+            "PFG",
+            "PGR",
+            "PRU",
+            "SYF",
+            "AMTD",
+            "BK",
+            "TRV",
+            "TFC",
+            "USB",
+            "WBS",
+            "ABCB",
+            "CBOE",
+            "FRC",
+            "PRAA",
+            "FB",
+            "SF",
+            "SPY",
+            "MA",
+            "OCFC",
+            "WTW",
+            "BCLYF",
+            "ZION",
+            "KKR",
+            "RSNHF",
+            "SMFNF",
+            "HOOD",
+            "MBFJF",
+            "UNCFF",
+            "COIN",
+            "COLB",
+            "DBSDF",
+            "SKWD",
+            "BWIN",
+            "APO",
+            "BRO",
+            "EG",
+            "FDS",
+            "MTB",
+            "AJG",
+            "ERIE",
+            "LPLA",
+            "SAN",
+            "CATY",
+            "SCHW",
+            "CME",
+            "FBK",
+            "PWP",
+            "DBRG",
+            "MIAX",
+            "BNPQF",
+            "INDB",
+            "CINF",
+            "BNS",
+            "DB"
+          ],
+          "example": {
+            "title": "America’s Olympic and Paralympic Games Commemorative Coins Act",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Consumer Cyclical",
+          "voteStance": 0.929,
+          "portfolioStance": 0.454,
+          "divergence": 0,
+          "exposure": 1635235,
+          "aligned": true,
+          "tickers": [
+            "VC",
+            "IBP",
+            "CRI",
+            "SKY",
+            "BKNG",
+            "GOOS",
+            "CHDN",
+            "MELI",
+            "MGM",
+            "PLNT",
+            "KSS",
+            "JWN",
+            "TUP",
+            "WRK",
+            "PATK",
+            "CHUY",
+            "EXPE",
+            "M",
+            "POL",
+            "SEE",
+            "TCOM",
+            "KMX",
+            "F",
+            "NKE",
+            "BABA",
+            "CPRI",
+            "GM",
+            "HRB",
+            "HOG",
+            "IP",
+            "LVS",
+            "LEN",
+            "LAD",
+            "NCLH",
+            "PVH",
+            "RCL",
+            "AMZN",
+            "SLGN",
+            "TJX",
+            "VFC",
+            "CCL",
+            "BOOT",
+            "FTDR",
+            "TSLA",
+            "ABNB",
+            "WYNN",
+            "ANCTF",
+            "ORLY",
+            "YUM",
+            "FWRG",
+            "HLT",
+            "CMG",
+            "HD",
+            "BABAF",
+            "RACE",
+            "AMCR",
+            "AZO",
+            "BYDDF",
+            "DHI",
+            "DECK",
+            "LULU",
+            "SHAK",
+            "DPZ",
+            "TXRH",
+            "CVNA",
+            "GIL",
+            "W",
+            "TPH",
+            "MTN",
+            "OXM",
+            "YETI",
+            "HZN"
+          ],
+          "example": {
+            "title": "Cutting Red Tape for Small Businesses Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Real Estate",
+          "voteStance": 1,
+          "portfolioStance": 0.121,
+          "divergence": 0,
+          "exposure": 1278113,
+          "aligned": true,
+          "tickers": [
+            "MAC",
+            "IRM",
+            "SLG",
+            "CSGP",
+            "PEB",
+            "RHP",
+            "SPG",
+            "BXP",
+            "CCI",
+            "DLR",
+            "PEAK",
+            "HST",
+            "KIM",
+            "NHI",
+            "STAG",
+            "VTR",
+            "VNO",
+            "WELL",
+            "PSA",
+            "O",
+            "ADC",
+            "QTS",
+            "UDR",
+            "ARE",
+            "SBAC",
+            "INVH",
+            "VICI",
+            "DOC",
+            "IRT",
+            "REG",
+            "FSV",
+            "COMP",
+            "LAMR"
+          ],
+          "example": {
+            "title": "HUD Data Privacy Act of 2026",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Consumer Defensive",
+          "voteStance": 1,
+          "portfolioStance": 0.713,
+          "divergence": 0,
+          "exposure": 963142,
+          "aligned": true,
+          "tickers": [
+            "CENT",
+            "CL",
+            "GIS",
+            "K",
+            "NWL",
+            "PEP",
+            "KHC",
+            "COST",
+            "COTY",
+            "MNST",
+            "ADM",
+            "FIVE",
+            "OLLI",
+            "CENTA",
+            "DLTR",
+            "SJM",
+            "HELE",
+            "SYY",
+            "TSN",
+            "MKC",
+            "EL",
+            "EDU",
+            "STZ",
+            "DG",
+            "UTZ",
+            "BDRFF",
+            "CAG",
+            "HESAF",
+            "TAP",
+            "AJINF",
+            "PG",
+            "WMT",
+            "CLX",
+            "KVUE",
+            "KMB",
+            "CPB",
+            "COCO",
+            "SFM"
+          ],
+          "example": {
+            "title": "Lower Grocery Prices Act",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Communication Services",
+          "voteStance": 1,
+          "portfolioStance": 0.719,
+          "divergence": 0,
+          "exposure": 576138,
+          "aligned": true,
+          "tickers": [
+            "T",
+            "TWTR",
+            "DIS",
+            "FOXA",
+            "ROKU",
+            "OMC",
+            "VIAC",
+            "GOOGL",
+            "GOOG",
+            "CMCSA",
+            "DISCA",
+            "IPG",
+            "LYV",
+            "NWSA",
+            "NWS",
+            "TMUS",
+            "MTCH",
+            "NFLX",
+            "RCI",
+            "LUMN",
+            "TCTZF",
+            "SPHR",
+            "TME",
+            "NTDOF",
+            "META",
+            "DASH",
+            "SPOT",
+            "TKO",
+            "WBD",
+            "TTD",
+            "CHTR",
+            "FOX",
+            "PSKY",
+            "VZ",
+            "EA",
+            "SFTBF",
+            "SKYD"
+          ],
+          "example": {
+            "title": "Recognizing the outstanding contributions of Hispanics and Latinos in film, television, and streaming and their enduring impact on the United States.",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
       "member": "James Comer",
       "chamber": "house",
       "ds": 2,
@@ -16423,7 +17208,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.633,
+          "voteStance": 0.617,
           "portfolioStance": 0.909,
           "divergence": 0,
           "exposure": 22008,
@@ -16620,9 +17405,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.956,
+          "voteStance": 1,
           "portfolioStance": -0.393,
-          "divergence": 0.376,
+          "divergence": 0.393,
           "exposure": 89019,
           "aligned": false,
           "tickers": [
@@ -16662,7 +17447,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.586,
+          "voteStance": 0.556,
           "portfolioStance": 0.786,
           "divergence": 0,
           "exposure": 1345023,
@@ -17400,791 +18185,6 @@
       ]
     },
     {
-      "member": "Gilbert Cisneros",
-      "chamber": "house",
-      "ds": 1,
-      "alignmentRate": 78,
-      "sectorsScored": 9,
-      "sectors": [
-        {
-          "sector": "Energy",
-          "voteStance": 0.892,
-          "portfolioStance": -0.247,
-          "divergence": 0.221,
-          "exposure": 1087070,
-          "aligned": false,
-          "tickers": [
-            "LB",
-            "CHX",
-            "KMI",
-            "SLB",
-            "SEI",
-            "GPOR",
-            "APA",
-            "HAL",
-            "OXY",
-            "WBI",
-            "CCJ",
-            "CVX",
-            "CTRA",
-            "EXE",
-            "OKE",
-            "TRGP",
-            "BKR",
-            "CHRD",
-            "COP",
-            "EOG",
-            "XOM",
-            "FSLR",
-            "MTDR",
-            "VLO",
-            "WMB",
-            "EQT",
-            "ENPH",
-            "PBT"
-          ],
-          "example": {
-            "title": "San Gabriel Basin Restoration Fund Reauthorization Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Healthcare",
-          "voteStance": 1,
-          "portfolioStance": -0.008,
-          "divergence": 0.008,
-          "exposure": 4359420,
-          "aligned": false,
-          "tickers": [
-            "CI",
-            "LLY",
-            "ESRX",
-            "SRPT",
-            "ACAD",
-            "IDXX",
-            "CNC",
-            "CVS",
-            "HCSG",
-            "LH",
-            "LHCG",
-            "MCK",
-            "UNH",
-            "PODD",
-            "BMY",
-            "ABC",
-            "AMRX",
-            "BIIB",
-            "ATRC",
-            "STE",
-            "ALGN",
-            "REGN",
-            "SYNH",
-            "ALXN",
-            "CTLT",
-            "PKI",
-            "VCYT",
-            "WBA",
-            "ABMD",
-            "GILD",
-            "GMED",
-            "IART",
-            "PHR",
-            "ABT",
-            "ANTM",
-            "BSX",
-            "CAH",
-            "EXAS",
-            "HQY",
-            "HUM",
-            "ICUI",
-            "MDT",
-            "PRGO",
-            "QDEL",
-            "UHS",
-            "HAE",
-            "PGNY",
-            "SUPN",
-            "ELAN",
-            "EBS",
-            "NBIX",
-            "CVET",
-            "DXCM",
-            "INCY",
-            "IQV",
-            "SYK",
-            "HALO",
-            "MEDP",
-            "TDOC",
-            "ABBV",
-            "BMRN",
-            "CSTL",
-            "AGIO",
-            "CRNX",
-            "XRAY",
-            "ISRG",
-            "LNTH",
-            "MRK",
-            "FNA",
-            "SWTX",
-            "USPH",
-            "PFE",
-            "HSIC",
-            "HOLX",
-            "JNJ",
-            "TNDM",
-            "ELV",
-            "ITCI",
-            "MOH",
-            "PCVX",
-            "NEO",
-            "RVTY",
-            "DSKYF",
-            "RARE",
-            "AVTR",
-            "BBIO",
-            "WAT",
-            "AZN",
-            "AZTA",
-            "CYTK",
-            "INSM",
-            "BCRX",
-            "VTRS",
-            "ZTS",
-            "COO",
-            "LGND",
-            "ILMN",
-            "ARQT",
-            "GEHCV",
-            "ALKS",
-            "AORT",
-            "PRAX",
-            "WUXIF",
-            "ARGX",
-            "MICR",
-            "MRNA",
-            "CHGCF",
-            "NVS"
-          ],
-          "example": {
-            "title": "Transgender Health Care Access Act",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Technology",
-          "voteStance": 0.333,
-          "portfolioStance": 0.376,
-          "divergence": 0,
-          "exposure": 4955490,
-          "aligned": true,
-          "tickers": [
-            "CGNX",
-            "ENTG",
-            "AAPL",
-            "BR",
-            "SQ",
-            "ATVI",
-            "GDDY",
-            "EPAM",
-            "GLOB",
-            "NVDA",
-            "NOVT",
-            "FLEX",
-            "DOX",
-            "FIS",
-            "SSNC",
-            "DXC",
-            "INTU",
-            "MTSI",
-            "AMAT",
-            "PCTY",
-            "PFPT",
-            "RPD",
-            "CRM",
-            "NOW",
-            "AKAM",
-            "TEAM",
-            "CACI",
-            "CTSH",
-            "EXLS",
-            "FISV",
-            "FLT",
-            "HPE",
-            "IBM",
-            "KLAC",
-            "MCHP",
-            "MSFT",
-            "NATI",
-            "ON",
-            "ORCL",
-            "ROP",
-            "TTWO",
-            "DSGX",
-            "VRSN",
-            "VRSK",
-            "WDC",
-            "XLNX",
-            "GLW",
-            "UBER",
-            "HUBS",
-            "VIAV",
-            "BDC",
-            "SPLK",
-            "CDAY",
-            "NICE",
-            "CCMP",
-            "POWI",
-            "SLAB",
-            "DAVA",
-            "TDY",
-            "TEL",
-            "ADBE",
-            "CRNC",
-            "ERIC",
-            "BRKS",
-            "INTC",
-            "AVGO",
-            "PLTR",
-            "PAR",
-            "ASML",
-            "PTC",
-            "ALKT",
-            "DAY",
-            "OKTA",
-            "APP",
-            "NXPI",
-            "XIACF",
-            "RAL",
-            "CVLT",
-            "INTA",
-            "SMTC",
-            "STRC",
-            "NET",
-            "MDB",
-            "SMCI",
-            "WDAY",
-            "ANET",
-            "CRDO",
-            "SAP",
-            "SNPS",
-            "AMD",
-            "JKHY",
-            "RBLX",
-            "TSM",
-            "ACN",
-            "FICO",
-            "CSCO",
-            "SNDK",
-            "SWKS",
-            "MU",
-            "COHR",
-            "CRWD",
-            "DDOG",
-            "FN",
-            "FTNT",
-            "PANW",
-            "PAYC",
-            "TYL",
-            "GEN",
-            "LITE",
-            "ST",
-            "SNEJF",
-            "TRMB",
-            "CIEN",
-            "THLEF",
-            "BRCM",
-            "MSTR",
-            "MRVL",
-            "SAIL",
-            "APH",
-            "CDW",
-            "SKHY",
-            "SNOW",
-            "ALGM",
-            "BHE",
-            "MBGL",
-            "MRAAF",
-            "DELL"
-          ],
-          "example": {
-            "title": "NSF REU Act of 2026",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Industrials",
-          "voteStance": 0.905,
-          "portfolioStance": 0.014,
-          "divergence": 0,
-          "exposure": 2071292,
-          "aligned": true,
-          "tickers": [
-            "AIMC",
-            "FLR",
-            "GE",
-            "SITE",
-            "ARNC",
-            "FDX",
-            "ECOL",
-            "PWR",
-            "ROLL",
-            "WAB",
-            "ALGT",
-            "NLSN",
-            "UPS",
-            "GWW",
-            "PRIM",
-            "RYAOF",
-            "ICFI",
-            "IT",
-            "SERV",
-            "CYRX",
-            "LUV",
-            "BA",
-            "CHRW",
-            "MMM",
-            "AIR",
-            "CAT",
-            "DAL",
-            "GD",
-            "HTLD",
-            "IR",
-            "J",
-            "JBT",
-            "PAYX",
-            "SWK",
-            "UNP",
-            "URI",
-            "LHX",
-            "RTX",
-            "TT",
-            "TDG",
-            "HLIO",
-            "RBA",
-            "OTIS",
-            "WSC",
-            "SHYF",
-            "APG",
-            "FERG",
-            "FTV",
-            "EPAC",
-            "HLMN",
-            "STRL",
-            "CBZ",
-            "ARMK",
-            "FLYW",
-            "LMT",
-            "RNMBF",
-            "NOC",
-            "CDRE",
-            "SMEGF",
-            "CP",
-            "BE",
-            "MHVYF",
-            "SARO",
-            "THR",
-            "AVAV",
-            "ETN",
-            "SBGSF",
-            "VRT",
-            "CSW",
-            "HON",
-            "LGN",
-            "ITT",
-            "UAL",
-            "AEIS",
-            "AME",
-            "FINMF",
-            "SNDR",
-            "FSS",
-            "EFX",
-            "GTES",
-            "RBC",
-            "VLTO",
-            "DCO",
-            "AGX",
-            "ADP",
-            "CECO",
-            "SPCX"
-          ],
-          "example": {
-            "title": "Small Defense Contractor Cost Relief Act of 2026",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Financial Services",
-          "voteStance": 0.765,
-          "portfolioStance": 0.086,
-          "divergence": 0,
-          "exposure": 2040303,
-          "aligned": true,
-          "tickers": [
-            "JPM",
-            "GPN",
-            "ATHN",
-            "WRB",
-            "IVZ",
-            "L",
-            "MS",
-            "WFC",
-            "AIG",
-            "ADS",
-            "PRA",
-            "TCBI",
-            "STT",
-            "UNM",
-            "AMG",
-            "HLI",
-            "MSCI",
-            "V",
-            "SBCF",
-            "CNS",
-            "EBSB",
-            "PPBI",
-            "UBSI",
-            "CRY",
-            "HMN",
-            "PYPL",
-            "AFL",
-            "AON",
-            "BHF",
-            "COF",
-            "CB",
-            "C",
-            "CFG",
-            "CMA",
-            "DFS",
-            "FITB",
-            "BEN",
-            "GBCI",
-            "GS",
-            "HIG",
-            "HBAN",
-            "INFO",
-            "JEF",
-            "KEY",
-            "LNC",
-            "MET",
-            "NTRS",
-            "PNC",
-            "PFG",
-            "PGR",
-            "PRU",
-            "SYF",
-            "AMTD",
-            "BK",
-            "TRV",
-            "TFC",
-            "USB",
-            "WBS",
-            "ABCB",
-            "CBOE",
-            "FRC",
-            "PRAA",
-            "FB",
-            "SF",
-            "SPY",
-            "MA",
-            "OCFC",
-            "WTW",
-            "BCLYF",
-            "ZION",
-            "KKR",
-            "RSNHF",
-            "SMFNF",
-            "HOOD",
-            "MBFJF",
-            "UNCFF",
-            "COIN",
-            "COLB",
-            "DBSDF",
-            "SKWD",
-            "BWIN",
-            "APO",
-            "BRO",
-            "EG",
-            "FDS",
-            "MTB",
-            "AJG",
-            "ERIE",
-            "LPLA",
-            "SAN",
-            "CATY",
-            "SCHW",
-            "CME",
-            "FBK",
-            "PWP",
-            "DBRG",
-            "MIAX",
-            "BNPQF",
-            "INDB",
-            "CINF",
-            "BNS",
-            "DB"
-          ],
-          "example": {
-            "title": "America’s Olympic and Paralympic Games Commemorative Coins Act",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Consumer Cyclical",
-          "voteStance": 0.929,
-          "portfolioStance": 0.454,
-          "divergence": 0,
-          "exposure": 1635235,
-          "aligned": true,
-          "tickers": [
-            "VC",
-            "IBP",
-            "CRI",
-            "SKY",
-            "BKNG",
-            "GOOS",
-            "CHDN",
-            "MELI",
-            "MGM",
-            "PLNT",
-            "KSS",
-            "JWN",
-            "TUP",
-            "WRK",
-            "PATK",
-            "CHUY",
-            "EXPE",
-            "M",
-            "POL",
-            "SEE",
-            "TCOM",
-            "KMX",
-            "F",
-            "NKE",
-            "BABA",
-            "CPRI",
-            "GM",
-            "HRB",
-            "HOG",
-            "IP",
-            "LVS",
-            "LEN",
-            "LAD",
-            "NCLH",
-            "PVH",
-            "RCL",
-            "AMZN",
-            "SLGN",
-            "TJX",
-            "VFC",
-            "CCL",
-            "BOOT",
-            "FTDR",
-            "TSLA",
-            "ABNB",
-            "WYNN",
-            "ANCTF",
-            "ORLY",
-            "YUM",
-            "FWRG",
-            "HLT",
-            "CMG",
-            "HD",
-            "BABAF",
-            "RACE",
-            "AMCR",
-            "AZO",
-            "BYDDF",
-            "DHI",
-            "DECK",
-            "LULU",
-            "SHAK",
-            "DPZ",
-            "TXRH",
-            "CVNA",
-            "GIL",
-            "W",
-            "TPH",
-            "MTN",
-            "OXM",
-            "YETI",
-            "HZN"
-          ],
-          "example": {
-            "title": "Cutting Red Tape for Small Businesses Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Real Estate",
-          "voteStance": 1,
-          "portfolioStance": 0.121,
-          "divergence": 0,
-          "exposure": 1278113,
-          "aligned": true,
-          "tickers": [
-            "MAC",
-            "IRM",
-            "SLG",
-            "CSGP",
-            "PEB",
-            "RHP",
-            "SPG",
-            "BXP",
-            "CCI",
-            "DLR",
-            "PEAK",
-            "HST",
-            "KIM",
-            "NHI",
-            "STAG",
-            "VTR",
-            "VNO",
-            "WELL",
-            "PSA",
-            "O",
-            "ADC",
-            "QTS",
-            "UDR",
-            "ARE",
-            "SBAC",
-            "INVH",
-            "VICI",
-            "DOC",
-            "IRT",
-            "REG",
-            "FSV",
-            "COMP",
-            "LAMR"
-          ],
-          "example": {
-            "title": "HUD Data Privacy Act of 2026",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Consumer Defensive",
-          "voteStance": 1,
-          "portfolioStance": 0.713,
-          "divergence": 0,
-          "exposure": 963142,
-          "aligned": true,
-          "tickers": [
-            "CENT",
-            "CL",
-            "GIS",
-            "K",
-            "NWL",
-            "PEP",
-            "KHC",
-            "COST",
-            "COTY",
-            "MNST",
-            "ADM",
-            "FIVE",
-            "OLLI",
-            "CENTA",
-            "DLTR",
-            "SJM",
-            "HELE",
-            "SYY",
-            "TSN",
-            "MKC",
-            "EL",
-            "EDU",
-            "STZ",
-            "DG",
-            "UTZ",
-            "BDRFF",
-            "CAG",
-            "HESAF",
-            "TAP",
-            "AJINF",
-            "PG",
-            "WMT",
-            "CLX",
-            "KVUE",
-            "KMB",
-            "CPB",
-            "COCO",
-            "SFM"
-          ],
-          "example": {
-            "title": "Lower Grocery Prices Act",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Communication Services",
-          "voteStance": 1,
-          "portfolioStance": 0.719,
-          "divergence": 0,
-          "exposure": 576138,
-          "aligned": true,
-          "tickers": [
-            "T",
-            "TWTR",
-            "DIS",
-            "FOXA",
-            "ROKU",
-            "OMC",
-            "VIAC",
-            "GOOGL",
-            "GOOG",
-            "CMCSA",
-            "DISCA",
-            "IPG",
-            "LYV",
-            "NWSA",
-            "NWS",
-            "TMUS",
-            "MTCH",
-            "NFLX",
-            "RCI",
-            "LUMN",
-            "TCTZF",
-            "SPHR",
-            "TME",
-            "NTDOF",
-            "META",
-            "DASH",
-            "SPOT",
-            "TKO",
-            "WBD",
-            "TTD",
-            "CHTR",
-            "FOX",
-            "PSKY",
-            "VZ",
-            "EA",
-            "SFTBF",
-            "SKYD"
-          ],
-          "example": {
-            "title": "Recognizing the outstanding contributions of Hispanics and Latinos in film, television, and streaming and their enduring impact on the United States.",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
       "member": "Jonathan Jackson",
       "chamber": "house",
       "ds": 1,
@@ -18297,7 +18297,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.733,
+          "voteStance": 0.745,
           "portfolioStance": 0.007,
           "divergence": 0,
           "exposure": 282016,
@@ -18373,7 +18373,7 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.565,
+          "voteStance": 0.714,
           "portfolioStance": 0.135,
           "divergence": 0,
           "exposure": 111013,
@@ -18590,7 +18590,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.954,
+          "voteStance": 0.955,
           "portfolioStance": 0.059,
           "divergence": 0,
           "exposure": 17017,
@@ -18638,7 +18638,7 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.792,
+          "voteStance": 0.84,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 6006,
@@ -18781,7 +18781,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.755,
+          "voteStance": 0.735,
           "portfolioStance": 0.111,
           "divergence": 0,
           "exposure": 36036,
@@ -19426,7 +19426,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.789,
+          "voteStance": 1,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 795005,
@@ -19444,7 +19444,7 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.784,
+          "voteStance": 0.833,
           "portfolioStance": 0.231,
           "divergence": 0,
           "exposure": 156009,
@@ -19740,7 +19740,7 @@
       "sectors": [
         {
           "sector": "Financial Services",
-          "voteStance": 0.892,
+          "voteStance": 1,
           "portfolioStance": 0.889,
           "divergence": 0,
           "exposure": 36008,
@@ -20521,7 +20521,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.857,
+          "voteStance": 0.85,
           "portfolioStance": 0.5,
           "divergence": 0,
           "exposure": 4004,
@@ -20559,7 +20559,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.884,
+          "voteStance": 0.905,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 1001,
@@ -20967,7 +20967,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.707,
+          "voteStance": 0.692,
           "portfolioStance": 0.351,
           "divergence": 0,
           "exposure": 1400019,
@@ -21006,7 +21006,7 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.833,
+          "voteStance": 0.829,
           "portfolioStance": 0.115,
           "divergence": 0,
           "exposure": 807016,
@@ -21230,7 +21230,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.804,
+          "voteStance": 0.83,
           "portfolioStance": 0.857,
           "divergence": 0,
           "exposure": 14014,
@@ -21277,7 +21277,7 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.904,
+          "voteStance": 0.903,
           "portfolioStance": 0.6,
           "divergence": 0,
           "exposure": 5005,
@@ -21359,7 +21359,7 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.724,
+          "voteStance": 0.719,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 2002,
@@ -21393,7 +21393,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.609,
+          "voteStance": 0.591,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 2002,
@@ -21735,7 +21735,7 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.682,
+          "voteStance": 0.674,
           "portfolioStance": 0.987,
           "divergence": 0,
           "exposure": 5133007,
@@ -21997,7 +21997,7 @@
       "sectors": [
         {
           "sector": "Financial Services",
-          "voteStance": 0.714,
+          "voteStance": 0.684,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 82005,
@@ -22079,7 +22079,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.872,
+          "voteStance": 0.921,
           "portfolioStance": 0.123,
           "divergence": 0,
           "exposure": 228011,
@@ -22297,7 +22297,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.87,
+          "voteStance": 0.922,
           "portfolioStance": 0.064,
           "divergence": 0,
           "exposure": 233163,
@@ -22597,7 +22597,7 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.877,
+          "voteStance": 0.873,
           "portfolioStance": 0.218,
           "divergence": 0,
           "exposure": 87073,
@@ -22826,7 +22826,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.846,
+          "voteStance": 0.908,
           "portfolioStance": 0.5,
           "divergence": 0,
           "exposure": 24024,
@@ -22999,7 +22999,7 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.952,
+          "voteStance": 0.922,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 76006,
@@ -23152,7 +23152,7 @@
       "sectors": [
         {
           "sector": "Financial Services",
-          "voteStance": 0.86,
+          "voteStance": 0.854,
           "portfolioStance": 0.045,
           "divergence": 0,
           "exposure": 44016,
