@@ -1,43 +1,43 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-21 17:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-21 18:01 UTC._
 
 ## Total
 
-- **Index (all tracked buys): 67.7%**
-- S&P 500 (SPY) over the same windows: 84.2%
-- Priced positions: 26888  ·  still open: 10296  ·  awaiting price data: 576
+- **Index (all tracked buys): 67.6%**
+- S&P 500 (SPY) over the same windows: 85.1%
+- Priced positions: 26908  ·  still open: 10314  ·  awaiting price data: 576
 - Price coverage: 97.9% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
 
 ## By member (average return, # positions)
 
 | Member | Avg return | Positions |
 | --- | ---: | ---: |
-| Pete Sessions | 2679.3% | 176 |
+| Pete Sessions | 2679.4% | 176 |
 | Brian Babin | 765.7% | 6 |
 | Barbara J. Comstock | 632.0% | 2 |
-| Sheldon Whitehouse | 518.1% | 445 |
+| Sheldon Whitehouse | 518.4% | 445 |
 | Charlie Joseph Crist | 496.1% | 1 |
 | Luis V. Gutierrez | 483.4% | 6 |
 | Michael Fq San Nicolas | 409.3% | 1 |
 | Barbara J Comstock | 401.0% | 29 |
-| Brenda Lulenar Lawrence | 320.3% | 19 |
+| Brenda Lulenar Lawrence | 321.4% | 19 |
 | Christopher A Coons | 305.5% | 2 |
-| Ashley Moody | 299.1% | 3 |
+| Ashley Moody | 295.8% | 3 |
 | William M. Cassidy | 274.3% | 1 |
 | Steve Chabot | 255.9% | 2 |
 | Brian Higgins | 236.4% | 1 |
 | Michael Waltz | 210.8% | 2 |
-| Susan M Collins | 210.7% | 188 |
+| Susan M Collins | 210.8% | 188 |
 | Richard L. Hanna | 200.1% | 91 |
 | Roger W. Marshall | 198.7% | 51 |
 | Seth Moulton | 194.2% | 1 |
-| Ron L Wyden | 194.0% | 196 |
+| Ron L Wyden | 193.9% | 196 |
 | Raul Ruiz | 179.4% | 1 |
 | Gary C. Peters | 173.2% | 7 |
 | Neal P. Dunn | 167.3% | 2 |
-| David Cheston Rouzer | 149.7% | 8 |
-| Michael T. McCaul | 149.1% | 108 |
+| David Cheston Rouzer | 150.3% | 8 |
+| Michael T. McCaul | 149.3% | 108 |
 | John Hoeven | 147.2% | 128 |
 | Warren Davidson | 146.5% | 2 |
 | Debbie Dingell | 142.1% | 100 |
@@ -45,15 +45,15 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Daniel Meuser | 138.8% | 9 |
 | Gary Palmer | 137.9% | 182 |
 | Neal Patrick MD, FACS Dunn | 136.2% | 1 |
+| Pat Roberts | 128.2% | 287 |
 | Rubén Hinojosa | 128.2% | 30 |
-| Pat Roberts | 127.9% | 287 |
 | James French Hill | 125.5% | 24 |
 | Robert B. Aderholt | 124.5% | 1 |
 | Suzan K. DelBene | 124.4% | 71 |
 | Shri Thanedar | 121.0% | 1 |
 | Kathy Castor | 120.5% | 39 |
 | W. Greg Steube | 117.9% | 2 |
-| Lamar Smith | 115.8% | 222 |
+| Lamar Smith | 115.9% | 222 |
 | Scott H. Peters | 113.5% | 105 |
 | Neal Patrick Dunn MD, FACS | 113.3% | 1 |
 | Victoria Spartz | 113.0% | 21 |
@@ -62,10 +62,10 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | K. Michael Conaway | 100.6% | 283 |
 | Mark Green | 100.4% | 463 |
 | David E. Price | 98.4% | 42 |
-| Thomas Suozzi | 94.0% | 283 |
+| Thomas Suozzi | 94.2% | 283 |
 | Dwight Evans | 88.6% | 70 |
-| Deborah K. Ross | 87.6% | 21 |
 | John F Reed | 87.3% | 55 |
+| Deborah K. Ross | 87.0% | 21 |
 | Judy Chu | 84.6% | 5 |
 | Tina Smith | 81.7% | 5 |
 | Hakeem S. Jeffries | 81.4% | 7 |
@@ -85,53 +85,53 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | David Kustoff | 68.3% | 9 |
 | Michael K. Simpson | 68.0% | 34 |
 | Debbie Wasserman Schultz | 65.9% | 36 |
+| Nancy Pelosi | 65.6% | 98 |
 | Scott Franklin | 65.5% | 49 |
-| Nancy Pelosi | 65.4% | 98 |
+| Daniel S Sullivan | 62.5% | 30 |
 | Diana Harshbarger | 62.5% | 7 |
-| Daniel S Sullivan | 62.4% | 30 |
-| Blake Moore | 61.8% | 83 |
+| Blake Moore | 61.9% | 83 |
 | Vicente Gonzalez | 60.6% | 1 |
-| James Comer | 60.5% | 32 |
-| Kevin Hern | 59.6% | 558 |
+| James Comer | 60.6% | 32 |
+| Kevin Hern | 59.7% | 558 |
 | William Cassidy | 59.1% | 87 |
 | Carol Devine Miller | 58.7% | 64 |
 | Lois Frankel | 57.6% | 439 |
 | Peter Welch | 56.1% | 36 |
 | Richard W. Allen | 56.0% | 164 |
-| Kelly Louise Morrison | 55.9% | 13 |
 | Michael Patrick Guest | 55.7% | 48 |
+| Kelly Louise Morrison | 55.7% | 13 |
 | Tammy Duckworth | 55.4% | 4 |
 | John Curtis | 54.5% | 128 |
 | David A Perdue , Jr | 54.2% | 1255 |
 | Neal Patrick MD, Facs Dunn | 52.4% | 6 |
 | Cheri Bustos | 52.0% | 13 |
 | Garret Graves | 51.0% | 6 |
-| Terri A. Sewell | 49.4% | 2 |
+| Terri A. Sewell | 49.8% | 2 |
 | Virginia Foxx | 48.6% | 602 |
 | Raúl M. Grijalva | 47.0% | 47 |
 | Bob Gibbs | 46.7% | 94 |
-| Dan Newhouse | 46.7% | 110 |
 | Brad Knott | 43.5% | 2 |
 | Harley E. Rouda | 42.8% | 3 |
 | Rafael E Cruz | 42.6% | 3 |
 | John A. Yarmuth | 42.5% | 139 |
+| Dan Newhouse | 41.0% | 129 |
 | Cliff Bentz | 39.9% | 2 |
 | William R. Keating | 39.7% | 92 |
 | David B. McKinley | 39.5% | 195 |
-| Bradley S. Schneider | 39.3% | 40 |
 | Susan W. Brooks | 38.6% | 12 |
-| Susie Lee | 38.4% | 628 |
+| Susie Lee | 38.5% | 628 |
+| Bradley S. Schneider | 38.4% | 40 |
 | James E. Banks | 37.8% | 14 |
 | Josh Gottheimer | 37.7% | 1452 |
 | Jim McDermott | 37.1% | 2 |
-| Stephen F. Lynch | 36.3% | 1 |
+| Stephen F. Lynch | 37.1% | 1 |
 | Cynthia M Lummis | 36.2% | 1 |
 | Gilbert Cisneros | 35.8% | 1673 |
 | Donald Sternoff Beyer | 34.1% | 371 |
 | Marjorie Taylor Greene | 34.0% | 484 |
 | Elizabeth Fletcher | 33.8% | 23 |
 | Daniel Crenshaw | 32.7% | 17 |
-| Angus S King, Jr. | 32.2% | 34 |
+| Angus S King, Jr. | 32.0% | 34 |
 | Susan A. Davis | 31.1% | 32 |
 | Sara Jacobs | 30.7% | 10 |
 | Linda T. Sanchez | 29.9% | 3 |
@@ -142,7 +142,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Richard Dean McCormick | 27.6% | 72 |
 | Daniel Goldman | 27.1% | 369 |
 | Tim Moore | 26.5% | 159 |
-| Aston Donald McEachin | 26.4% | 6 |
+| Aston Donald McEachin | 26.3% | 6 |
 | Austin Scott | 26.2% | 42 |
 | Earl Blumenauer | 26.1% | 239 |
 | Harold Dallas Rogers | 25.4% | 8 |
@@ -161,7 +161,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Christopher L. Jacobs | 21.3% | 95 |
 | Michael G. Fitzpatrick | 20.9% | 8 |
 | Ashley Hinson Arenholz | 20.8% | 4 |
-| Rob Bresnahan | 20.3% | 248 |
+| Rob Bresnahan | 20.4% | 248 |
 | Lou Barletta | 20.1% | 17 |
 | William R. Timmons | 20.1% | 6 |
 | Anthony E. Gonzalez | 19.8% | 3 |
@@ -182,7 +182,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Francis Rooney | 15.1% | 19 |
 | C. Scott Franklin | 14.7% | 35 |
 | Patrick J Toomey | 14.4% | 84 |
-| Jefferson Shreve | 14.3% | 173 |
+| Jefferson Shreve | 14.1% | 173 |
 | Brad Ashford | 13.1% | 5 |
 | Charles J. Chuck Fleischmann | 12.9% | 57 |
 | Kim Schrier | 12.7% | 3 |
@@ -200,7 +200,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Peter Allen Stauber | 11.0% | 1 |
 | August Lee Pfluger | 9.9% | 12 |
 | Mick Mulvaney | 9.7% | 4 |
-| John Boozman | 9.0% | 251 |
+| John Boozman | 9.1% | 251 |
 | Kurt Schrader | 8.9% | 150 |
 | David Trone | 8.7% | 14 |
 | Ed Whitfield | 8.5% | 56 |
@@ -209,7 +209,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Adam Kinzinger | 7.9% | 17 |
 | Katie Britt | 7.6% | 16 |
 | Roger Williams | 7.5% | 12 |
-| Cleo Fields | 7.1% | 188 |
+| Cleo Fields | 7.2% | 188 |
 | Tom Rice | 6.5% | 5 |
 | Michael McCaul | 6.2% | 15 |
 | Ritchie John Torres | 5.9% | 69 |
@@ -219,9 +219,9 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Tracey Robert Mann | 4.5% | 5 |
 | Patrick Fallon | 4.3% | 56 |
 | Lisa McClain | 4.3% | 728 |
+| John James | 4.2% | 127 |
 | Carlos Curbelo | 4.1% | 138 |
 | Gary Peters | 3.9% | 2 |
-| John James | 3.8% | 126 |
 | Patty Murray | 3.6% | 75 |
 | April McClain Delaney | 3.5% | 229 |
 | James R. Langevin | 3.3% | 182 |
@@ -261,8 +261,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | John McGuire | -3.3% | 18 |
 | Tom Malinowski | -3.7% | 163 |
 | Andrew Garbarino | -3.8% | 5 |
-| Tim Walberg | -4.3% | 13 |
-| Rand Paul | -5.4% | 3 |
+| Tim Walberg | -4.2% | 13 |
+| Rand Paul | -4.8% | 3 |
 | Rodney Leland Blum | -6.9% | 4 |
 | Charles J. "Chuck" Fleischmann | -7.0% | 9 |
 | Michael Rulli | -7.6% | 18 |
@@ -273,7 +273,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Mark R Meadows | -11.0% | 5 |
 | James E Banks | -11.6% | 16 |
 | Ron Estes | -12.1% | 6 |
-| John J McGuire | -12.2% | 9 |
+| John J McGuire | -12.5% | 9 |
 | Eric Cantor | -15.1% | 1 |
 | Dave McCormick | -18.9% | 16 |
 | John N Kennedy | -19.1% | 2 |
