@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-22 03:01 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-22 04:01 UTC._
 
 ## Total
 
@@ -126,7 +126,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Stephen F. Lynch | 36.5% | 1 |
 | Dan Newhouse | 36.2% | 146 |
 | Cynthia M Lummis | 36.2% | 1 |
-| Gilbert Cisneros | 35.9% | 1673 |
+| Gilbert Cisneros | 36.0% | 1673 |
 | Donald Sternoff Beyer | 34.0% | 371 |
 | Marjorie Taylor Greene | 34.0% | 484 |
 | Elizabeth Fletcher | 33.8% | 23 |
