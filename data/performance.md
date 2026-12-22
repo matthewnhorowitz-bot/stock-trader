@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-22 22:01 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-22 23:00 UTC._
 
 ## Total
 
@@ -124,7 +124,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Josh Gottheimer | 38.0% | 1452 |
 | Jim McDermott | 37.1% | 2 |
 | Cynthia M Lummis | 36.6% | 1 |
-| Dan Newhouse | 36.3% | 146 |
+| Dan Newhouse | 36.2% | 146 |
 | Gilbert Cisneros | 36.1% | 1673 |
 | Daniel Crenshaw | 34.1% | 17 |
 | Donald Sternoff Beyer | 34.0% | 371 |
@@ -137,8 +137,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Rohit Khanna | 29.1% | 139 |
 | Sara Jacobs | 28.9% | 10 |
 | Donna Shalala | 28.8% | 169 |
+| Richard Dean McCormick | 28.0% | 72 |
 | Joe Courtney | 27.9% | 72 |
-| Richard Dean McCormick | 27.9% | 72 |
 | Markwayne Mullin | 27.8% | 272 |
 | Tim Moore | 27.3% | 159 |
 | Daniel Goldman | 27.2% | 369 |
@@ -202,15 +202,15 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Mick Mulvaney | 9.7% | 4 |
 | Kurt Schrader | 8.9% | 150 |
 | Roger Williams | 8.8% | 12 |
-| John Boozman | 8.7% | 264 |
 | David Trone | 8.7% | 14 |
+| John Boozman | 8.7% | 264 |
 | Scott Scott Franklin | 8.6% | 50 |
 | Katie Britt | 8.6% | 16 |
 | Ed Whitfield | 8.5% | 56 |
-| David J. Taylor | 8.4% | 129 |
+| David J. Taylor | 8.3% | 129 |
 | Adam Kinzinger | 7.9% | 17 |
 | Cleo Fields | 7.4% | 188 |
-| Michael McCaul | 6.7% | 15 |
+| Michael McCaul | 6.8% | 15 |
 | Tom Rice | 6.5% | 5 |
 | Ritchie John Torres | 6.1% | 69 |
 | Laurel Lee | 5.8% | 9 |
@@ -243,7 +243,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | George Miller | 0.8% | 1 |
 | Valerie Hoyle | 0.7% | 193 |
 | Greg Stanton | 0.6% | 94 |
-| Mitch McConnell | 0.4% | 2 |
+| Mitch McConnell | 0.6% | 2 |
 | Alan Armstrong | 0.3% | 317 |
 | Harriet Hageman | 0.3% | 83 |
 | Kenneth R. Buck | 0.1% | 28 |
@@ -256,10 +256,10 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Ed Perlmutter | -1.8% | 35 |
 | John D. Dingell | -2.2% | 3 |
 | Nick J. Rahall | -2.3% | 14 |
-| Tim Walberg | -3.0% | 13 |
 | John McGuire | -3.1% | 18 |
+| Tim Walberg | -3.2% | 13 |
 | Cindy Axne | -3.2% | 78 |
-| David Taylor | -3.4% | 18 |
+| David Taylor | -3.5% | 18 |
 | Tom Malinowski | -3.7% | 163 |
 | Andrew Garbarino | -3.8% | 5 |
 | Charles J. "Chuck" Fleischmann | -6.5% | 9 |
