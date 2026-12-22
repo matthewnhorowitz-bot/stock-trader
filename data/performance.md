@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-22 19:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-22 20:01 UTC._
 
 ## Total
 
@@ -219,8 +219,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Lindsey Graham | 4.9% | 6 |
 | Patrick Fallon | 4.4% | 56 |
 | Lisa McClain | 4.4% | 728 |
-| John James | 4.1% | 128 |
 | Carlos Curbelo | 4.1% | 138 |
+| John James | 4.1% | 128 |
 | Gary Peters | 3.8% | 2 |
 | April McClain Delaney | 3.7% | 229 |
 | Patty Murray | 3.6% | 75 |
@@ -259,7 +259,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | John McGuire | -3.1% | 18 |
 | Tim Walberg | -3.1% | 13 |
 | Cindy Axne | -3.2% | 78 |
-| David Taylor | -3.5% | 18 |
+| David Taylor | -3.4% | 18 |
 | Tom Malinowski | -3.7% | 163 |
 | Andrew Garbarino | -3.8% | 5 |
 | Rand Paul | -5.3% | 3 |
@@ -273,7 +273,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | James E Banks | -11.0% | 16 |
 | Mark R Meadows | -11.0% | 5 |
 | Ron Estes | -12.1% | 6 |
-| John J McGuire | -12.6% | 9 |
+| John J McGuire | -12.5% | 9 |
 | Eric Cantor | -15.1% | 1 |
 | John N Kennedy | -17.7% | 2 |
 | Dave McCormick | -19.1% | 16 |
