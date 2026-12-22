@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:09:04.359Z",
+  "generatedAt": "2026-12-22T22:01:18.992Z",
   "method": "divergence score (votes vs. money), 0=aligned 100=hypocrisy",
   "members": [
     {
@@ -21485,9 +21485,9 @@
         {
           "sector": "Healthcare",
           "voteStance": 0.95,
-          "portfolioStance": -0.143,
-          "divergence": 0.136,
-          "exposure": 21021,
+          "portfolioStance": -0.13,
+          "divergence": 0.124,
+          "exposure": 23023,
           "aligned": false,
           "tickers": [
             "PFE",
@@ -21511,9 +21511,9 @@
         {
           "sector": "Technology",
           "voteStance": -0.143,
-          "portfolioStance": 0.114,
-          "divergence": 0.016,
-          "exposure": 70070,
+          "portfolioStance": 0.081,
+          "divergence": 0.012,
+          "exposure": 74074,
           "aligned": false,
           "tickers": [
             "LRCX",
@@ -21550,9 +21550,9 @@
         {
           "sector": "Financial Services",
           "voteStance": 1,
-          "portfolioStance": 0.115,
+          "portfolioStance": 0.111,
           "divergence": 0,
-          "exposure": 710290,
+          "exposure": 729309,
           "aligned": true,
           "tickers": [
             "FEP",
@@ -21613,7 +21613,8 @@
             "CBOE",
             "TRV",
             "AVUV",
-            "HYBB"
+            "HYBB",
+            "COF"
           ],
           "example": {
             "title": "Digital Commodity Intermediaries Act",
@@ -21625,9 +21626,9 @@
         {
           "sector": "Consumer Cyclical",
           "voteStance": 1,
-          "portfolioStance": 0.333,
+          "portfolioStance": 0.375,
           "divergence": 0,
-          "exposure": 15015,
+          "exposure": 16016,
           "aligned": true,
           "tickers": [
             "EBAY",
@@ -21635,7 +21636,8 @@
             "AMZN",
             "LOW",
             "HD",
-            "APTV"
+            "APTV",
+            "BABA"
           ],
           "example": {
             "title": "Small LENDER Act",
@@ -21647,9 +21649,9 @@
         {
           "sector": "Industrials",
           "voteStance": 0.903,
-          "portfolioStance": 0.231,
+          "portfolioStance": 0.2,
           "divergence": 0,
-          "exposure": 13013,
+          "exposure": 15015,
           "aligned": true,
           "tickers": [
             "GD",
@@ -21659,7 +21661,8 @@
             "ETN",
             "UNP",
             "CAT",
-            "OTIS"
+            "OTIS",
+            "GNRC"
           ],
           "example": {
             "title": "VOICE for Women Veterans Act",
@@ -21669,11 +21672,34 @@
           }
         },
         {
+          "sector": "Consumer Defensive",
+          "voteStance": 0.915,
+          "portfolioStance": 0.25,
+          "divergence": 0,
+          "exposure": 8008,
+          "aligned": true,
+          "tickers": [
+            "MDLZ",
+            "WMT",
+            "COST",
+            "PG",
+            "KR",
+            "EL",
+            "SYY"
+          ],
+          "example": {
+            "title": "A resolution expressing support for the designation of October 4 through October 10, 2026, as \"National 4-H Week\".",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
           "sector": "Energy",
           "voteStance": 1,
-          "portfolioStance": 0.333,
+          "portfolioStance": 0.143,
           "divergence": 0,
-          "exposure": 6006,
+          "exposure": 7007,
           "aligned": true,
           "tickers": [
             "HES",
@@ -21685,28 +21711,6 @@
           ],
           "example": {
             "title": "National Wildlife Refuge Habitat Partnership Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Consumer Defensive",
-          "voteStance": 0.915,
-          "portfolioStance": 0.333,
-          "divergence": 0,
-          "exposure": 6006,
-          "aligned": true,
-          "tickers": [
-            "MDLZ",
-            "WMT",
-            "COST",
-            "PG",
-            "KR",
-            "EL"
-          ],
-          "example": {
-            "title": "A resolution expressing support for the designation of October 4 through October 10, 2026, as \"National 4-H Week\".",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
