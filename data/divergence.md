@@ -1,6 +1,6 @@
 # Congressional Divergence Score (Hypocrisy Score)
 
-_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-22 20:01 UTC._
+_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-22 21:09 UTC._
 
 | Member | Divergence | Votes match disclosures | Sectors |
 | --- | ---: | ---: | ---: |
@@ -98,6 +98,7 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Diana Harshbarger | 31 | 29% | 7 |
 | Laurel Lee | 30 | 33% | 6 |
 | Steve Cohen | 27 | 20% | 10 |
+| Jared Moskowitz | 27 | 33% | 9 |
 | Katherine M. Clark | 24 | 25% | 8 |
 | Joe Courtney | 24 | 0% | 8 |
 | Austin Scott | 23 | 0% | 7 |
@@ -113,7 +114,6 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Brian Babin | 18 | 0% | 2 |
 | David Kustoff | 18 | 20% | 5 |
 | August Lee Pfluger | 18 | 33% | 6 |
-| Jared Moskowitz | 18 | 44% | 9 |
 | Lois Frankel | 17 | 11% | 9 |
 | Angus S King, Jr. | 17 | 44% | 9 |
 | John Fetterman | 17 | 60% | 5 |
