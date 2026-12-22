@@ -1,6 +1,6 @@
 # Congressional Divergence Score (Hypocrisy Score)
 
-_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-22 06:01 UTC._
+_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-22 07:08 UTC._
 
 | Member | Divergence | Votes match disclosures | Sectors |
 | --- | ---: | ---: | ---: |
@@ -28,13 +28,13 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | James A. Himes | 98 | 0% | 4 |
 | William F Hagerty, IV | 98 | 25% | 8 |
 | Frank Pallone | 96 | 0% | 6 |
+| Sharice Davids | 96 | 0% | 4 |
 | Michael R. Turner | 95 | 0% | 1 |
 | Doris O. Matsui | 95 | 0% | 2 |
 | Emily Randall | 95 | 0% | 5 |
 | Bernie Moreno | 95 | 0% | 2 |
 | Richard Blumenthal | 95 | 0% | 1 |
 | Thomas R Tillis | 94 | 0% | 9 |
-| Sharice Davids | 94 | 0% | 4 |
 | George Whitesides | 94 | 0% | 8 |
 | Adam Smith | 94 | 0% | 7 |
 | Chris Van Hollen | 93 | 0% | 5 |
@@ -79,7 +79,7 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Morgan McGarvey | 52 | 0% | 5 |
 | Peter Welch | 51 | 11% | 9 |
 | Mike Kelly | 51 | 44% | 9 |
-| Julie Johnson | 50 | 22% | 9 |
+| Julie Johnson | 50 | 11% | 9 |
 | Seth Moulton | 49 | 0% | 3 |
 | Warren Davidson | 48 | 25% | 4 |
 | Grace Meng | 48 | 50% | 2 |
@@ -110,11 +110,11 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Jerry Moran, | 20 | 29% | 7 |
 | Jared Moskowitz | 20 | 44% | 9 |
 | Valerie Hoyle | 19 | 22% | 9 |
+| Lois Frankel | 18 | 11% | 9 |
 | Zoe Lofgren | 18 | 0% | 9 |
 | Brian Babin | 18 | 0% | 2 |
 | David Kustoff | 18 | 20% | 5 |
 | August Lee Pfluger | 18 | 33% | 6 |
-| Lois Frankel | 17 | 11% | 9 |
 | Angus S King, Jr. | 17 | 44% | 9 |
 | John Fetterman | 17 | 60% | 5 |
 | Michael K. Simpson | 16 | 13% | 8 |
@@ -142,12 +142,12 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Rick Larsen | 3 | 50% | 8 |
 | John James | 3 | 40% | 10 |
 | Ro Khanna | 3 | 78% | 9 |
+| Gilbert Cisneros | 2 | 78% | 9 |
 | James Comer | 2 | 63% | 8 |
 | Sheri Biggs | 2 | 63% | 8 |
 | John Hoeven | 1 | 86% | 7 |
 | Nancy Pelosi | 1 | 71% | 7 |
 | John Rutherford | 1 | 78% | 9 |
-| Gilbert Cisneros | 1 | 78% | 9 |
 | Jonathan Jackson | 1 | 90% | 10 |
 | Greg Stanton | 1 | 11% | 9 |
 | Bruce Westerman | 1 | 75% | 8 |
