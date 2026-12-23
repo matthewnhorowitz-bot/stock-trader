@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-23 01:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-23 02:00 UTC._
 
 ## Total
 
@@ -188,7 +188,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Kim Schrier | 12.7% | 3 |
 | Charles J. Chuck Fleischmann | 12.6% | 57 |
 | Mikie Sherrill | 12.5% | 38 |
-| Byron Donalds | 12.5% | 47 |
+| Byron Donalds | 12.4% | 47 |
 | Rick Larsen | 12.4% | 48 |
 | Frank A. LoBiondo | 12.2% | 8 |
 | David P. Roe | 12.0% | 15 |
