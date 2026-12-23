@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:01:12.387Z",
+  "generatedAt": "2026-12-23T13:08:28.023Z",
   "method": "divergence score (votes vs. money), 0=aligned 100=hypocrisy",
   "members": [
     {
@@ -1041,9 +1041,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.72,
+          "voteStance": 0.725,
           "portfolioStance": -1,
-          "divergence": 0.72,
+          "divergence": 0.725,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -1866,9 +1866,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.929,
+          "voteStance": 0.93,
           "portfolioStance": -1,
-          "divergence": 0.929,
+          "divergence": 0.93,
           "exposure": 7007,
           "aligned": false,
           "tickers": [
@@ -1899,6 +1899,154 @@
           ],
           "example": {
             "title": "Dollars and Sense Act of 2011",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
+      "member": "Robert C. \"Bobby\" Scott",
+      "chamber": "house",
+      "ds": 93,
+      "alignmentRate": 0,
+      "sectorsScored": 8,
+      "sectors": [
+        {
+          "sector": "Consumer Defensive",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 16002,
+          "aligned": false,
+          "tickers": [
+            "SYY",
+            "PG"
+          ],
+          "example": {
+            "title": "WIC Benefits Protection Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Technology",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 2002,
+          "aligned": false,
+          "tickers": [
+            "CDK",
+            "INTC"
+          ],
+          "example": {
+            "title": "Condemning attempts to use Federal regulatory power or litigation to suppress lawful speech, particularly speech critical of a political party or the President of the United States, and warning against the rise of authoritarianism.",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Consumer Cyclical",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "YUMC"
+          ],
+          "example": {
+            "title": "RISE Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Communication Services",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "VZ"
+          ],
+          "example": {
+            "title": "Expressing the sense of the House of Representatives that President Trump must comply with the Foreign Emoluments Clause, by submitting all plans for his jumbo jet gift from Qatar immediately to Congress.",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Healthcare",
+          "voteStance": 0.94,
+          "portfolioStance": -1,
+          "divergence": 0.94,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "PFE"
+          ],
+          "example": {
+            "title": "Supporting Positive Outcomes After Release Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Financial Services",
+          "voteStance": 0.875,
+          "portfolioStance": -1,
+          "divergence": 0.875,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "JPM"
+          ],
+          "example": {
+            "title": "Roberto Clemente Commemorative Coin Act",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Energy",
+          "voteStance": 0.851,
+          "portfolioStance": -1,
+          "divergence": 0.851,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "CVX"
+          ],
+          "example": {
+            "title": "Chesapeake Bay Watershed Advancement for Training, Education, Restoration, and Science (WATERS) Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Industrials",
+          "voteStance": 0.84,
+          "portfolioStance": -1,
+          "divergence": 0.84,
+          "exposure": 16002,
+          "aligned": false,
+          "tickers": [
+            "ADP",
+            "PAYX"
+          ],
+          "example": {
+            "title": "EMBRACE Storm­water Management Act",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -2173,9 +2321,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.747,
+          "voteStance": 0.75,
           "portfolioStance": -1,
-          "divergence": 0.747,
+          "divergence": 0.75,
           "exposure": 2002,
           "aligned": false,
           "tickers": [
@@ -2230,154 +2378,6 @@
       ]
     },
     {
-      "member": "Robert C. \"Bobby\" Scott",
-      "chamber": "house",
-      "ds": 92,
-      "alignmentRate": 0,
-      "sectorsScored": 8,
-      "sectors": [
-        {
-          "sector": "Consumer Defensive",
-          "voteStance": 1,
-          "portfolioStance": -1,
-          "divergence": 1,
-          "exposure": 16002,
-          "aligned": false,
-          "tickers": [
-            "SYY",
-            "PG"
-          ],
-          "example": {
-            "title": "WIC Benefits Protection Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Technology",
-          "voteStance": 1,
-          "portfolioStance": -1,
-          "divergence": 1,
-          "exposure": 2002,
-          "aligned": false,
-          "tickers": [
-            "CDK",
-            "INTC"
-          ],
-          "example": {
-            "title": "Condemning attempts to use Federal regulatory power or litigation to suppress lawful speech, particularly speech critical of a political party or the President of the United States, and warning against the rise of authoritarianism.",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Consumer Cyclical",
-          "voteStance": 1,
-          "portfolioStance": -1,
-          "divergence": 1,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "YUMC"
-          ],
-          "example": {
-            "title": "RISE Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Communication Services",
-          "voteStance": 1,
-          "portfolioStance": -1,
-          "divergence": 1,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "VZ"
-          ],
-          "example": {
-            "title": "Expressing the sense of the House of Representatives that President Trump must comply with the Foreign Emoluments Clause, by submitting all plans for his jumbo jet gift from Qatar immediately to Congress.",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Healthcare",
-          "voteStance": 0.94,
-          "portfolioStance": -1,
-          "divergence": 0.94,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "PFE"
-          ],
-          "example": {
-            "title": "Supporting Positive Outcomes After Release Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Financial Services",
-          "voteStance": 0.875,
-          "portfolioStance": -1,
-          "divergence": 0.875,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "JPM"
-          ],
-          "example": {
-            "title": "Roberto Clemente Commemorative Coin Act",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Energy",
-          "voteStance": 0.851,
-          "portfolioStance": -1,
-          "divergence": 0.851,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "CVX"
-          ],
-          "example": {
-            "title": "Chesapeake Bay Watershed Advancement for Training, Education, Restoration, and Science (WATERS) Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Industrials",
-          "voteStance": 0.836,
-          "portfolioStance": -1,
-          "divergence": 0.836,
-          "exposure": 16002,
-          "aligned": false,
-          "tickers": [
-            "ADP",
-            "PAYX"
-          ],
-          "example": {
-            "title": "EMBRACE Storm­water Management Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
       "member": "Lori Trahan",
       "chamber": "house",
       "ds": 92,
@@ -2386,9 +2386,9 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.92,
+          "voteStance": 0.922,
           "portfolioStance": -1,
-          "divergence": 0.92,
+          "divergence": 0.922,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -2446,9 +2446,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.959,
+          "voteStance": 0.96,
           "portfolioStance": -1,
-          "divergence": 0.959,
+          "divergence": 0.96,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -2506,9 +2506,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.946,
+          "voteStance": 0.947,
           "portfolioStance": -1,
-          "divergence": 0.946,
+          "divergence": 0.947,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -2560,15 +2560,15 @@
     {
       "member": "Victoria Spartz",
       "chamber": "house",
-      "ds": 90,
+      "ds": 91,
       "alignmentRate": 0,
       "sectorsScored": 1,
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.903,
+          "voteStance": 0.906,
           "portfolioStance": -1,
-          "divergence": 0.903,
+          "divergence": 0.906,
           "exposure": 450003,
           "aligned": false,
           "tickers": [
@@ -2708,9 +2708,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.881,
+          "voteStance": 0.883,
           "portfolioStance": -1,
-          "divergence": 0.881,
+          "divergence": 0.883,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -3014,9 +3014,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.933,
+          "voteStance": 0.934,
           "portfolioStance": -1,
-          "divergence": 0.933,
+          "divergence": 0.934,
           "exposure": 65002,
           "aligned": false,
           "tickers": [
@@ -3300,9 +3300,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.807,
+          "voteStance": 0.809,
           "portfolioStance": -1,
-          "divergence": 0.807,
+          "divergence": 0.809,
           "exposure": 15001,
           "aligned": false,
           "tickers": [
@@ -3421,9 +3421,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.923,
+          "voteStance": 0.925,
           "portfolioStance": -1,
-          "divergence": 0.923,
+          "divergence": 0.925,
           "exposure": 15001,
           "aligned": false,
           "tickers": [
@@ -3965,7 +3965,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.836,
+          "voteStance": 0.837,
           "portfolioStance": -0.333,
           "divergence": 0.279,
           "exposure": 90006,
@@ -4106,9 +4106,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.929,
+          "voteStance": 0.931,
           "portfolioStance": -1,
-          "divergence": 0.929,
+          "divergence": 0.931,
           "exposure": 32004,
           "aligned": false,
           "tickers": [
@@ -4200,9 +4200,9 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.71,
+          "voteStance": 0.714,
           "portfolioStance": -1,
-          "divergence": 0.71,
+          "divergence": 0.714,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -4299,7 +4299,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.913,
+          "voteStance": 0.914,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 4004,
@@ -4514,9 +4514,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.922,
+          "voteStance": 0.924,
           "portfolioStance": -0.719,
-          "divergence": 0.663,
+          "divergence": 0.664,
           "exposure": 64022,
           "aligned": false,
           "tickers": [
@@ -4661,9 +4661,9 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.61,
+          "voteStance": 0.615,
           "portfolioStance": -1,
-          "divergence": 0.61,
+          "divergence": 0.615,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -5124,7 +5124,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.83,
+          "voteStance": 0.831,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 2002,
@@ -5419,9 +5419,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.387,
+          "voteStance": 0.398,
           "portfolioStance": -1,
-          "divergence": 0.387,
+          "divergence": 0.398,
           "exposure": 15001,
           "aligned": false,
           "tickers": [
@@ -5985,7 +5985,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.804,
+          "voteStance": 0.807,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 15001,
@@ -6011,9 +6011,9 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.952,
+          "voteStance": 0.953,
           "portfolioStance": -1,
-          "divergence": 0.952,
+          "divergence": 0.953,
           "exposure": 2002,
           "aligned": false,
           "tickers": [
@@ -6447,7 +6447,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.746,
+          "voteStance": 0.75,
           "portfolioStance": -0.136,
           "divergence": 0.102,
           "exposure": 382024,
@@ -6677,7 +6677,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.919,
+          "voteStance": 0.92,
           "portfolioStance": 0.545,
           "divergence": 0,
           "exposure": 66003,
@@ -8074,7 +8074,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.975,
+          "voteStance": 0.976,
           "portfolioStance": 0.097,
           "divergence": 0,
           "exposure": 155141,
@@ -8344,7 +8344,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.867,
+          "voteStance": 0.87,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 1001,
@@ -8387,9 +8387,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.839,
+          "voteStance": 0.843,
           "portfolioStance": -1,
-          "divergence": 0.839,
+          "divergence": 0.843,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -8733,9 +8733,9 @@
         {
           "sector": "Financial Services",
           "voteStance": 0.892,
-          "portfolioStance": -0.433,
-          "divergence": 0.387,
-          "exposure": 286054,
+          "portfolioStance": -0.428,
+          "divergence": 0.382,
+          "exposure": 287055,
           "aligned": false,
           "tickers": [
             "BRO",
@@ -8816,9 +8816,9 @@
         {
           "sector": "Technology",
           "voteStance": 1,
-          "portfolioStance": -0.088,
-          "divergence": 0.088,
-          "exposure": 215075,
+          "portfolioStance": -0.087,
+          "divergence": 0.087,
+          "exposure": 219079,
           "aligned": false,
           "tickers": [
             "INTC",
@@ -8887,7 +8887,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.786,
+          "voteStance": 0.793,
           "portfolioStance": 0.567,
           "divergence": 0,
           "exposure": 60046,
@@ -8925,9 +8925,9 @@
         {
           "sector": "Communication Services",
           "voteStance": 1,
-          "portfolioStance": 0.429,
+          "portfolioStance": 0.455,
           "divergence": 0,
-          "exposure": 21021,
+          "exposure": 22022,
           "aligned": true,
           "tickers": [
             "GOOG",
@@ -8935,7 +8935,8 @@
             "TMUS",
             "DIS",
             "CMCSA",
-            "LUMN"
+            "LUMN",
+            "GOOGL"
           ],
           "example": {
             "title": "Countering Untrusted Telecommunications Abroad Act",
@@ -9069,9 +9070,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.687,
+          "voteStance": 0.694,
           "portfolioStance": -0.649,
-          "divergence": 0.446,
+          "divergence": 0.451,
           "exposure": 97041,
           "aligned": false,
           "tickers": [
@@ -9394,7 +9395,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.832,
+          "voteStance": 0.833,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 6006,
@@ -9493,7 +9494,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.899,
+          "voteStance": 0.9,
           "portfolioStance": -0.245,
           "divergence": 0.22,
           "exposure": 143059,
@@ -9595,9 +9596,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.923,
+          "voteStance": 0.924,
           "portfolioStance": -1,
-          "divergence": 0.923,
+          "divergence": 0.924,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -9943,7 +9944,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.898,
+          "voteStance": 0.9,
           "portfolioStance": -0.064,
           "divergence": 0.057,
           "exposure": 173019,
@@ -10222,9 +10223,9 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.927,
+          "voteStance": 0.929,
           "portfolioStance": -0.555,
-          "divergence": 0.515,
+          "divergence": 0.516,
           "exposure": 27013,
           "aligned": false,
           "tickers": [
@@ -10657,7 +10658,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.841,
+          "voteStance": 0.843,
           "portfolioStance": -0.067,
           "divergence": 0.056,
           "exposure": 60060,
@@ -10977,7 +10978,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.936,
+          "voteStance": 0.938,
           "portfolioStance": -0.085,
           "divergence": 0.079,
           "exposure": 59031,
@@ -11128,7 +11129,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.824,
+          "voteStance": 0.827,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 6006,
@@ -11175,9 +11176,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.736,
+          "voteStance": 0.741,
           "portfolioStance": -1,
-          "divergence": 0.736,
+          "divergence": 0.741,
           "exposure": 15001,
           "aligned": false,
           "tickers": [
@@ -11630,7 +11631,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.824,
+          "voteStance": 0.827,
           "portfolioStance": -0.091,
           "divergence": 0.075,
           "exposure": 154154,
@@ -12222,7 +12223,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.802,
+          "voteStance": 0.805,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 8008,
@@ -12420,7 +12421,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.903,
+          "voteStance": 0.905,
           "portfolioStance": 0.778,
           "divergence": 0,
           "exposure": 27013,
@@ -13061,7 +13062,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.961,
+          "voteStance": 0.962,
           "portfolioStance": -0.132,
           "divergence": 0.127,
           "exposure": 569065,
@@ -13501,7 +13502,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.926,
+          "voteStance": 0.927,
           "portfolioStance": 0.395,
           "divergence": 0,
           "exposure": 35869,
@@ -13882,7 +13883,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.861,
+          "voteStance": 0.862,
           "portfolioStance": -0.016,
           "divergence": 0.014,
           "exposure": 61005,
@@ -14106,7 +14107,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.894,
+          "voteStance": 0.895,
           "portfolioStance": -0.077,
           "divergence": 0.069,
           "exposure": 13013,
@@ -14604,9 +14605,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.639,
+          "voteStance": 0.651,
           "portfolioStance": -0.03,
-          "divergence": 0.019,
+          "divergence": 0.02,
           "exposure": 5405114,
           "aligned": false,
           "tickers": [
@@ -14957,7 +14958,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.921,
+          "voteStance": 0.923,
           "portfolioStance": 0.875,
           "divergence": 0,
           "exposure": 16002,
@@ -15077,7 +15078,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.87,
+          "voteStance": 0.872,
           "portfolioStance": 0.333,
           "divergence": 0,
           "exposure": 150003,
@@ -15407,7 +15408,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.633,
+          "voteStance": 0.64,
           "portfolioStance": 0.429,
           "divergence": 0,
           "exposure": 7007,
@@ -15522,7 +15523,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.754,
+          "voteStance": 0.758,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 2002,
@@ -16372,7 +16373,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.882,
+          "voteStance": 0.883,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 4004,
@@ -16525,7 +16526,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.577,
+          "voteStance": 0.589,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 2002,
@@ -17094,7 +17095,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.867,
+          "voteStance": 0.87,
           "portfolioStance": 0.828,
           "divergence": 0,
           "exposure": 3480010,
@@ -17139,9 +17140,9 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.862,
+          "voteStance": 0.864,
           "portfolioStance": -0.091,
-          "divergence": 0.078,
+          "divergence": 0.079,
           "exposure": 33033,
           "aligned": false,
           "tickers": [
@@ -18308,7 +18309,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.733,
+          "voteStance": 0.745,
           "portfolioStance": 0.007,
           "divergence": 0,
           "exposure": 282016,
@@ -18792,7 +18793,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.732,
+          "voteStance": 0.735,
           "portfolioStance": 0.111,
           "divergence": 0,
           "exposure": 36036,
@@ -18963,7 +18964,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.916,
+          "voteStance": 0.917,
           "portfolioStance": 0.829,
           "divergence": 0,
           "exposure": 82012,
@@ -19677,7 +19678,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.786,
+          "voteStance": 0.791,
           "portfolioStance": 0.714,
           "divergence": 0,
           "exposure": 14014,
@@ -20269,7 +20270,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.794,
+          "voteStance": 0.796,
           "portfolioStance": 0.098,
           "divergence": 0,
           "exposure": 275233,
@@ -20570,7 +20571,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.884,
+          "voteStance": 0.885,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 1001,
@@ -20956,7 +20957,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.813,
+          "voteStance": 0.815,
           "portfolioStance": 0.16,
           "divergence": 0,
           "exposure": 3192054,
@@ -21245,7 +21246,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.804,
+          "voteStance": 0.806,
           "portfolioStance": 0.905,
           "divergence": 0,
           "exposure": 21021,
@@ -21363,7 +21364,7 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.906,
+          "voteStance": 0.909,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 32004,
@@ -22323,7 +22324,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.87,
+          "voteStance": 0.873,
           "portfolioStance": 0.064,
           "divergence": 0,
           "exposure": 233163,
@@ -22852,7 +22853,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.846,
+          "voteStance": 0.851,
           "portfolioStance": 0.5,
           "divergence": 0,
           "exposure": 24024,
@@ -23025,7 +23026,7 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.921,
+          "voteStance": 0.922,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 76006,

@@ -1,12 +1,12 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-23 12:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-23 13:00 UTC._
 
 ## Total
 
 - **Index (all tracked buys): 67.7%**
-- S&P 500 (SPY) over the same windows: 87.9%
-- Priced positions: 26976  ·  still open: 10364  ·  awaiting price data: 578
+- S&P 500 (SPY) over the same windows: 88.0%
+- Priced positions: 26980  ·  still open: 10367  ·  awaiting price data: 578
 - Price coverage: 97.9% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
 
 ## By member (average return, # positions)
@@ -30,7 +30,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Susan M Collins | 213.7% | 188 |
 | Michael Waltz | 210.8% | 2 |
 | Seth Moulton | 203.6% | 1 |
-| Richard L. Hanna | 202.2% | 91 |
+| Richard L. Hanna | 202.3% | 91 |
 | Roger W. Marshall | 196.5% | 51 |
 | Ron L Wyden | 190.2% | 196 |
 | Gary C. Peters | 177.7% | 7 |
@@ -79,7 +79,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | John Rutherford | 73.3% | 165 |
 | Morgan McGarvey | 70.6% | 9 |
 | Katherine M. Clark | 70.5% | 155 |
-| Grace Meng | 70.4% | 7 |
+| Grace Meng | 70.5% | 7 |
 | Robert J. Wittman | 69.8% | 117 |
 | Joseph D. Morelle | 69.3% | 1 |
 | David Kustoff | 68.4% | 9 |
@@ -174,7 +174,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Thomas H. Kean | 17.1% | 91 |
 | Gerald E. Connolly | 16.8% | 25 |
 | Mo Brooks | 16.4% | 41 |
-| Jared Moskowitz | 16.3% | 266 |
+| Jared Moskowitz | 16.1% | 270 |
 | James M Inhofe | 15.8% | 78 |
 | Michael Garcia | 15.7% | 20 |
 | Jonathan Jackson | 15.7% | 124 |
@@ -219,8 +219,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Lindsey Graham | 4.9% | 6 |
 | Patrick Fallon | 4.4% | 56 |
 | Lisa McClain | 4.4% | 728 |
+| John James | 4.1% | 128 |
 | Carlos Curbelo | 4.1% | 138 |
-| John James | 4.0% | 128 |
 | Gary Peters | 3.8% | 2 |
 | April McClain Delaney | 3.7% | 229 |
 | Thomas Kean | 3.6% | 6 |
