@@ -1,6 +1,6 @@
 # Congressional Divergence Score (Hypocrisy Score)
 
-_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-23 17:02 UTC._
+_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-23 18:10 UTC._
 
 | Member | Divergence | Votes match disclosures | Sectors |
 | --- | ---: | ---: | ---: |
@@ -32,9 +32,8 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Mark R Warner | 99 | 0% | 3 |
 | James A. Himes | 98 | 0% | 4 |
 | William F Hagerty, IV | 98 | 25% | 8 |
-| Emily Randall | 98 | 0% | 5 |
+| Emily Randall | 97 | 0% | 5 |
 | Frank Pallone | 96 | 0% | 6 |
-| Sharice Davids | 96 | 0% | 4 |
 | Michael R. Turner | 95 | 0% | 1 |
 | Doris O. Matsui | 95 | 0% | 2 |
 | George Whitesides | 95 | 0% | 8 |
@@ -43,6 +42,7 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Richard Blumenthal | 95 | 0% | 1 |
 | Thomas R Tillis | 94 | 0% | 9 |
 | Shri Thanedar | 94 | 0% | 6 |
+| Sharice Davids | 94 | 0% | 4 |
 | Robert C. "Bobby" Scott | 93 | 0% | 8 |
 | Chris Van Hollen | 93 | 0% | 5 |
 | Ladda Tammy Duckworth | 93 | 0% | 3 |
@@ -57,11 +57,11 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Ted Cruz | 85 | 0% | 1 |
 | Cory A Booker | 84 | 0% | 6 |
 | Marcy Kaptur | 84 | 0% | 1 |
-| Dave Min | 84 | 0% | 1 |
 | W. Gregory Steube | 82 | 0% | 1 |
 | Scott DesJarlais | 81 | 0% | 2 |
 | Lloyd K. Smucker | 80 | 0% | 6 |
 | Tina Smith | 79 | 0% | 5 |
+| Dave Min | 79 | 0% | 1 |
 | Shelley Moore Capito | 77 | 25% | 4 |
 | Tommy Tuberville | 74 | 0% | 6 |
 | Sara Jacobs | 73 | 0% | 9 |
@@ -75,9 +75,9 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | James P. McGovern | 61 | 0% | 1 |
 | Mark Messmer | 61 | 0% | 1 |
 | April McClain Delaney | 56 | 0% | 7 |
-| Morgan McGarvey | 53 | 0% | 5 |
 | John W Hickenlooper | 52 | 11% | 9 |
-| Julie Johnson | 52 | 11% | 9 |
+| Morgan McGarvey | 52 | 0% | 5 |
+| Julie Johnson | 52 | 22% | 9 |
 | Peter Welch | 51 | 11% | 9 |
 | Mike Kelly | 50 | 44% | 9 |
 | Seth Moulton | 49 | 0% | 3 |
@@ -89,7 +89,7 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Scott Franklin | 43 | 71% | 7 |
 | Andrew Garbarino | 43 | 25% | 4 |
 | Sheldon Whitehouse | 41 | 10% | 10 |
-| Debbie Wasserman Schultz | 36 | 43% | 7 |
+| Debbie Wasserman Schultz | 35 | 43% | 7 |
 | John W. Rose | 35 | 0% | 3 |
 | Jefferson Shreve | 34 | 0% | 8 |
 | Thomas R. Suozzi | 33 | 0% | 3 |
@@ -130,24 +130,24 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Brian Mast | 9 | 43% | 7 |
 | John J McGuire | 9 | 67% | 3 |
 | Robert J. Wittman | 8 | 50% | 8 |
+| Kevin Hern | 8 | 56% | 9 |
 | Maria Elvira Salazar | 8 | 88% | 8 |
 | Terri A. Sewell | 8 | 33% | 3 |
-| Kevin Hern | 7 | 56% | 9 |
 | Daniel Meuser | 7 | 29% | 7 |
 | William R. Timmons | 6 | 14% | 7 |
 | Patty Murray | 5 | 13% | 8 |
 | Blake Moore | 5 | 67% | 6 |
 | Roger Williams | 4 | 50% | 6 |
-| Byron Donalds | 4 | 50% | 6 |
 | Rick Larsen | 3 | 50% | 8 |
 | John James | 3 | 40% | 10 |
+| Byron Donalds | 3 | 50% | 6 |
 | Ro Khanna | 3 | 78% | 9 |
-| Gilbert Cisneros | 2 | 78% | 9 |
 | James Comer | 2 | 63% | 8 |
 | Sheri Biggs | 2 | 63% | 8 |
 | John Hoeven | 1 | 86% | 7 |
 | Nancy Pelosi | 1 | 71% | 7 |
 | John Rutherford | 1 | 78% | 9 |
+| Gilbert Cisneros | 1 | 78% | 9 |
 | Jonathan Jackson | 1 | 90% | 10 |
 | Greg Stanton | 1 | 11% | 9 |
 | Bruce Westerman | 1 | 75% | 8 |
