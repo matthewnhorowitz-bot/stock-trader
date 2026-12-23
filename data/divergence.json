@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:01:15.179Z",
+  "generatedAt": "2026-12-23T06:08:24.966Z",
   "method": "divergence score (votes vs. money), 0=aligned 100=hypocrisy",
   "members": [
     {
@@ -1041,9 +1041,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.72,
+          "voteStance": 0.714,
           "portfolioStance": -1,
-          "divergence": 0.72,
+          "divergence": 0.714,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -1174,9 +1174,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.923,
+          "voteStance": 0.921,
           "portfolioStance": -1,
-          "divergence": 0.923,
+          "divergence": 0.921,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -2173,9 +2173,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.747,
+          "voteStance": 0.744,
           "portfolioStance": -1,
-          "divergence": 0.747,
+          "divergence": 0.744,
           "exposure": 2002,
           "aligned": false,
           "tickers": [
@@ -2359,9 +2359,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.836,
+          "voteStance": 0.831,
           "portfolioStance": -1,
-          "divergence": 0.836,
+          "divergence": 0.831,
           "exposure": 16002,
           "aligned": false,
           "tickers": [
@@ -2370,83 +2370,6 @@
           ],
           "example": {
             "title": "EMBRACE Storm­water Management Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
-      "member": "Gus M. Bilirakis",
-      "chamber": "house",
-      "ds": 92,
-      "alignmentRate": 0,
-      "sectorsScored": 4,
-      "sectors": [
-        {
-          "sector": "Healthcare",
-          "voteStance": 0.972,
-          "portfolioStance": -1,
-          "divergence": 0.972,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "MRK"
-          ],
-          "example": {
-            "title": "Accelerating Cures Through Partnerships Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Industrials",
-          "voteStance": 0.958,
-          "portfolioStance": -1,
-          "divergence": 0.958,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "GE"
-          ],
-          "example": {
-            "title": "To direct the Comptroller General of the United States to complete a study and report on retention practices with respect to non-clinical personnel at health care facilities of the Department of Veterans Affairs.",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Financial Services",
-          "voteStance": 0.895,
-          "portfolioStance": -1,
-          "divergence": 0.895,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "RF"
-          ],
-          "example": {
-            "title": "Fleet Reserve Association 100th Anniversary Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Consumer Cyclical",
-          "voteStance": 0.842,
-          "portfolioStance": -1,
-          "divergence": 0.842,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "F"
-          ],
-          "example": {
-            "title": "Kids Online Safety Act",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -2558,6 +2481,83 @@
       ]
     },
     {
+      "member": "Gus M. Bilirakis",
+      "chamber": "house",
+      "ds": 91,
+      "alignmentRate": 0,
+      "sectorsScored": 4,
+      "sectors": [
+        {
+          "sector": "Healthcare",
+          "voteStance": 0.972,
+          "portfolioStance": -1,
+          "divergence": 0.972,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "MRK"
+          ],
+          "example": {
+            "title": "Accelerating Cures Through Partnerships Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Industrials",
+          "voteStance": 0.946,
+          "portfolioStance": -1,
+          "divergence": 0.946,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "GE"
+          ],
+          "example": {
+            "title": "To direct the Comptroller General of the United States to complete a study and report on retention practices with respect to non-clinical personnel at health care facilities of the Department of Veterans Affairs.",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Financial Services",
+          "voteStance": 0.895,
+          "portfolioStance": -1,
+          "divergence": 0.895,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "RF"
+          ],
+          "example": {
+            "title": "Fleet Reserve Association 100th Anniversary Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Consumer Cyclical",
+          "voteStance": 0.842,
+          "portfolioStance": -1,
+          "divergence": 0.842,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "F"
+          ],
+          "example": {
+            "title": "Kids Online Safety Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
       "member": "Victoria Spartz",
       "chamber": "house",
       "ds": 90,
@@ -2566,9 +2566,9 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.903,
+          "voteStance": 0.9,
           "portfolioStance": -1,
-          "divergence": 0.903,
+          "divergence": 0.9,
           "exposure": 450003,
           "aligned": false,
           "tickers": [
@@ -2708,9 +2708,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.881,
+          "voteStance": 0.879,
           "portfolioStance": -1,
-          "divergence": 0.881,
+          "divergence": 0.879,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -3231,9 +3231,9 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.841,
+          "voteStance": 0.843,
           "portfolioStance": -1,
-          "divergence": 0.841,
+          "divergence": 0.843,
           "exposure": 1280,
           "aligned": false,
           "tickers": [
@@ -3241,49 +3241,6 @@
           ],
           "example": {
             "title": "To amend the Water Resources Development Act of 1992 to increase the amount of funds authorized for the Secretary of the Army to carry out wastewater infrastructure projects in Village of Kelleys Island, Ohio, and for other purposes.",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
-      "member": "Scott DesJarlais",
-      "chamber": "house",
-      "ds": 83,
-      "alignmentRate": 0,
-      "sectorsScored": 2,
-      "sectors": [
-        {
-          "sector": "Consumer Defensive",
-          "voteStance": 0.85,
-          "portfolioStance": -1,
-          "divergence": 0.85,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "PEP"
-          ],
-          "example": {
-            "title": "Stopping Needless Additional Performance Bonuses (SNAP) Act of 2013",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Industrials",
-          "voteStance": 0.828,
-          "portfolioStance": -1,
-          "divergence": 0.828,
-          "exposure": 15001,
-          "aligned": false,
-          "tickers": [
-            "UPS"
-          ],
-          "example": {
-            "title": "Acknowledging and commemorating the women in the Army who served in the Women's Army Auxiliary Corps and the Women's Army Corp during World War II.",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -3310,6 +3267,49 @@
           ],
           "example": {
             "title": "To ensure that Write Your Own companies can sell private flood insurance products that compete with National Flood Insurance Program products.",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
+      "member": "Scott DesJarlais",
+      "chamber": "house",
+      "ds": 81,
+      "alignmentRate": 0,
+      "sectorsScored": 2,
+      "sectors": [
+        {
+          "sector": "Consumer Defensive",
+          "voteStance": 0.85,
+          "portfolioStance": -1,
+          "divergence": 0.85,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "PEP"
+          ],
+          "example": {
+            "title": "Stopping Needless Additional Performance Bonuses (SNAP) Act of 2013",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Industrials",
+          "voteStance": 0.807,
+          "portfolioStance": -1,
+          "divergence": 0.807,
+          "exposure": 15001,
+          "aligned": false,
+          "tickers": [
+            "UPS"
+          ],
+          "example": {
+            "title": "Acknowledging and commemorating the women in the Army who served in the Women's Army Auxiliary Corps and the Women's Army Corp during World War II.",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -3829,6 +3829,32 @@
       ]
     },
     {
+      "member": "David Rouzer",
+      "chamber": "house",
+      "ds": 73,
+      "alignmentRate": 0,
+      "sectorsScored": 1,
+      "sectors": [
+        {
+          "sector": "Industrials",
+          "voteStance": 0.734,
+          "portfolioStance": -1,
+          "divergence": 0.734,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "BA"
+          ],
+          "example": {
+            "title": "Atlantic Coast Shipping Safety Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
       "member": "Sara Jacobs",
       "chamber": "house",
       "ds": 72,
@@ -3965,9 +3991,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.834,
+          "voteStance": 0.836,
           "portfolioStance": -0.333,
-          "divergence": 0.278,
+          "divergence": 0.279,
           "exposure": 90006,
           "aligned": false,
           "tickers": [
@@ -4192,32 +4218,6 @@
       ]
     },
     {
-      "member": "David Rouzer",
-      "chamber": "house",
-      "ds": 71,
-      "alignmentRate": 0,
-      "sectorsScored": 1,
-      "sectors": [
-        {
-          "sector": "Industrials",
-          "voteStance": 0.71,
-          "portfolioStance": -1,
-          "divergence": 0.71,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "BA"
-          ],
-          "example": {
-            "title": "Atlantic Coast Shipping Safety Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
       "member": "Thomas Kean",
       "chamber": "house",
       "ds": 71,
@@ -4299,7 +4299,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.913,
+          "voteStance": 0.934,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 4004,
@@ -4514,9 +4514,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.922,
+          "voteStance": 0.92,
           "portfolioStance": -0.719,
-          "divergence": 0.663,
+          "divergence": 0.661,
           "exposure": 64022,
           "aligned": false,
           "tickers": [
@@ -4661,9 +4661,9 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.61,
+          "voteStance": 0.605,
           "portfolioStance": -1,
-          "divergence": 0.61,
+          "divergence": 0.605,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -4681,7 +4681,7 @@
     {
       "member": "April McClain Delaney",
       "chamber": "house",
-      "ds": 56,
+      "ds": 55,
       "alignmentRate": 0,
       "sectorsScored": 7,
       "sectors": [
@@ -4755,10 +4755,28 @@
           }
         },
         {
+          "sector": "Consumer Defensive",
+          "voteStance": 0.943,
+          "portfolioStance": -0.581,
+          "divergence": 0.548,
+          "exposure": 129016,
+          "aligned": false,
+          "tickers": [
+            "BJ",
+            "SGI"
+          ],
+          "example": {
+            "title": "AGRI–FLOOD Resilience and Infrastructure Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
           "sector": "Industrials",
-          "voteStance": 0.838,
+          "voteStance": 0.833,
           "portfolioStance": -0.655,
-          "divergence": 0.549,
+          "divergence": 0.546,
           "exposure": 1387087,
           "aligned": false,
           "tickers": [
@@ -4781,24 +4799,6 @@
           ],
           "example": {
             "title": "VA Work-Study Improvement Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Consumer Defensive",
-          "voteStance": 0.943,
-          "portfolioStance": -0.581,
-          "divergence": 0.548,
-          "exposure": 129016,
-          "aligned": false,
-          "tickers": [
-            "BJ",
-            "SGI"
-          ],
-          "example": {
-            "title": "AGRI–FLOOD Resilience and Infrastructure Act",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -5124,7 +5124,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.83,
+          "voteStance": 0.828,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 2002,
@@ -5419,9 +5419,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.413,
+          "voteStance": 0.387,
           "portfolioStance": -1,
-          "divergence": 0.413,
+          "divergence": 0.387,
           "exposure": 15001,
           "aligned": false,
           "tickers": [
@@ -5985,7 +5985,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.836,
+          "voteStance": 0.804,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 15001,
@@ -6447,9 +6447,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.746,
+          "voteStance": 0.743,
           "portfolioStance": -0.136,
-          "divergence": 0.102,
+          "divergence": 0.101,
           "exposure": 382024,
           "aligned": false,
           "tickers": [
@@ -6677,7 +6677,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.95,
+          "voteStance": 0.919,
           "portfolioStance": 0.545,
           "divergence": 0,
           "exposure": 66003,
@@ -8344,7 +8344,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.918,
+          "voteStance": 0.867,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 1001,
@@ -8387,9 +8387,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.839,
+          "voteStance": 0.835,
           "portfolioStance": -1,
-          "divergence": 0.839,
+          "divergence": 0.835,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -8623,7 +8623,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.976,
+          "voteStance": 0.977,
           "portfolioStance": -0.118,
           "divergence": 0.115,
           "exposure": 34006,
@@ -8887,7 +8887,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.786,
+          "voteStance": 0.778,
           "portfolioStance": 0.567,
           "divergence": 0,
           "exposure": 60046,
@@ -9069,9 +9069,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.679,
+          "voteStance": 0.687,
           "portfolioStance": -0.649,
-          "divergence": 0.441,
+          "divergence": 0.446,
           "exposure": 97041,
           "aligned": false,
           "tickers": [
@@ -9394,7 +9394,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.83,
+          "voteStance": 0.832,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 6006,
@@ -9943,7 +9943,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.897,
+          "voteStance": 0.898,
           "portfolioStance": -0.064,
           "divergence": 0.057,
           "exposure": 173019,
@@ -10222,9 +10222,9 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.925,
+          "voteStance": 0.927,
           "portfolioStance": -0.555,
-          "divergence": 0.514,
+          "divergence": 0.515,
           "exposure": 27013,
           "aligned": false,
           "tickers": [
@@ -10492,6 +10492,103 @@
       ]
     },
     {
+      "member": "David Kustoff",
+      "chamber": "house",
+      "ds": 19,
+      "alignmentRate": 20,
+      "sectorsScored": 5,
+      "sectors": [
+        {
+          "sector": "Energy",
+          "voteStance": 0.818,
+          "portfolioStance": -1,
+          "divergence": 0.818,
+          "exposure": 15001,
+          "aligned": false,
+          "tickers": [
+            "XOM"
+          ],
+          "example": {
+            "title": "Hatchie River Wild and Scenic River Study Act of 2025",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Industrials",
+          "voteStance": 0.769,
+          "portfolioStance": -1,
+          "divergence": 0.769,
+          "exposure": 15001,
+          "aligned": false,
+          "tickers": [
+            "GE"
+          ],
+          "example": {
+            "title": "Honoring the life, achievements, and legacy of Frederick W. Smith.",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Technology",
+          "voteStance": 1,
+          "portfolioStance": 0.118,
+          "divergence": 0,
+          "exposure": 34006,
+          "aligned": true,
+          "tickers": [
+            "MSFT",
+            "AMD"
+          ],
+          "example": {
+            "title": "Cellphone Jamming Reform Act of 2025",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Communication Services",
+          "voteStance": 1,
+          "portfolioStance": 0,
+          "divergence": 0,
+          "exposure": 34006,
+          "aligned": false,
+          "tickers": [
+            "ROKU",
+            "WBD"
+          ],
+          "example": {
+            "title": "Condemning Hamas for its premeditated, coordinated, and brutal terrorist attacks on October 7, 2023, against Israel and demanding that Hamas immediately release all remaining hostages and return them to safety, and for other purposes.",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Consumer Cyclical",
+          "voteStance": 1,
+          "portfolioStance": 0,
+          "divergence": 0,
+          "exposure": 30002,
+          "aligned": false,
+          "tickers": [
+            "SBUX",
+            "AMZN"
+          ],
+          "example": {
+            "title": "DO NOT Call Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
       "member": "Valerie Hoyle",
       "chamber": "house",
       "ds": 19,
@@ -10657,7 +10754,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.838,
+          "voteStance": 0.841,
           "portfolioStance": -0.067,
           "divergence": 0.056,
           "exposure": 60060,
@@ -10977,7 +11074,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.936,
+          "voteStance": 0.935,
           "portfolioStance": -0.085,
           "divergence": 0.079,
           "exposure": 59031,
@@ -11128,7 +11225,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.822,
+          "voteStance": 0.824,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 6006,
@@ -11142,103 +11239,6 @@
           ],
           "example": {
             "title": "I–47 Future Interstate Act of 2026",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
-      "member": "David Kustoff",
-      "chamber": "house",
-      "ds": 18,
-      "alignmentRate": 20,
-      "sectorsScored": 5,
-      "sectors": [
-        {
-          "sector": "Energy",
-          "voteStance": 0.818,
-          "portfolioStance": -1,
-          "divergence": 0.818,
-          "exposure": 15001,
-          "aligned": false,
-          "tickers": [
-            "XOM"
-          ],
-          "example": {
-            "title": "Hatchie River Wild and Scenic River Study Act of 2025",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Industrials",
-          "voteStance": 0.736,
-          "portfolioStance": -1,
-          "divergence": 0.736,
-          "exposure": 15001,
-          "aligned": false,
-          "tickers": [
-            "GE"
-          ],
-          "example": {
-            "title": "Honoring the life, achievements, and legacy of Frederick W. Smith.",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Technology",
-          "voteStance": 1,
-          "portfolioStance": 0.118,
-          "divergence": 0,
-          "exposure": 34006,
-          "aligned": true,
-          "tickers": [
-            "MSFT",
-            "AMD"
-          ],
-          "example": {
-            "title": "Cellphone Jamming Reform Act of 2025",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Communication Services",
-          "voteStance": 1,
-          "portfolioStance": 0,
-          "divergence": 0,
-          "exposure": 34006,
-          "aligned": false,
-          "tickers": [
-            "ROKU",
-            "WBD"
-          ],
-          "example": {
-            "title": "Condemning Hamas for its premeditated, coordinated, and brutal terrorist attacks on October 7, 2023, against Israel and demanding that Hamas immediately release all remaining hostages and return them to safety, and for other purposes.",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Consumer Cyclical",
-          "voteStance": 1,
-          "portfolioStance": 0,
-          "divergence": 0,
-          "exposure": 30002,
-          "aligned": false,
-          "tickers": [
-            "SBUX",
-            "AMZN"
-          ],
-          "example": {
-            "title": "DO NOT Call Act",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -11330,7 +11330,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.911,
+          "voteStance": 0.926,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 15001,
@@ -11630,7 +11630,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.82,
+          "voteStance": 0.824,
           "portfolioStance": -0.091,
           "divergence": 0.075,
           "exposure": 154154,
@@ -12222,7 +12222,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.802,
+          "voteStance": 0.8,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 8008,
@@ -12420,7 +12420,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.902,
+          "voteStance": 0.903,
           "portfolioStance": 0.778,
           "divergence": 0,
           "exposure": 27013,
@@ -12537,9 +12537,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.912,
+          "voteStance": 0.946,
           "portfolioStance": -0.066,
-          "divergence": 0.06,
+          "divergence": 0.062,
           "exposure": 1372034,
           "aligned": false,
           "tickers": [
@@ -13061,9 +13061,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 1,
+          "voteStance": 0.961,
           "portfolioStance": -0.132,
-          "divergence": 0.132,
+          "divergence": 0.127,
           "exposure": 569065,
           "aligned": false,
           "tickers": [
@@ -13205,7 +13205,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.958,
+          "voteStance": 0.959,
           "portfolioStance": -0.915,
           "divergence": 0.877,
           "exposure": 47005,
@@ -13882,7 +13882,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.861,
+          "voteStance": 0.87,
           "portfolioStance": -0.016,
           "divergence": 0.014,
           "exposure": 61005,
@@ -14604,9 +14604,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.695,
+          "voteStance": 0.639,
           "portfolioStance": -0.03,
-          "divergence": 0.021,
+          "divergence": 0.019,
           "exposure": 5405114,
           "aligned": false,
           "tickers": [
@@ -14957,7 +14957,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.921,
+          "voteStance": 0.919,
           "portfolioStance": 0.875,
           "divergence": 0,
           "exposure": 16002,
@@ -15407,7 +15407,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.633,
+          "voteStance": 0.664,
           "portfolioStance": 0.429,
           "divergence": 0,
           "exposure": 7007,
@@ -16090,7 +16090,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 1,
+          "voteStance": 0.977,
           "portfolioStance": 0.362,
           "divergence": 0,
           "exposure": 47033,
@@ -16372,7 +16372,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.882,
+          "voteStance": 0.881,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 4004,
@@ -16525,7 +16525,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.565,
+          "voteStance": 0.577,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 2002,
@@ -16631,9 +16631,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 1,
+          "voteStance": 0.956,
           "portfolioStance": -0.393,
-          "divergence": 0.393,
+          "divergence": 0.376,
           "exposure": 89019,
           "aligned": false,
           "tickers": [
@@ -17094,7 +17094,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.867,
+          "voteStance": 0.864,
           "portfolioStance": 0.828,
           "divergence": 0,
           "exposure": 3480010,
@@ -17139,7 +17139,7 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.862,
+          "voteStance": 0.859,
           "portfolioStance": -0.091,
           "divergence": 0.078,
           "exposure": 33033,
@@ -17730,7 +17730,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.904,
+          "voteStance": 0.905,
           "portfolioStance": 0.014,
           "divergence": 0,
           "exposure": 2071292,
@@ -18963,7 +18963,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.916,
+          "voteStance": 0.915,
           "portfolioStance": 0.829,
           "divergence": 0,
           "exposure": 82012,
@@ -19677,7 +19677,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.786,
+          "voteStance": 0.78,
           "portfolioStance": 0.714,
           "divergence": 0,
           "exposure": 14014,
@@ -20269,7 +20269,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.793,
+          "voteStance": 0.794,
           "portfolioStance": 0.098,
           "divergence": 0,
           "exposure": 275233,
@@ -20570,7 +20570,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.904,
+          "voteStance": 0.884,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 1001,
@@ -20956,7 +20956,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.81,
+          "voteStance": 0.813,
           "portfolioStance": 0.16,
           "divergence": 0,
           "exposure": 3192054,
@@ -21245,7 +21245,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.804,
+          "voteStance": 0.828,
           "portfolioStance": 0.905,
           "divergence": 0,
           "exposure": 21021,
@@ -21363,7 +21363,7 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.903,
+          "voteStance": 0.906,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 32004,
@@ -22323,7 +22323,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.87,
+          "voteStance": 0.92,
           "portfolioStance": 0.064,
           "divergence": 0,
           "exposure": 233163,
@@ -22852,7 +22852,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.846,
+          "voteStance": 0.905,
           "portfolioStance": 0.5,
           "divergence": 0,
           "exposure": 24024,

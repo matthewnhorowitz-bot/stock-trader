@@ -1,6 +1,6 @@
 # Congressional Divergence Score (Hypocrisy Score)
 
-_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-23 05:01 UTC._
+_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-23 06:08 UTC._
 
 | Member | Divergence | Votes match disclosures | Sectors |
 | --- | ---: | ---: | ---: |
@@ -41,9 +41,9 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Ladda Tammy Duckworth | 93 | 0% | 3 |
 | John B. Larson | 93 | 0% | 8 |
 | Robert C. "Bobby" Scott | 92 | 0% | 8 |
-| Gus M. Bilirakis | 92 | 0% | 4 |
 | Lori Trahan | 92 | 0% | 1 |
 | John Garamendi | 92 | 0% | 4 |
+| Gus M. Bilirakis | 91 | 0% | 4 |
 | Victoria Spartz | 90 | 0% | 1 |
 | Jake Auchincloss | 89 | 0% | 1 |
 | Joseph D. Morelle | 88 | 0% | 8 |
@@ -55,8 +55,8 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Cory A Booker | 84 | 0% | 6 |
 | James M. Costa | 84 | 0% | 1 |
 | Marcy Kaptur | 84 | 0% | 1 |
-| Scott DesJarlais | 83 | 0% | 2 |
 | W. Gregory Steube | 82 | 0% | 1 |
+| Scott DesJarlais | 81 | 0% | 2 |
 | Marc A. Veasey | 80 | 0% | 1 |
 | Lloyd K. Smucker | 80 | 0% | 6 |
 | Tina Smith | 79 | 0% | 5 |
@@ -64,17 +64,17 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Shelley Moore Capito | 77 | 25% | 4 |
 | Tom Cole | 74 | 50% | 2 |
 | Tommy Tuberville | 74 | 0% | 6 |
+| David Rouzer | 73 | 0% | 1 |
 | Sara Jacobs | 72 | 0% | 9 |
 | Kim Schrier | 71 | 0% | 7 |
 | Teresa Leger Fernandez | 71 | 0% | 1 |
-| David Rouzer | 71 | 0% | 1 |
 | Thomas Kean | 71 | 0% | 5 |
 | Brad Knott | 69 | 50% | 2 |
 | Robert B. Aderholt | 64 | 33% | 3 |
 | Mark Messmer | 64 | 0% | 1 |
 | Greg Landsman | 63 | 0% | 9 |
 | James P. McGovern | 61 | 0% | 1 |
-| April McClain Delaney | 56 | 0% | 7 |
+| April McClain Delaney | 55 | 0% | 7 |
 | John W Hickenlooper | 52 | 11% | 9 |
 | Morgan McGarvey | 52 | 0% | 5 |
 | Peter Welch | 51 | 11% | 9 |
@@ -109,10 +109,10 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Kathy Castor | 20 | 25% | 4 |
 | Roger F Wicker | 20 | 0% | 1 |
 | Jerry Moran, | 20 | 29% | 7 |
+| David Kustoff | 19 | 20% | 5 |
 | Valerie Hoyle | 19 | 22% | 9 |
 | Zoe Lofgren | 18 | 0% | 9 |
 | Brian Babin | 18 | 0% | 2 |
-| David Kustoff | 18 | 20% | 5 |
 | August Lee Pfluger | 18 | 33% | 6 |
 | Lois Frankel | 17 | 11% | 9 |
 | Angus S King, Jr. | 17 | 44% | 9 |
