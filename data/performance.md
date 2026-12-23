@@ -1,10 +1,10 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-22 23:31 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-23 00:01 UTC._
 
 ## Total
 
-- **Index (all tracked buys): 67.6%**
+- **Index (all tracked buys): 67.7%**
 - S&P 500 (SPY) over the same windows: 87.9%
 - Priced positions: 26976  ·  still open: 10364  ·  awaiting price data: 578
 - Price coverage: 97.9% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
@@ -75,7 +75,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Joseph Manchin, III | 78.2% | 1 |
 | Lloyd Doggett | 77.4% | 216 |
 | David P. Joyce | 75.7% | 76 |
-| Jerry Moran, | 73.4% | 75 |
+| Jerry Moran, | 73.5% | 75 |
 | John Rutherford | 73.4% | 165 |
 | Morgan McGarvey | 70.6% | 9 |
 | Katherine M. Clark | 70.5% | 155 |
@@ -91,10 +91,10 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Blake Moore | 62.1% | 83 |
 | James Comer | 61.6% | 32 |
 | Daniel S Sullivan | 61.5% | 30 |
-| Kevin Hern | 60.6% | 558 |
+| Kevin Hern | 60.7% | 558 |
 | Vicente Gonzalez | 59.9% | 1 |
 | William Cassidy | 59.8% | 87 |
-| Carol Devine Miller | 58.5% | 64 |
+| Carol Devine Miller | 58.6% | 64 |
 | Lois Frankel | 57.7% | 439 |
 | Peter Welch | 57.1% | 36 |
 | Richard W. Allen | 57.0% | 164 |
@@ -145,7 +145,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Austin Scott | 26.8% | 42 |
 | Earl Blumenauer | 26.1% | 239 |
 | Harold Dallas Rogers | 25.7% | 8 |
-| Aston Donald McEachin | 25.3% | 6 |
+| Aston Donald McEachin | 25.6% | 6 |
 | Kathy Manning | 25.3% | 276 |
 | Steve Cohen | 24.7% | 20 |
 | Robert E. Latta | 24.7% | 26 |
@@ -162,8 +162,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Michael G. Fitzpatrick | 20.9% | 8 |
 | Anthony E. Gonzalez | 20.6% | 3 |
 | Ashley Hinson Arenholz | 20.6% | 4 |
+| Rob Bresnahan | 20.5% | 248 |
 | Mike Kennedy | 20.4% | 1 |
-| Rob Bresnahan | 20.4% | 248 |
 | William R. Timmons | 20.4% | 6 |
 | Lou Barletta | 20.1% | 17 |
 | Ed Case | 19.7% | 15 |
@@ -171,10 +171,10 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Jackie Speier | 19.2% | 3 |
 | Nicholas Van Taylor | 18.9% | 49 |
 | Greg Steube | 17.1% | 12 |
-| Thomas H. Kean | 16.9% | 91 |
+| Thomas H. Kean | 17.0% | 91 |
 | Gerald E. Connolly | 16.8% | 25 |
 | Mo Brooks | 16.4% | 41 |
-| Jared Moskowitz | 16.2% | 266 |
+| Jared Moskowitz | 16.3% | 266 |
 | James M Inhofe | 15.8% | 78 |
 | Michael Garcia | 15.7% | 20 |
 | Jonathan Jackson | 15.7% | 124 |
@@ -182,7 +182,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Francis Rooney | 15.1% | 19 |
 | C. Scott Franklin | 15.1% | 35 |
 | Patrick J Toomey | 14.4% | 84 |
-| Jefferson Shreve | 14.2% | 173 |
+| Jefferson Shreve | 14.3% | 173 |
 | Brad Ashford | 13.1% | 5 |
 | Peter Allen Stauber | 13.1% | 1 |
 | Kim Schrier | 12.7% | 3 |
@@ -202,8 +202,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Mick Mulvaney | 9.7% | 4 |
 | Kurt Schrader | 8.9% | 150 |
 | Roger Williams | 8.8% | 12 |
-| David Trone | 8.7% | 14 |
 | John Boozman | 8.7% | 264 |
+| David Trone | 8.7% | 14 |
 | Scott Scott Franklin | 8.6% | 50 |
 | Katie Britt | 8.6% | 16 |
 | Ed Whitfield | 8.5% | 56 |
@@ -212,7 +212,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Cleo Fields | 7.4% | 188 |
 | Michael McCaul | 6.8% | 15 |
 | Tom Rice | 6.5% | 5 |
-| Ritchie John Torres | 6.1% | 69 |
+| Ritchie John Torres | 6.2% | 69 |
 | Laurel Lee | 5.8% | 9 |
 | Tracey Robert Mann | 5.4% | 5 |
 | John W. Rose | 5.1% | 1 |
@@ -226,8 +226,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Patty Murray | 3.6% | 75 |
 | James R. Langevin | 3.2% | 182 |
 | Maria Elvira Salazar | 2.9% | 105 |
+| Thomas Kean | 2.8% | 6 |
 | E. Scott Rigell | 2.6% | 31 |
-| Thomas Kean | 2.4% | 6 |
 | Thomas MacArthur | 2.2% | 915 |
 | Bruce Westerman | 2.1% | 105 |
 | Ro Khanna | 1.9% | 49 |
