@@ -1,6 +1,6 @@
 # Congressional Divergence Score (Hypocrisy Score)
 
-_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-23 19:01 UTC._
+_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-23 20:01 UTC._
 
 | Member | Divergence | Votes match disclosures | Sectors |
 | --- | ---: | ---: | ---: |
@@ -158,6 +158,7 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Gary Palmer | 0 | 100% | 8 |
 | Hakeem S. Jeffries | 0 | 100% | 1 |
 | Josh Gottheimer | 0 | 56% | 9 |
+| Lucia Kay McBath | 0 | 100% | 8 |
 | Robert E. Latta | 0 | 100% | 1 |
 | Michael Patrick Guest | 0 | 100% | 7 |
 | Ron L Wyden | 0 | 78% | 9 |
