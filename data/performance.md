@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-24 17:01 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-24 18:01 UTC._
 
 ## Total
 
@@ -32,7 +32,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Seth Moulton | 203.2% | 1 |
 | Richard L. Hanna | 202.7% | 91 |
 | Roger W. Marshall | 195.3% | 51 |
-| Ron L Wyden | 191.9% | 196 |
+| Ron L Wyden | 192.0% | 196 |
 | Gary C. Peters | 178.7% | 7 |
 | Raul Ruiz | 175.3% | 1 |
 | Neal P. Dunn | 172.1% | 2 |
