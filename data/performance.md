@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-24 19:01 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-24 19:14 UTC._
 
 ## Total
 
@@ -219,7 +219,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Tracey Robert Mann | 5.7% | 5 |
 | John W. Rose | 5.1% | 1 |
 | Lindsey Graham | 4.9% | 6 |
-| Lisa McClain | 4.4% | 728 |
+| Lisa McClain | 4.5% | 728 |
 | Patrick Fallon | 4.4% | 56 |
 | John James | 4.2% | 128 |
 | Carlos Curbelo | 4.1% | 138 |
