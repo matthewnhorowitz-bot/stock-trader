@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:01:04.109Z",
+  "generatedAt": "2026-12-24T01:07:56.825Z",
   "method": "divergence score (votes vs. money), 0=aligned 100=hypocrisy",
   "members": [
     {
@@ -1041,9 +1041,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.714,
+          "voteStance": 0.72,
           "portfolioStance": -1,
-          "divergence": 0.714,
+          "divergence": 0.72,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -1174,9 +1174,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.921,
+          "voteStance": 0.923,
           "portfolioStance": -1,
-          "divergence": 0.921,
+          "divergence": 0.923,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -1728,9 +1728,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.849,
+          "voteStance": 0.851,
           "portfolioStance": -1,
-          "divergence": 0.849,
+          "divergence": 0.851,
           "exposure": 351007,
           "aligned": false,
           "tickers": [
@@ -2436,9 +2436,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.831,
+          "voteStance": 0.836,
           "portfolioStance": -1,
-          "divergence": 0.831,
+          "divergence": 0.836,
           "exposure": 16002,
           "aligned": false,
           "tickers": [
@@ -2566,9 +2566,9 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.9,
+          "voteStance": 0.903,
           "portfolioStance": -1,
-          "divergence": 0.9,
+          "divergence": 0.903,
           "exposure": 450003,
           "aligned": false,
           "tickers": [
@@ -3378,9 +3378,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.921,
+          "voteStance": 0.923,
           "portfolioStance": -1,
-          "divergence": 0.921,
+          "divergence": 0.923,
           "exposure": 15001,
           "aligned": false,
           "tickers": [
@@ -3855,32 +3855,6 @@
       ]
     },
     {
-      "member": "David Rouzer",
-      "chamber": "house",
-      "ds": 73,
-      "alignmentRate": 0,
-      "sectorsScored": 1,
-      "sectors": [
-        {
-          "sector": "Industrials",
-          "voteStance": 0.734,
-          "portfolioStance": -1,
-          "divergence": 0.734,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "BA"
-          ],
-          "example": {
-            "title": "Atlantic Coast Shipping Safety Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
       "member": "Sara Jacobs",
       "chamber": "house",
       "ds": 72,
@@ -4158,9 +4132,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.928,
+          "voteStance": 0.929,
           "portfolioStance": -1,
-          "divergence": 0.928,
+          "divergence": 0.929,
           "exposure": 32004,
           "aligned": false,
           "tickers": [
@@ -4210,6 +4184,32 @@
           ],
           "example": {
             "title": "Fire Ready Nation Act of 2022",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
+      "member": "David Rouzer",
+      "chamber": "house",
+      "ds": 71,
+      "alignmentRate": 0,
+      "sectorsScored": 1,
+      "sectors": [
+        {
+          "sector": "Industrials",
+          "voteStance": 0.71,
+          "portfolioStance": -1,
+          "divergence": 0.71,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "BA"
+          ],
+          "example": {
+            "title": "Atlantic Coast Shipping Safety Act",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -4681,7 +4681,7 @@
     {
       "member": "April McClain Delaney",
       "chamber": "house",
-      "ds": 55,
+      "ds": 56,
       "alignmentRate": 0,
       "sectorsScored": 7,
       "sectors": [
@@ -4755,28 +4755,10 @@
           }
         },
         {
-          "sector": "Consumer Defensive",
-          "voteStance": 0.943,
-          "portfolioStance": -0.581,
-          "divergence": 0.548,
-          "exposure": 129016,
-          "aligned": false,
-          "tickers": [
-            "BJ",
-            "SGI"
-          ],
-          "example": {
-            "title": "AGRI–FLOOD Resilience and Infrastructure Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
           "sector": "Industrials",
-          "voteStance": 0.833,
+          "voteStance": 0.838,
           "portfolioStance": -0.655,
-          "divergence": 0.546,
+          "divergence": 0.549,
           "exposure": 1387087,
           "aligned": false,
           "tickers": [
@@ -4799,6 +4781,24 @@
           ],
           "example": {
             "title": "VA Work-Study Improvement Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Consumer Defensive",
+          "voteStance": 0.943,
+          "portfolioStance": -0.581,
+          "divergence": 0.548,
+          "exposure": 129016,
+          "aligned": false,
+          "tickers": [
+            "BJ",
+            "SGI"
+          ],
+          "example": {
+            "title": "AGRI–FLOOD Resilience and Infrastructure Act",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -6054,9 +6054,9 @@
       "sectors": [
         {
           "sector": "Energy",
-          "voteStance": 0.854,
+          "voteStance": 0.846,
           "portfolioStance": -1,
-          "divergence": 0.854,
+          "divergence": 0.846,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -6163,7 +6163,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.901,
+          "voteStance": 0.87,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 1001,
@@ -6447,9 +6447,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.743,
+          "voteStance": 0.746,
           "portfolioStance": -0.136,
-          "divergence": 0.101,
+          "divergence": 0.102,
           "exposure": 382024,
           "aligned": false,
           "tickers": [
@@ -7400,9 +7400,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.885,
+          "voteStance": 0.849,
           "portfolioStance": -0.315,
-          "divergence": 0.279,
+          "divergence": 0.268,
           "exposure": 1563072,
           "aligned": false,
           "tickers": [
@@ -7571,9 +7571,9 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.776,
+          "voteStance": 0.813,
           "portfolioStance": -0.33,
-          "divergence": 0.256,
+          "divergence": 0.268,
           "exposure": 5976,
           "aligned": false,
           "tickers": [
@@ -7717,9 +7717,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.951,
+          "voteStance": 0.952,
           "portfolioStance": -1,
-          "divergence": 0.951,
+          "divergence": 0.952,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -9458,9 +9458,9 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.842,
+          "voteStance": 0.838,
           "portfolioStance": -0.727,
-          "divergence": 0.612,
+          "divergence": 0.61,
           "exposure": 22008,
           "aligned": false,
           "tickers": [
@@ -9494,9 +9494,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.92,
+          "voteStance": 0.899,
           "portfolioStance": -0.245,
-          "divergence": 0.225,
+          "divergence": 0.22,
           "exposure": 143059,
           "aligned": false,
           "tickers": [
@@ -11722,7 +11722,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.926,
+          "voteStance": 0.911,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 15001,
@@ -12223,7 +12223,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.8,
+          "voteStance": 0.802,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 8008,
@@ -12538,9 +12538,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.946,
+          "voteStance": 0.912,
           "portfolioStance": -0.066,
-          "divergence": 0.062,
+          "divergence": 0.06,
           "exposure": 1372034,
           "aligned": false,
           "tickers": [
@@ -14107,9 +14107,9 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.905,
+          "voteStance": 0.894,
           "portfolioStance": -0.077,
-          "divergence": 0.07,
+          "divergence": 0.069,
           "exposure": 13013,
           "aligned": false,
           "tickers": [
@@ -15083,7 +15083,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.867,
+          "voteStance": 0.87,
           "portfolioStance": 0.333,
           "divergence": 0,
           "exposure": 150003,
@@ -15457,9 +15457,9 @@
       "sectors": [
         {
           "sector": "Energy",
-          "voteStance": 0.549,
+          "voteStance": 0.54,
           "portfolioStance": -1,
-          "divergence": 0.549,
+          "divergence": 0.54,
           "exposure": 1001,
           "aligned": false,
           "tickers": [
@@ -15528,7 +15528,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.75,
+          "voteStance": 0.754,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 2002,
@@ -17101,7 +17101,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.864,
+          "voteStance": 0.867,
           "portfolioStance": 0.828,
           "divergence": 0,
           "exposure": 3480010,
@@ -17146,7 +17146,7 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.859,
+          "voteStance": 0.862,
           "portfolioStance": -0.091,
           "divergence": 0.078,
           "exposure": 33033,
@@ -18608,7 +18608,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.954,
+          "voteStance": 0.955,
           "portfolioStance": 0.059,
           "divergence": 0,
           "exposure": 17017,
@@ -18656,7 +18656,7 @@
         },
         {
           "sector": "Energy",
-          "voteStance": 0.792,
+          "voteStance": 0.84,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 6006,
@@ -18799,7 +18799,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.755,
+          "voteStance": 0.732,
           "portfolioStance": 0.111,
           "divergence": 0,
           "exposure": 36036,
@@ -19684,7 +19684,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.78,
+          "voteStance": 0.786,
           "portfolioStance": 0.714,
           "divergence": 0,
           "exposure": 14014,
@@ -20541,7 +20541,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.651,
+          "voteStance": 0.662,
           "portfolioStance": 0.467,
           "divergence": 0,
           "exposure": 334278,
@@ -21850,7 +21850,7 @@
         },
         {
           "sector": "Industrials",
-          "voteStance": 0.828,
+          "voteStance": 0.804,
           "portfolioStance": 0.905,
           "divergence": 0,
           "exposure": 21021,
@@ -23630,7 +23630,7 @@
       "sectors": [
         {
           "sector": "Industrials",
-          "voteStance": 0.952,
+          "voteStance": 0.921,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 76006,

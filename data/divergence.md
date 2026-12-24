@@ -1,6 +1,6 @@
 # Congressional Divergence Score (Hypocrisy Score)
 
-_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-24 00:01 UTC._
+_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-24 01:07 UTC._
 
 | Member | Divergence | Votes match disclosures | Sectors |
 | --- | ---: | ---: | ---: |
@@ -65,16 +65,16 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Teresa Leger Fernandez | 75 | 0% | 1 |
 | Tom Cole | 74 | 50% | 2 |
 | Tommy Tuberville | 74 | 0% | 6 |
-| David Rouzer | 73 | 0% | 1 |
 | Sara Jacobs | 72 | 0% | 9 |
 | Kim Schrier | 71 | 0% | 7 |
+| David Rouzer | 71 | 0% | 1 |
 | Thomas Kean | 71 | 0% | 5 |
 | Brad Knott | 69 | 50% | 2 |
 | Robert B. Aderholt | 64 | 33% | 3 |
 | Mark Messmer | 64 | 0% | 1 |
 | Greg Landsman | 63 | 0% | 9 |
 | James P. McGovern | 61 | 0% | 1 |
-| April McClain Delaney | 55 | 0% | 7 |
+| April McClain Delaney | 56 | 0% | 7 |
 | John W Hickenlooper | 52 | 11% | 9 |
 | Morgan McGarvey | 52 | 0% | 5 |
 | Peter Welch | 51 | 11% | 9 |

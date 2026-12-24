@@ -1,12 +1,12 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-24 00:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-24 01:00 UTC._
 
 ## Total
 
 - **Index (all tracked buys): 66.2%**
 - S&P 500 (SPY) over the same windows: 92.0%
-- Priced positions: 28682  ·  still open: 11726  ·  awaiting price data: 597
+- Priced positions: 28684  ·  still open: 11726  ·  awaiting price data: 595
 - Price coverage: 98.0% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
 
 ## By member (average return, # positions)
@@ -204,7 +204,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Roger Williams | 9.6% | 12 |
 | Scott Scott Franklin | 9.3% | 50 |
 | Katie Britt | 9.0% | 16 |
-| John Boozman | 8.9% | 264 |
+| John Boozman | 8.9% | 266 |
 | Kurt Schrader | 8.9% | 150 |
 | David Trone | 8.7% | 14 |
 | David J. Taylor | 8.6% | 129 |
