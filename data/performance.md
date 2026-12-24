@@ -1,12 +1,12 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-24 16:01 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-24 17:01 UTC._
 
 ## Total
 
 - **Index (all tracked buys): 66.2%**
 - S&P 500 (SPY) over the same windows: 92.0%
-- Priced positions: 28684  ·  still open: 11726  ·  awaiting price data: 595
+- Priced positions: 28684  ·  still open: 11725  ·  awaiting price data: 595
 - Price coverage: 98.0% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
 
 ## By member (average return, # positions)
@@ -63,7 +63,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Mark Green | 100.4% | 463 |
 | David E. Price | 98.4% | 42 |
 | Thomas Suozzi | 93.0% | 283 |
-| Dwight Evans | 90.3% | 70 |
+| Dwight Evans | 90.1% | 70 |
 | John F Reed | 86.0% | 55 |
 | Judy Chu | 84.6% | 5 |
 | Deborah K. Ross | 84.6% | 21 |
