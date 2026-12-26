@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:01:40.490Z",
+  "generatedAt": "2026-12-26T11:06:16.669Z",
   "method": "divergence score (votes vs. money), 0=aligned 100=hypocrisy",
   "members": [
     {
@@ -754,23 +754,6 @@
           }
         },
         {
-          "sector": "Financial Services",
-          "voteStance": 0.814,
-          "portfolioStance": -1,
-          "divergence": 0.814,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "BAC"
-          ],
-          "example": {
-            "title": "NO PROFIT Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
           "sector": "Energy",
           "voteStance": 0.804,
           "portfolioStance": -1,
@@ -782,6 +765,23 @@
           ],
           "example": {
             "title": "To amend title 31, United States Code, to provide for the issuance of Green Bonds and to establish the United States Green Bank, and for other purposes.",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Financial Services",
+          "voteStance": 0.786,
+          "portfolioStance": -1,
+          "divergence": 0.786,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "BAC"
+          ],
+          "example": {
+            "title": "NO PROFIT Act",
             "action": "sponsor",
             "billStance": 1,
             "recordStance": 1
@@ -3857,7 +3857,7 @@
     {
       "member": "Sara Jacobs",
       "chamber": "house",
-      "ds": 73,
+      "ds": 72,
       "alignmentRate": 0,
       "sectorsScored": 9,
       "sectors": [
@@ -3969,9 +3969,9 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 1,
+          "voteStance": 0.862,
           "portfolioStance": -0.707,
-          "divergence": 0.707,
+          "divergence": 0.61,
           "exposure": 205009,
           "aligned": false,
           "tickers": [
@@ -5142,9 +5142,379 @@
       ]
     },
     {
+      "member": "Peter Welch",
+      "chamber": "house",
+      "ds": 51,
+      "alignmentRate": 11,
+      "sectorsScored": 9,
+      "sectors": [
+        {
+          "sector": "Communication Services",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 50001,
+          "aligned": false,
+          "tickers": [
+            "SIRI"
+          ],
+          "example": {
+            "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to \"Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media\".",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Real Estate",
+          "voteStance": 1,
+          "portfolioStance": -1,
+          "divergence": 1,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "BDN"
+          ],
+          "example": {
+            "title": "Build American Efficiency Act",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Consumer Defensive",
+          "voteStance": 1,
+          "portfolioStance": -0.8,
+          "divergence": 0.8,
+          "exposure": 20006,
+          "aligned": false,
+          "tickers": [
+            "HAIN",
+            "GIS",
+            "CHD"
+          ],
+          "example": {
+            "title": "Agricultural Worker Justice Act of 2026",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Technology",
+          "voteStance": 1,
+          "portfolioStance": -0.702,
+          "divergence": 0.702,
+          "exposure": 47019,
+          "aligned": false,
+          "tickers": [
+            "KYOCF",
+            "VAIAF",
+            "ORCL",
+            "PANW",
+            "SPSC",
+            "MITK",
+            "DBX",
+            "ADSK",
+            "CSCO",
+            "IBM",
+            "QCOM"
+          ],
+          "example": {
+            "title": "Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Financial Services",
+          "voteStance": 0.806,
+          "portfolioStance": -0.666,
+          "divergence": 0.537,
+          "exposure": 48020,
+          "aligned": false,
+          "tickers": [
+            "UMPQ",
+            "STT",
+            "INOV",
+            "SAN",
+            "AMP",
+            "SCHW",
+            "PYPL",
+            "WFC",
+            "USB"
+          ],
+          "example": {
+            "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Consumer Financial Protection relating to the withdrawal of the rule relating to \"Bulletin 2012-04: Lending discrimination (April 18, 2012)\".",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Industrials",
+          "voteStance": 1,
+          "portfolioStance": -0.128,
+          "divergence": 0.128,
+          "exposure": 78022,
+          "aligned": false,
+          "tickers": [
+            "FDX",
+            "HUBB",
+            "LNN",
+            "SMAWF",
+            "KUBTY",
+            "TNC",
+            "UPS",
+            "GE",
+            "UNP"
+          ],
+          "example": {
+            "title": "WIPE OUT Burn Pits Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Healthcare",
+          "voteStance": 0.918,
+          "portfolioStance": -0.125,
+          "divergence": 0.115,
+          "exposure": 16016,
+          "aligned": false,
+          "tickers": [
+            "CERN",
+            "WBA",
+            "MDRX",
+            "A",
+            "RGNX",
+            "QGEN",
+            "MDT"
+          ],
+          "example": {
+            "title": "Emergency Medical Services Reimbursement for On-Scene Care and Support Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Energy",
+          "voteStance": 0.87,
+          "portfolioStance": 0.143,
+          "divergence": 0,
+          "exposure": 7007,
+          "aligned": true,
+          "tickers": [
+            "FSLR",
+            "XOM"
+          ],
+          "example": {
+            "title": "Banning Toxics from Plastic Bottles Act of 2026",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Consumer Cyclical",
+          "voteStance": 1,
+          "portfolioStance": 0,
+          "divergence": 0,
+          "exposure": 2002,
+          "aligned": false,
+          "tickers": [
+            "FTDR"
+          ],
+          "example": {
+            "title": "Consumer Advocacy and Protection Act of 2026",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        }
+      ]
+    },
+    {
+      "member": "Mike Kelly",
+      "chamber": "house",
+      "ds": 51,
+      "alignmentRate": 44,
+      "sectorsScored": 9,
+      "sectors": [
+        {
+          "sector": "Energy",
+          "voteStance": 0.877,
+          "portfolioStance": -1,
+          "divergence": 0.877,
+          "exposure": 1001,
+          "aligned": false,
+          "tickers": [
+            "CVX"
+          ],
+          "example": {
+            "title": "Washington’s Trail—1753 National Historic Trail Feasibility Study Act of 2025",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Basic Materials",
+          "voteStance": -1,
+          "portfolioStance": 0.793,
+          "divergence": 0.793,
+          "exposure": 145005,
+          "aligned": false,
+          "tickers": [
+            "CLF",
+            "X"
+          ],
+          "example": {
+            "title": "Steel Industry Preservation Act",
+            "action": "sponsor",
+            "billStance": -1,
+            "recordStance": -1
+          }
+        },
+        {
+          "sector": "Financial Services",
+          "voteStance": 0.769,
+          "portfolioStance": -1,
+          "divergence": 0.769,
+          "exposure": 116003,
+          "aligned": false,
+          "tickers": [
+            "VBR",
+            "USB",
+            "HLMEX"
+          ],
+          "example": {
+            "title": "Fair Access to Banking Act",
+            "action": "cosponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Consumer Defensive",
+          "voteStance": 0.758,
+          "portfolioStance": -0.765,
+          "divergence": 0.579,
+          "exposure": 17003,
+          "aligned": false,
+          "tickers": [
+            "SKIN",
+            "PEP"
+          ],
+          "example": {
+            "title": "Supporting Innovation in Agriculture Act of 2025",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Industrials",
+          "voteStance": 0.387,
+          "portfolioStance": -1,
+          "divergence": 0.387,
+          "exposure": 15001,
+          "aligned": false,
+          "tickers": [
+            "UNP"
+          ],
+          "example": {
+            "title": "Shipbuilding Investment and Workforce Act",
+            "action": "sponsor",
+            "billStance": -1,
+            "recordStance": -1
+          }
+        },
+        {
+          "sector": "Healthcare",
+          "voteStance": 0.953,
+          "portfolioStance": 0.471,
+          "divergence": 0,
+          "exposure": 68005,
+          "aligned": true,
+          "tickers": [
+            "EW",
+            "UNH",
+            "BMY",
+            "ABT"
+          ],
+          "example": {
+            "title": "Behavioral Healthcare Deregulation Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Technology",
+          "voteStance": 0.407,
+          "portfolioStance": 0.961,
+          "divergence": 0,
+          "exposure": 51002,
+          "aligned": true,
+          "tickers": [
+            "INTC"
+          ],
+          "example": {
+            "title": "Access Technology Affordability Act of 2025",
+            "action": "sponsor",
+            "billStance": -1,
+            "recordStance": -1
+          }
+        },
+        {
+          "sector": "Communication Services",
+          "voteStance": 0.579,
+          "portfolioStance": 0.5,
+          "divergence": 0,
+          "exposure": 20006,
+          "aligned": true,
+          "tickers": [
+            "T",
+            "META",
+            "VZ",
+            "CMCSA",
+            "DIS"
+          ],
+          "example": {
+            "title": "Broadband Grant Tax Treatment Act",
+            "action": "sponsor",
+            "billStance": 1,
+            "recordStance": 1
+          }
+        },
+        {
+          "sector": "Consumer Cyclical",
+          "voteStance": -0.067,
+          "portfolioStance": -1,
+          "divergence": 0,
+          "exposure": 1001,
+          "aligned": true,
+          "tickers": [
+            "MCD"
+          ],
+          "example": {
+            "title": "To amend the Internal Revenue Code of 1986 to permanently extend the 15-year recovery period for qualified leasehold improvement property, qualified restaurant property, and qualified retail improvement property.",
+            "action": "sponsor",
+            "billStance": -1,
+            "recordStance": -1
+          }
+        }
+      ]
+    },
+    {
       "member": "Julie Johnson",
       "chamber": "house",
-      "ds": 52,
+      "ds": 50,
       "alignmentRate": 22,
       "sectorsScored": 9,
       "sectors": [
@@ -5354,9 +5724,9 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 1,
+          "voteStance": 0.852,
           "portfolioStance": -0.452,
-          "divergence": 0.452,
+          "divergence": 0.385,
           "exposure": 73059,
           "aligned": false,
           "tickers": [
@@ -5488,376 +5858,6 @@
           "example": {
             "title": "Prohibit Corrupt Russia Oil Deals Act",
             "action": "cosponsor",
-            "billStance": -1,
-            "recordStance": -1
-          }
-        }
-      ]
-    },
-    {
-      "member": "Peter Welch",
-      "chamber": "house",
-      "ds": 51,
-      "alignmentRate": 11,
-      "sectorsScored": 9,
-      "sectors": [
-        {
-          "sector": "Communication Services",
-          "voteStance": 1,
-          "portfolioStance": -1,
-          "divergence": 1,
-          "exposure": 50001,
-          "aligned": false,
-          "tickers": [
-            "SIRI"
-          ],
-          "example": {
-            "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to \"Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media\".",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Real Estate",
-          "voteStance": 1,
-          "portfolioStance": -1,
-          "divergence": 1,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "BDN"
-          ],
-          "example": {
-            "title": "Build American Efficiency Act",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Consumer Defensive",
-          "voteStance": 1,
-          "portfolioStance": -0.8,
-          "divergence": 0.8,
-          "exposure": 20006,
-          "aligned": false,
-          "tickers": [
-            "HAIN",
-            "GIS",
-            "CHD"
-          ],
-          "example": {
-            "title": "Agricultural Worker Justice Act of 2026",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Technology",
-          "voteStance": 1,
-          "portfolioStance": -0.702,
-          "divergence": 0.702,
-          "exposure": 47019,
-          "aligned": false,
-          "tickers": [
-            "KYOCF",
-            "VAIAF",
-            "ORCL",
-            "PANW",
-            "SPSC",
-            "MITK",
-            "DBX",
-            "ADSK",
-            "CSCO",
-            "IBM",
-            "QCOM"
-          ],
-          "example": {
-            "title": "Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Financial Services",
-          "voteStance": 0.806,
-          "portfolioStance": -0.666,
-          "divergence": 0.537,
-          "exposure": 48020,
-          "aligned": false,
-          "tickers": [
-            "UMPQ",
-            "STT",
-            "INOV",
-            "SAN",
-            "AMP",
-            "SCHW",
-            "PYPL",
-            "WFC",
-            "USB"
-          ],
-          "example": {
-            "title": "A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Consumer Financial Protection relating to the withdrawal of the rule relating to \"Bulletin 2012-04: Lending discrimination (April 18, 2012)\".",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Industrials",
-          "voteStance": 1,
-          "portfolioStance": -0.128,
-          "divergence": 0.128,
-          "exposure": 78022,
-          "aligned": false,
-          "tickers": [
-            "FDX",
-            "HUBB",
-            "LNN",
-            "SMAWF",
-            "KUBTY",
-            "TNC",
-            "UPS",
-            "GE",
-            "UNP"
-          ],
-          "example": {
-            "title": "WIPE OUT Burn Pits Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Healthcare",
-          "voteStance": 0.918,
-          "portfolioStance": -0.125,
-          "divergence": 0.115,
-          "exposure": 16016,
-          "aligned": false,
-          "tickers": [
-            "CERN",
-            "WBA",
-            "MDRX",
-            "A",
-            "RGNX",
-            "QGEN",
-            "MDT"
-          ],
-          "example": {
-            "title": "Emergency Medical Services Reimbursement for On-Scene Care and Support Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Energy",
-          "voteStance": 0.87,
-          "portfolioStance": 0.143,
-          "divergence": 0,
-          "exposure": 7007,
-          "aligned": true,
-          "tickers": [
-            "FSLR",
-            "XOM"
-          ],
-          "example": {
-            "title": "Banning Toxics from Plastic Bottles Act of 2026",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Consumer Cyclical",
-          "voteStance": 1,
-          "portfolioStance": 0,
-          "divergence": 0,
-          "exposure": 2002,
-          "aligned": false,
-          "tickers": [
-            "FTDR"
-          ],
-          "example": {
-            "title": "Consumer Advocacy and Protection Act of 2026",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        }
-      ]
-    },
-    {
-      "member": "Mike Kelly",
-      "chamber": "house",
-      "ds": 50,
-      "alignmentRate": 44,
-      "sectorsScored": 9,
-      "sectors": [
-        {
-          "sector": "Energy",
-          "voteStance": 0.877,
-          "portfolioStance": -1,
-          "divergence": 0.877,
-          "exposure": 1001,
-          "aligned": false,
-          "tickers": [
-            "CVX"
-          ],
-          "example": {
-            "title": "Washington’s Trail—1753 National Historic Trail Feasibility Study Act of 2025",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Basic Materials",
-          "voteStance": -1,
-          "portfolioStance": 0.793,
-          "divergence": 0.793,
-          "exposure": 145005,
-          "aligned": false,
-          "tickers": [
-            "CLF",
-            "X"
-          ],
-          "example": {
-            "title": "Steel Industry Preservation Act",
-            "action": "sponsor",
-            "billStance": -1,
-            "recordStance": -1
-          }
-        },
-        {
-          "sector": "Financial Services",
-          "voteStance": 0.75,
-          "portfolioStance": -1,
-          "divergence": 0.75,
-          "exposure": 116003,
-          "aligned": false,
-          "tickers": [
-            "VBR",
-            "USB",
-            "HLMEX"
-          ],
-          "example": {
-            "title": "Fair Access to Banking Act",
-            "action": "cosponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Consumer Defensive",
-          "voteStance": 0.758,
-          "portfolioStance": -0.765,
-          "divergence": 0.579,
-          "exposure": 17003,
-          "aligned": false,
-          "tickers": [
-            "SKIN",
-            "PEP"
-          ],
-          "example": {
-            "title": "Supporting Innovation in Agriculture Act of 2025",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Industrials",
-          "voteStance": 0.387,
-          "portfolioStance": -1,
-          "divergence": 0.387,
-          "exposure": 15001,
-          "aligned": false,
-          "tickers": [
-            "UNP"
-          ],
-          "example": {
-            "title": "Shipbuilding Investment and Workforce Act",
-            "action": "sponsor",
-            "billStance": -1,
-            "recordStance": -1
-          }
-        },
-        {
-          "sector": "Healthcare",
-          "voteStance": 0.953,
-          "portfolioStance": 0.471,
-          "divergence": 0,
-          "exposure": 68005,
-          "aligned": true,
-          "tickers": [
-            "EW",
-            "UNH",
-            "BMY",
-            "ABT"
-          ],
-          "example": {
-            "title": "Behavioral Healthcare Deregulation Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Technology",
-          "voteStance": 0.407,
-          "portfolioStance": 0.961,
-          "divergence": 0,
-          "exposure": 51002,
-          "aligned": true,
-          "tickers": [
-            "INTC"
-          ],
-          "example": {
-            "title": "Access Technology Affordability Act of 2025",
-            "action": "sponsor",
-            "billStance": -1,
-            "recordStance": -1
-          }
-        },
-        {
-          "sector": "Communication Services",
-          "voteStance": 0.579,
-          "portfolioStance": 0.5,
-          "divergence": 0,
-          "exposure": 20006,
-          "aligned": true,
-          "tickers": [
-            "T",
-            "META",
-            "VZ",
-            "CMCSA",
-            "DIS"
-          ],
-          "example": {
-            "title": "Broadband Grant Tax Treatment Act",
-            "action": "sponsor",
-            "billStance": 1,
-            "recordStance": 1
-          }
-        },
-        {
-          "sector": "Consumer Cyclical",
-          "voteStance": -0.067,
-          "portfolioStance": -1,
-          "divergence": 0,
-          "exposure": 1001,
-          "aligned": true,
-          "tickers": [
-            "MCD"
-          ],
-          "example": {
-            "title": "To amend the Internal Revenue Code of 1986 to permanently extend the 15-year recovery period for qualified leasehold improvement property, qualified restaurant property, and qualified retail improvement property.",
-            "action": "sponsor",
             "billStance": -1,
             "recordStance": -1
           }
@@ -8326,7 +8326,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.769,
+          "voteStance": 0.786,
           "portfolioStance": 0,
           "divergence": 0,
           "exposure": 2002,
@@ -10708,7 +10708,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.429,
+          "voteStance": 0.333,
           "portfolioStance": 0.016,
           "divergence": 0,
           "exposure": 63063,
@@ -12468,7 +12468,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.657,
+          "voteStance": 0.676,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 5005,
@@ -13260,7 +13260,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.867,
+          "voteStance": 0.872,
           "portfolioStance": 0.133,
           "divergence": 0,
           "exposure": 1128089,
@@ -13411,7 +13411,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 1,
+          "voteStance": 0.922,
           "portfolioStance": 0.05,
           "divergence": 0,
           "exposure": 141022,
@@ -14389,7 +14389,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.695,
+          "voteStance": 0.705,
           "portfolioStance": 0.52,
           "divergence": 0,
           "exposure": 5298101,
@@ -18289,7 +18289,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 1,
+          "voteStance": 0.6,
           "portfolioStance": 0.396,
           "divergence": 0,
           "exposure": 288029,
@@ -19758,7 +19758,7 @@
       "sectors": [
         {
           "sector": "Financial Services",
-          "voteStance": 1,
+          "voteStance": 0.892,
           "portfolioStance": 0.889,
           "divergence": 0,
           "exposure": 36008,
@@ -21137,7 +21137,7 @@
         },
         {
           "sector": "Financial Services",
-          "voteStance": 0.85,
+          "voteStance": 0.857,
           "portfolioStance": 0.5,
           "divergence": 0,
           "exposure": 4004,
@@ -22628,7 +22628,7 @@
       "sectors": [
         {
           "sector": "Financial Services",
-          "voteStance": 0.684,
+          "voteStance": 0.714,
           "portfolioStance": 1,
           "divergence": 0,
           "exposure": 82005,
