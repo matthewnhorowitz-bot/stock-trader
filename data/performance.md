@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-29 07:27 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-29 07:41 UTC._
 
 ## Total
 
@@ -77,7 +77,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | David P. Joyce | 77.1% | 76 |
 | John Rutherford | 75.2% | 165 |
 | Jerry Moran, | 74.3% | 75 |
-| Grace Meng | 72.1% | 7 |
+| Grace Meng | 72.0% | 7 |
 | Robert J. Wittman | 71.7% | 117 |
 | Morgan McGarvey | 70.6% | 9 |
 | Katherine M. Clark | 70.5% | 155 |
@@ -89,7 +89,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Diana Harshbarger | 64.4% | 7 |
 | Blake Moore | 64.2% | 83 |
 | Debbie Wasserman Schultz | 64.2% | 36 |
-| Daniel S Sullivan | 63.4% | 30 |
+| Daniel S Sullivan | 63.3% | 30 |
 | James Comer | 63.1% | 32 |
 | Kevin Hern | 62.0% | 558 |
 | William Cassidy | 61.0% | 87 |
@@ -140,12 +140,12 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Richard Dean McCormick | 28.9% | 72 |
 | Donna Shalala | 28.8% | 169 |
 | Mike Kelly | 28.6% | 9 |
-| Joe Courtney | 28.6% | 72 |
+| Joe Courtney | 28.5% | 72 |
 | Daniel Goldman | 28.2% | 369 |
 | Markwayne Mullin | 27.8% | 272 |
 | Tim Moore | 27.5% | 159 |
 | Austin Scott | 27.2% | 42 |
-| Harold Dallas Rogers | 26.8% | 8 |
+| Harold Dallas Rogers | 26.7% | 8 |
 | Aston Donald McEachin | 26.5% | 6 |
 | Earl Blumenauer | 26.1% | 239 |
 | Steve Cohen | 25.9% | 20 |
@@ -188,7 +188,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Rick Larsen | 13.4% | 48 |
 | Byron Donalds | 13.1% | 48 |
 | Brad Ashford | 13.1% | 5 |
-| Charles J. Chuck Fleischmann | 13.1% | 57 |
+| Charles J. Chuck Fleischmann | 13.0% | 57 |
 | Kim Schrier | 12.7% | 3 |
 | Mikie Sherrill | 12.5% | 38 |
 | Frank A. LoBiondo | 12.2% | 8 |
@@ -217,18 +217,18 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Tom Rice | 6.5% | 5 |
 | Laurel Lee | 6.4% | 9 |
 | Tracey Robert Mann | 5.9% | 5 |
-| John W. Rose | 5.1% | 1 |
 | Lindsey Graham | 4.9% | 6 |
 | Lisa McClain | 4.8% | 728 |
 | Patrick Fallon | 4.8% | 56 |
 | April McClain Delaney | 4.7% | 229 |
+| John W. Rose | 4.6% | 1 |
 | John James | 4.5% | 128 |
 | Carlos Curbelo | 4.1% | 138 |
 | Thomas Kean | 4.0% | 6 |
 | Patty Murray | 3.6% | 75 |
 | Maria Elvira Salazar | 3.5% | 105 |
-| Sheri Biggs | 3.4% | 50 |
 | James R. Langevin | 3.3% | 182 |
+| Sheri Biggs | 3.2% | 50 |
 | Ro Khanna | 2.6% | 49 |
 | E. Scott Rigell | 2.6% | 31 |
 | Bruce Westerman | 2.3% | 105 |
