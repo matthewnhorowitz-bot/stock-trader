@@ -1,12 +1,12 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-29 16:01 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-29 17:00 UTC._
 
 ## Total
 
 - **Index (all tracked buys): 66.8%**
-- S&P 500 (SPY) over the same windows: 92.0%
-- Priced positions: 28684  ·  still open: 11724  ·  awaiting price data: 595
+- S&P 500 (SPY) over the same windows: 92.1%
+- Priced positions: 28685  ·  still open: 11725  ·  awaiting price data: 595
 - Price coverage: 98.0% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
 
 ## By member (average return, # positions)
@@ -38,12 +38,12 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Neal P. Dunn | 175.0% | 2 |
 | Warren Davidson | 160.9% | 2 |
 | Michael T. McCaul | 153.6% | 108 |
-| John Hoeven | 151.3% | 128 |
+| John Hoeven | 151.4% | 128 |
 | David Cheston Rouzer | 151.1% | 8 |
 | Debbie Dingell | 145.5% | 100 |
 | Beto O'Rourke | 145.3% | 3 |
 | Daniel Meuser | 142.5% | 9 |
-| Gary Palmer | 141.0% | 182 |
+| Gary Palmer | 141.2% | 182 |
 | Neal Patrick MD, FACS Dunn | 136.2% | 1 |
 | Pat Roberts | 131.3% | 287 |
 | Robert B. Aderholt | 128.5% | 1 |
@@ -59,7 +59,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Neal Patrick Dunn MD, FACS | 113.3% | 1 |
 | Gary C Peters | 107.0% | 50 |
 | Justin Amash | 105.9% | 11 |
-| K. Michael Conaway | 103.5% | 283 |
+| K. Michael Conaway | 103.6% | 283 |
 | Mark Green | 100.4% | 463 |
 | David E. Price | 98.4% | 42 |
 | Thomas Suozzi | 94.4% | 283 |
@@ -76,11 +76,11 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Joseph Manchin, III | 78.2% | 1 |
 | David P. Joyce | 77.1% | 76 |
 | John Rutherford | 75.2% | 165 |
-| Jerry Moran, | 74.3% | 75 |
+| Jerry Moran, | 74.6% | 75 |
 | Grace Meng | 72.0% | 7 |
 | Robert J. Wittman | 71.7% | 117 |
+| Katherine M. Clark | 70.7% | 155 |
 | Morgan McGarvey | 70.6% | 9 |
-| Katherine M. Clark | 70.5% | 155 |
 | Michael K. Simpson | 69.9% | 34 |
 | Joseph D. Morelle | 69.3% | 1 |
 | Nancy Pelosi | 68.2% | 98 |
@@ -258,7 +258,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Tim Walberg | -2.2% | 13 |
 | John D. Dingell | -2.2% | 3 |
 | Nick J. Rahall | -2.3% | 14 |
-| David Taylor | -2.8% | 18 |
+| David Taylor | -2.5% | 19 |
 | Cindy Axne | -3.2% | 78 |
 | John McGuire | -3.5% | 18 |
 | Tom Malinowski | -3.7% | 163 |
