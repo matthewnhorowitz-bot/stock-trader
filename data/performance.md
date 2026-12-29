@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-29 03:01 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-29 04:00 UTC._
 
 ## Total
 
@@ -186,7 +186,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Jefferson Shreve | 14.4% | 173 |
 | Patrick J Toomey | 14.4% | 84 |
 | Rick Larsen | 13.4% | 48 |
-| Byron Donalds | 13.2% | 48 |
+| Byron Donalds | 13.1% | 48 |
 | Brad Ashford | 13.1% | 5 |
 | Charles J. Chuck Fleischmann | 13.1% | 57 |
 | Kim Schrier | 12.7% | 3 |
