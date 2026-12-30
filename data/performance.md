@@ -1,19 +1,19 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-29 23:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-30 00:01 UTC._
 
 ## Total
 
 - **Index (all tracked buys): 66.8%**
 - S&P 500 (SPY) over the same windows: 92.1%
-- Priced positions: 28685  ·  still open: 11725  ·  awaiting price data: 595
+- Priced positions: 28686  ·  still open: 11726  ·  awaiting price data: 595
 - Price coverage: 98.0% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
 
 ## By member (average return, # positions)
 
 | Member | Avg return | Positions |
 | --- | ---: | ---: |
-| Pete Sessions | 2681.0% | 176 |
+| Pete Sessions | 2681.1% | 176 |
 | Brian Babin | 807.5% | 6 |
 | Barbara J. Comstock | 643.1% | 2 |
 | Charlie Joseph Crist | 526.9% | 1 |
@@ -43,7 +43,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Debbie Dingell | 145.8% | 100 |
 | Beto O'Rourke | 145.3% | 3 |
 | Daniel Meuser | 142.5% | 9 |
-| Gary Palmer | 141.2% | 182 |
+| Gary Palmer | 141.3% | 182 |
 | Neal Patrick MD, FACS Dunn | 136.2% | 1 |
 | Pat Roberts | 131.3% | 287 |
 | Robert B. Aderholt | 128.5% | 1 |
@@ -76,10 +76,10 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Joseph Manchin, III | 78.2% | 1 |
 | David P. Joyce | 77.1% | 76 |
 | John Rutherford | 75.3% | 165 |
-| Jerry Moran, | 74.6% | 75 |
+| Jerry Moran, | 74.7% | 75 |
 | Grace Meng | 72.0% | 7 |
 | Robert J. Wittman | 71.6% | 117 |
-| Katherine M. Clark | 70.7% | 155 |
+| Katherine M. Clark | 70.9% | 155 |
 | Morgan McGarvey | 70.6% | 9 |
 | Michael K. Simpson | 69.9% | 34 |
 | Joseph D. Morelle | 69.3% | 1 |
@@ -205,7 +205,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Katie Britt | 9.8% | 16 |
 | Mick Mulvaney | 9.7% | 4 |
 | John Boozman | 9.3% | 266 |
-| David J. Taylor | 9.2% | 129 |
+| David J. Taylor | 9.1% | 130 |
 | Kurt Schrader | 8.9% | 150 |
 | David Trone | 8.7% | 14 |
 | Ed Whitfield | 8.5% | 56 |
