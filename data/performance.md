@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2026-12-31 15:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2026-12-31 16:01 UTC._
 
 ## Total
 
@@ -135,7 +135,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Angus S King, Jr. | 32.1% | 34 |
 | Sara Jacobs | 31.3% | 10 |
 | Susan A. Davis | 31.1% | 32 |
-| Rohit Khanna | 30.7% | 139 |
+| Rohit Khanna | 30.6% | 139 |
 | Linda T. Sanchez | 29.9% | 3 |
 | Richard Dean McCormick | 28.9% | 72 |
 | Donna Shalala | 28.8% | 169 |
@@ -187,8 +187,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2026-
 | Jefferson Shreve | 14.3% | 173 |
 | Rick Larsen | 13.4% | 48 |
 | Brad Ashford | 13.1% | 5 |
-| Charles J. Chuck Fleischmann | 13.0% | 57 |
 | Byron Donalds | 13.0% | 48 |
+| Charles J. Chuck Fleischmann | 13.0% | 57 |
 | Kim Schrier | 12.7% | 3 |
 | Mikie Sherrill | 12.5% | 38 |
 | Frank A. LoBiondo | 12.2% | 8 |
