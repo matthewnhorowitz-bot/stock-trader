@@ -1,6 +1,6 @@
 # Congressional Divergence Score (Hypocrisy Score)
 
-_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-31 20:08 UTC._
+_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2026-12-31 21:09 UTC._
 
 | Member | Divergence | Votes match disclosures | Sectors |
 | --- | ---: | ---: | ---: |
@@ -33,41 +33,41 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | James A. Himes | 98 | 0% | 4 |
 | Ladda Tammy Duckworth | 98 | 0% | 3 |
 | William F Hagerty, IV | 98 | 25% | 8 |
-| Emily Randall | 98 | 0% | 5 |
+| Emily Randall | 97 | 0% | 5 |
 | George Whitesides | 97 | 0% | 7 |
 | Frank Pallone | 96 | 0% | 6 |
 | Michael R. Turner | 95 | 0% | 1 |
 | Doris O. Matsui | 95 | 0% | 2 |
 | Bernie Moreno | 95 | 0% | 2 |
 | Adam Smith | 95 | 0% | 7 |
-| Richard Blumenthal | 95 | 0% | 1 |
+| Richard Blumenthal | 95 | 0% | 2 |
 | Thomas R Tillis | 94 | 0% | 9 |
 | Shri Thanedar | 94 | 0% | 6 |
 | Sharice Davids | 94 | 0% | 4 |
 | Robert C. "Bobby" Scott | 93 | 0% | 8 |
 | Chris Van Hollen | 93 | 0% | 5 |
 | John B. Larson | 93 | 0% | 8 |
+| Gus M. Bilirakis | 92 | 0% | 4 |
 | Lori Trahan | 92 | 0% | 1 |
-| Gus M. Bilirakis | 91 | 0% | 4 |
 | Victoria Spartz | 90 | 0% | 1 |
 | Joseph D. Morelle | 89 | 0% | 8 |
+| Lance Gooden | 88 | 0% | 3 |
 | Raul Ruiz | 87 | 0% | 4 |
-| Lance Gooden | 87 | 0% | 3 |
-| Stephanie Bice | 86 | 0% | 1 |
+| Stephanie Bice | 87 | 0% | 1 |
 | Ted Cruz | 85 | 0% | 1 |
 | Cory A Booker | 84 | 0% | 6 |
 | Marcy Kaptur | 84 | 0% | 1 |
-| Dave Min | 84 | 0% | 1 |
-| Scott DesJarlais | 81 | 0% | 2 |
-| W. Gregory Steube | 81 | 0% | 1 |
-| Lloyd K. Smucker | 79 | 0% | 6 |
+| Scott DesJarlais | 83 | 0% | 2 |
+| W. Gregory Steube | 82 | 0% | 1 |
+| Lloyd K. Smucker | 80 | 0% | 6 |
 | Tina Smith | 79 | 0% | 5 |
+| Dave Min | 79 | 0% | 1 |
 | Shelley Moore Capito | 77 | 25% | 4 |
 | Tommy Tuberville | 74 | 0% | 6 |
 | Sara Jacobs | 73 | 0% | 9 |
 | Tom Cole | 73 | 50% | 2 |
+| David Rouzer | 73 | 0% | 1 |
 | Kim Schrier | 71 | 0% | 7 |
-| David Rouzer | 71 | 0% | 1 |
 | Thomas Kean | 71 | 0% | 5 |
 | Brad Knott | 69 | 50% | 2 |
 | Robert B. Aderholt | 64 | 33% | 3 |
@@ -75,8 +75,8 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | James P. McGovern | 61 | 0% | 1 |
 | Mark Messmer | 61 | 0% | 1 |
 | April McClain Delaney | 56 | 0% | 7 |
-| Morgan McGarvey | 53 | 0% | 5 |
 | John W Hickenlooper | 52 | 11% | 9 |
+| Morgan McGarvey | 52 | 0% | 5 |
 | Julie Johnson | 52 | 11% | 9 |
 | Peter Welch | 51 | 11% | 9 |
 | Mike Kelly | 50 | 44% | 9 |
@@ -89,15 +89,15 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Andrew Garbarino | 43 | 25% | 4 |
 | David Taylor | 43 | 25% | 8 |
 | Sheldon Whitehouse | 41 | 10% | 10 |
-| Debbie Wasserman Schultz | 36 | 43% | 7 |
+| Debbie Wasserman Schultz | 35 | 43% | 7 |
 | John W. Rose | 35 | 0% | 3 |
 | Jefferson Shreve | 34 | 0% | 8 |
 | Thomas R. Suozzi | 33 | 0% | 3 |
 | Cliff Bentz | 33 | 67% | 3 |
 | Susie Lee | 32 | 33% | 9 |
 | Diana Harshbarger | 31 | 29% | 7 |
+| Laurel Lee | 30 | 33% | 6 |
 | Jared Moskowitz | 29 | 33% | 9 |
-| Laurel Lee | 29 | 33% | 6 |
 | Steve Cohen | 27 | 20% | 10 |
 | Katherine M. Clark | 25 | 25% | 8 |
 | Joe Courtney | 25 | 0% | 8 |
@@ -112,9 +112,9 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Judy Chu | 20 | 50% | 2 |
 | Jerry Moran, | 20 | 29% | 7 |
 | Zoe Lofgren | 19 | 0% | 9 |
+| David Kustoff | 19 | 20% | 5 |
 | Valerie Hoyle | 19 | 22% | 9 |
 | Brian Babin | 18 | 0% | 2 |
-| David Kustoff | 18 | 20% | 5 |
 | August Lee Pfluger | 18 | 33% | 6 |
 | Angus S King, Jr. | 17 | 44% | 9 |
 | John Fetterman | 17 | 60% | 5 |
@@ -123,9 +123,9 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Tim Moore | 13 | 38% | 8 |
 | John Curtis | 12 | 44% | 9 |
 | Scott H. Peters | 11 | 38% | 8 |
+| Virginia Foxx | 11 | 11% | 9 |
 | David P. Joyce | 11 | 29% | 7 |
 | William R. Keating | 11 | 56% | 9 |
-| Virginia Foxx | 10 | 11% | 9 |
 | Lloyd Doggett | 10 | 75% | 4 |
 | Brian Mast | 9 | 43% | 7 |
 | John J McGuire | 9 | 67% | 3 |
