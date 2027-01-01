@@ -1,6 +1,6 @@
 # Congressional Divergence Score (Hypocrisy Score)
 
-_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2027-01-01 08:01 UTC._
+_0 = votes match where their money sits · 100 = votes/sponsors against a sector they're long. Generated 2027-01-01 09:08 UTC._
 
 | Member | Divergence | Votes match disclosures | Sectors |
 | --- | ---: | ---: | ---: |
@@ -29,7 +29,6 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Ladda Tammy Duckworth | 98 | 0% | 3 |
 | William F Hagerty, IV | 98 | 25% | 8 |
 | Frank Pallone | 96 | 0% | 6 |
-| Sharice Davids | 96 | 0% | 4 |
 | Emily Randall | 96 | 0% | 5 |
 | Michael R. Turner | 95 | 0% | 1 |
 | Doris O. Matsui | 95 | 0% | 2 |
@@ -37,6 +36,7 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Bernie Moreno | 95 | 0% | 2 |
 | Richard Blumenthal | 95 | 0% | 2 |
 | Thomas R Tillis | 94 | 0% | 9 |
+| Sharice Davids | 94 | 0% | 4 |
 | Adam Smith | 94 | 0% | 7 |
 | Robert C. "Bobby" Scott | 93 | 0% | 8 |
 | Chris Van Hollen | 93 | 0% | 5 |
@@ -44,7 +44,7 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | John Garamendi | 93 | 0% | 4 |
 | Lori Trahan | 92 | 0% | 1 |
 | Gus M. Bilirakis | 91 | 0% | 4 |
-| Victoria Spartz | 90 | 0% | 1 |
+| Victoria Spartz | 91 | 0% | 1 |
 | Jake Auchincloss | 90 | 0% | 1 |
 | Joseph D. Morelle | 88 | 0% | 8 |
 | Stephanie Bice | 88 | 0% | 1 |
@@ -55,12 +55,12 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Cory A Booker | 84 | 0% | 6 |
 | James M. Costa | 84 | 0% | 1 |
 | Marcy Kaptur | 84 | 0% | 1 |
-| Dave Min | 84 | 0% | 1 |
 | W. Gregory Steube | 83 | 0% | 1 |
 | Marc A. Veasey | 82 | 0% | 1 |
 | Lloyd K. Smucker | 81 | 0% | 6 |
 | Scott DesJarlais | 81 | 0% | 2 |
 | Tina Smith | 79 | 0% | 5 |
+| Dave Min | 79 | 0% | 1 |
 | Shelley Moore Capito | 77 | 25% | 4 |
 | Teresa Leger Fernandez | 75 | 0% | 1 |
 | Tom Cole | 74 | 50% | 2 |
@@ -75,8 +75,8 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | Greg Landsman | 63 | 0% | 9 |
 | James P. McGovern | 61 | 0% | 1 |
 | April McClain Delaney | 56 | 0% | 7 |
-| Morgan McGarvey | 53 | 0% | 5 |
 | John W Hickenlooper | 52 | 11% | 9 |
+| Morgan McGarvey | 52 | 0% | 5 |
 | Peter Welch | 51 | 11% | 9 |
 | Mike Kelly | 51 | 44% | 9 |
 | Julie Johnson | 51 | 11% | 9 |
@@ -142,12 +142,12 @@ _0 = votes match where their money sits · 100 = votes/sponsors against a sector
 | John James | 3 | 40% | 10 |
 | Byron Donalds | 3 | 50% | 6 |
 | Ro Khanna | 3 | 78% | 9 |
-| Gilbert Cisneros | 2 | 78% | 9 |
 | James Comer | 2 | 63% | 8 |
 | Sheri Biggs | 2 | 63% | 8 |
 | John Hoeven | 1 | 86% | 7 |
 | Nancy Pelosi | 1 | 71% | 7 |
 | John Rutherford | 1 | 78% | 9 |
+| Gilbert Cisneros | 1 | 78% | 9 |
 | Jonathan Jackson | 1 | 90% | 10 |
 | Greg Stanton | 1 | 11% | 9 |
 | Bruce Westerman | 1 | 75% | 8 |
