@@ -1,12 +1,12 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2027-01-01 16:01 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2027-01-01 17:00 UTC._
 
 ## Total
 
-- **Index (all tracked buys): 65.4%**
-- S&P 500 (SPY) over the same windows: 92.1%
-- Priced positions: 28690  ·  still open: 11726  ·  awaiting price data: 591
+- **Index (all tracked buys): 65.3%**
+- S&P 500 (SPY) over the same windows: 93.6%
+- Priced positions: 28728  ·  still open: 11762  ·  awaiting price data: 591
 - Price coverage: 98.0% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
 
 ## By member (average return, # positions)
@@ -211,8 +211,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2027-
 | Roger Williams | 7.9% | 12 |
 | David J. Taylor | 7.7% | 130 |
 | Tom Rice | 6.5% | 5 |
+| Cleo Fields | 5.9% | 226 |
 | Ritchie John Torres | 5.8% | 69 |
-| Cleo Fields | 5.2% | 188 |
 | Gary Peters | 5.1% | 2 |
 | Laurel Lee | 5.0% | 9 |
 | Lindsey Graham | 4.9% | 6 |
