@@ -27023,7 +27023,7 @@
       "2026-07-01": 208.68
     },
     "latest": 209.9,
-    "latestDate": "2026-07-16",
+    "latestDate": "2026-07-15",
     "miss": true,
     "src": "tiingo"
   },
@@ -32537,7 +32537,7 @@
   },
   "DLICY": {
     "d": {},
-    "latest": 22.34,
+    "latest": 22.31,
     "latestDate": "2026-12-31"
   },
   "EBKDY": {
@@ -34402,7 +34402,7 @@
   },
   "SMPNY": {
     "d": {},
-    "latest": 22.71,
+    "latest": 22.75,
     "latestDate": "2026-12-31"
   },
   "AONNY": {
@@ -41991,10 +41991,14 @@
       "2024-01-01": 114.61,
       "2024-07-01": 116.4,
       "2025-01-01": 168.57,
-      "2025-07-01": 169.01
+      "2025-07-01": 169.01,
+      "2026-03-31": 177.87,
+      "2026-05-31": 178.59
     },
     "latest": 179.95,
-    "miss": true
+    "miss": true,
+    "latestDate": "2026-06-10",
+    "src": "tiingo"
   },
   "IT": {
     "d": {
@@ -42184,7 +42188,7 @@
       "2021-10-05": 9.78
     },
     "latest": 1.22,
-    "latestDate": "2026-05-05",
+    "latestDate": "2026-05-01",
     "miss": true,
     "src": "tiingo"
   },
@@ -49397,7 +49401,7 @@
   "PLT": {
     "d": {},
     "latest": 12.38,
-    "latestDate": "2026-12-04",
+    "latestDate": "2026-12-31",
     "miss": true,
     "src": "tiingo"
   },
@@ -57226,7 +57230,7 @@
   "LBDAV": {
     "d": {},
     "latest": 91.86,
-    "latestDate": "2026-12-04",
+    "latestDate": "2026-12-31",
     "miss": true,
     "src": "tiingo"
   },
@@ -62007,7 +62011,7 @@
       "2026-01-01": 1831.67,
       "2026-07-01": 1142.42
     },
-    "latest": 900,
+    "latest": 896.85,
     "latestDate": "2026-12-31"
   },
   "LEN": {
@@ -64401,8 +64405,8 @@
       "2026-07-01": 24.84
     },
     "miss": true,
-    "latest": 31.11,
-    "latestDate": "2026-12-04",
+    "latest": 29.03,
+    "latestDate": "2026-12-31",
     "src": "tiingo"
   },
   "BC": {
@@ -67339,7 +67343,7 @@
     "d": {},
     "miss": true,
     "latest": 39.91,
-    "latestDate": "2026-12-04",
+    "latestDate": "2026-12-31",
     "src": "tiingo"
   },
   "DGNR": {
@@ -67438,7 +67442,7 @@
       "2026-01-01": 54.99
     },
     "latest": 48.09,
-    "latestDate": "2026-05-28",
+    "latestDate": "2026-05-27",
     "miss": true,
     "src": "tiingo"
   },
@@ -86115,8 +86119,13 @@
     "latestDate": "2026-12-28"
   },
   "BHGE": {
-    "d": {},
-    "miss": true
+    "d": {
+      "2026-09-30": 54.64
+    },
+    "miss": true,
+    "latest": 47.83,
+    "latestDate": "2026-12-31",
+    "src": "tiingo"
   },
   "SANM": {
     "d": {
@@ -86285,8 +86294,14 @@
     "latestDate": "2026-12-28"
   },
   "VSCO": {
-    "d": {},
-    "miss": true
+    "d": {
+      "2026-05-31": 54.3,
+      "2026-07-01": 77.71
+    },
+    "miss": true,
+    "latest": 76.27,
+    "latestDate": "2026-12-31",
+    "src": "tiingo"
   },
   "RKT": {
     "d": {
@@ -86349,8 +86364,14 @@
     "latestDate": "2026-12-28"
   },
   "BLD": {
-    "d": {},
-    "miss": true
+    "d": {
+      "2025-08-31": 417.52,
+      "2026-01-01": 431.45
+    },
+    "miss": true,
+    "latest": 354.53,
+    "latestDate": "2026-06-30",
+    "src": "tiingo"
   },
   "BF-A": {
     "d": {
@@ -86363,7 +86384,10 @@
   },
   "SPGS": {
     "d": {},
-    "miss": true
+    "miss": true,
+    "latest": 10.09,
+    "latestDate": "2022-12-15",
+    "src": "tiingo"
   },
   "BYDDY": {
     "d": {
@@ -86462,7 +86486,8 @@
   },
   "GE-V": {
     "d": {},
-    "miss": true
+    "miss": true,
+    "tnf": true
   },
   "WSC": {
     "d": {

@@ -1,12 +1,12 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2027-01-01 04:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2027-01-01 05:01 UTC._
 
 ## Total
 
 - **Index (all tracked buys): 66.8%**
 - S&P 500 (SPY) over the same windows: 92.1%
-- Priced positions: 28686  ·  still open: 11726  ·  awaiting price data: 595
+- Priced positions: 28690  ·  still open: 11726  ·  awaiting price data: 591
 - Price coverage: 98.0% of positions (unpriced positions are excluded — low coverage risks survivorship bias)
 
 ## By member (average return, # positions)
@@ -114,7 +114,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2027-
 | Harley E. Rouda | 44.7% | 3 |
 | Brad Knott | 43.5% | 2 |
 | John A. Yarmuth | 42.5% | 139 |
-| Lucia Kay McBath | 41.0% | 1701 |
+| Lucia Kay McBath | 40.9% | 1705 |
 | William R. Keating | 40.6% | 92 |
 | James E. Banks | 40.6% | 14 |
 | Cliff Bentz | 40.1% | 2 |
