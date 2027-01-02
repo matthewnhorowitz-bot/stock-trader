@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2027-01-02 07:10 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2027-01-02 08:01 UTC._
 
 ## Total
 
@@ -88,7 +88,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2027-
 | Debbie Wasserman Schultz | 63.6% | 36 |
 | David Kustoff | 62.1% | 9 |
 | Blake Moore | 61.6% | 83 |
-| Daniel S Sullivan | 61.1% | 30 |
+| Daniel S Sullivan | 61.0% | 30 |
 | William Cassidy | 60.8% | 87 |
 | James Comer | 60.4% | 32 |
 | Diana Harshbarger | 60.1% | 7 |
@@ -189,8 +189,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2027-
 | Mikie Sherrill | 12.5% | 38 |
 | Peter Allen Stauber | 12.5% | 1 |
 | Frank A. LoBiondo | 12.2% | 8 |
-| Charles J. Chuck Fleischmann | 12.1% | 57 |
 | Rick Larsen | 12.1% | 48 |
+| Charles J. Chuck Fleischmann | 12.1% | 57 |
 | David P. Roe | 12.0% | 15 |
 | Byron Donalds | 11.7% | 48 |
 | Earl Leroy Carter | 11.6% | 1 |
@@ -286,7 +286,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2027-
 | Steve Knight | -43.3% | 3 |
 | David H McCormick | -44.2% | 24 |
 | Roy Blunt | -44.5% | 2 |
-| Felix Barry Moore | -46.3% | 5 |
+| Felix Barry Moore | -48.4% | 5 |
 | Chip Roy | -66.1% | 2 |
 | Elaine Luria | -67.6% | 3 |
 | Tom Cole | -73.4% | 1 |
