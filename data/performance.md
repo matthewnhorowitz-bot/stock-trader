@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2027-01-02 00:01 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2027-01-02 01:00 UTC._
 
 ## Total
 
@@ -31,7 +31,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2027-
 | Michael Waltz | 210.8% | 2 |
 | Seth Moulton | 200.5% | 1 |
 | Richard L. Hanna | 199.7% | 91 |
-| Roger W. Marshall | 189.3% | 51 |
+| Roger W. Marshall | 190.2% | 51 |
 | Ron L Wyden | 186.7% | 196 |
 | Gary C. Peters | 175.0% | 7 |
 | Raul Ruiz | 173.7% | 1 |
@@ -92,7 +92,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2027-
 | William Cassidy | 60.8% | 87 |
 | James Comer | 60.4% | 32 |
 | Diana Harshbarger | 60.1% | 7 |
-| Kevin Hern | 60.1% | 558 |
+| Kevin Hern | 60.0% | 558 |
 | Vicente Gonzalez | 59.2% | 1 |
 | Carol Devine Miller | 59.0% | 64 |
 | Lois Frankel | 57.7% | 439 |
@@ -261,7 +261,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2027-
 | Tim Walberg | -3.2% | 13 |
 | Tom Malinowski | -3.7% | 163 |
 | Andrew Garbarino | -3.8% | 5 |
-| David Taylor | -5.6% | 19 |
+| David Taylor | -5.5% | 19 |
 | Rodney Leland Blum | -6.9% | 4 |
 | John McGuire | -7.0% | 18 |
 | Charles J. "Chuck" Fleischmann | -8.2% | 9 |
