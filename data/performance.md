@@ -1,6 +1,6 @@
 # Congressional Trade Performance Index
 
-_Copyable return — measured from each trade's disclosure date. Generated 2027-01-01 23:00 UTC._
+_Copyable return — measured from each trade's disclosure date. Generated 2027-01-02 00:01 UTC._
 
 ## Total
 
@@ -37,7 +37,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2027-
 | Raul Ruiz | 173.7% | 1 |
 | Neal P. Dunn | 169.8% | 2 |
 | Michael T. McCaul | 148.6% | 108 |
-| John Hoeven | 147.7% | 128 |
+| John Hoeven | 147.8% | 128 |
 | Warren Davidson | 147.6% | 2 |
 | David Cheston Rouzer | 144.1% | 8 |
 | Debbie Dingell | 142.6% | 100 |
@@ -75,13 +75,13 @@ _Copyable return — measured from each trade's disclosure date. Generated 2027-
 | Lloyd Doggett | 76.0% | 216 |
 | Tina Smith | 75.9% | 5 |
 | David P. Joyce | 74.9% | 76 |
-| Jerry Moran, | 73.9% | 75 |
+| Jerry Moran, | 74.0% | 75 |
 | John Rutherford | 73.7% | 165 |
 | Morgan McGarvey | 70.6% | 9 |
 | Robert J. Wittman | 69.9% | 117 |
 | Grace Meng | 69.4% | 7 |
-| Katherine M. Clark | 69.4% | 155 |
 | Joseph D. Morelle | 69.3% | 1 |
+| Katherine M. Clark | 68.8% | 155 |
 | Michael K. Simpson | 68.2% | 34 |
 | Scott Franklin | 66.5% | 49 |
 | Nancy Pelosi | 64.9% | 98 |
@@ -91,8 +91,8 @@ _Copyable return — measured from each trade's disclosure date. Generated 2027-
 | Daniel S Sullivan | 61.1% | 30 |
 | William Cassidy | 60.8% | 87 |
 | James Comer | 60.4% | 32 |
-| Kevin Hern | 60.4% | 558 |
 | Diana Harshbarger | 60.1% | 7 |
+| Kevin Hern | 60.1% | 558 |
 | Vicente Gonzalez | 59.2% | 1 |
 | Carol Devine Miller | 59.0% | 64 |
 | Lois Frankel | 57.7% | 439 |
@@ -168,7 +168,6 @@ _Copyable return — measured from each trade's disclosure date. Generated 2027-
 | Rob Bresnahan | 19.9% | 248 |
 | Thomas R Carper | 19.6% | 494 |
 | Jackie Speier | 19.2% | 3 |
-| Nicholas Van Taylor | 18.9% | 49 |
 | John Fetterman | 18.6% | 10 |
 | Ed Case | 18.3% | 15 |
 | Gerald E. Connolly | 16.8% | 25 |
@@ -178,6 +177,7 @@ _Copyable return — measured from each trade's disclosure date. Generated 2027-
 | Thomas H. Kean | 15.9% | 91 |
 | Jared Moskowitz | 15.9% | 270 |
 | James M Inhofe | 15.8% | 78 |
+| Nicholas Van Taylor | 15.5% | 49 |
 | Michael Garcia | 15.4% | 20 |
 | Trey Hollingsworth | 15.3% | 54 |
 | Jonathan Jackson | 15.2% | 124 |
